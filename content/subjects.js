@@ -128,7 +128,7 @@ window.ATLAS_SUBJECTS = [
       {id:'data-structures', title:'Data structures', short:'Arrays, files, stacks, queues', as:'part', ref:'4.2.1–4.2.3'},
       {id:'graphs-trees', title:'Graphs, trees, hash tables', short:'Graphs, trees, hash tables, dictionaries, vectors', ref:'4.2.4–4.2.8'},
       {id:'algorithms', title:'Algorithms', short:'Traversals, RPN, searching, sorting, Dijkstra', ref:'4.3'},
-      {id:'abstraction', title:'Abstraction and automation', short:'Abstraction, decomposition, composition', as:true, ref:'4.4.1'},
+      {id:'abstraction', title:'Abstraction and automation', short:'Abstraction, decomposition, composition, software development', as:true, ref:'4.4.1 · 4.13'},
       {id:'fsm-languages', title:'Regular and context-free languages', short:'FSMs, sets, regular expressions, BNF', as:'part', ref:'4.4.2–4.4.3'},
       {id:'complexity', title:'Classification of algorithms', short:'Big-O, tractable, halting problem', ref:'4.4.4'},
       {id:'turing', title:'Turing machines', short:'A model of computation', ref:'4.4.5'},

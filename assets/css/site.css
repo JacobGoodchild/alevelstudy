@@ -204,4 +204,4 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .c-kw{color:#7fb4e6}
 .c-num{color:#d9a0d0}
 .cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-@media (max-width:760px){.cols2{grid-template-columns:1fr}}
+@media (max-width:760px){.cols2{grid-template-columns:minmax(0,1fr)}}
