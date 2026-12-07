@@ -46,4 +46,7 @@ window.ATLAS_READY = [
   'further-maths/work-energy-power',
   'further-maths/momentum-impulse',
   'further-maths/centre-of-mass',
+  'further-maths/algorithms',
+  'further-maths/networks',
+  'further-maths/linear-programming',
 ];

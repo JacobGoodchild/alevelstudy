@@ -1,0 +1,62 @@
+/* Further Maths · Y433 Modelling with Algorithms · Algorithms (sorting, packing, complexity) */
+(function(){
+  Atlas.register('further-maths/algorithms', {
+    intro:'An algorithm is a <b>finite list of exact steps</b> that always finishes. You need to follow one by hand, fix or adapt one, count how much work it does (its <b>complexity</b>), and know when a quick-but-not-perfect method — a <b>heuristic</b> — is the sensible choice.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'alg', col:2, row:1, cls:'core', t:'Algorithm', x:'finite sequence of operations · input → output' },
+        { id:'fmt', col:1, row:2, cls:'soft', t:'Formats', x:'flowchart · written English · pseudocode' },
+        { id:'cx', col:2, row:2, cls:'soft', t:'Complexity', x:'worst-case work as a function of size $n$' },
+        { id:'proof', col:3, row:2, cls:'soft', t:'Correctness', x:'prove by exhaustion · disprove by counter-example' },
+        { id:'sort', col:1, row:3, t:'Sorting', x:'quick sort (pivots) · others as given' },
+        { id:'pack', col:2, row:3, t:'Bin packing', x:'first fit · first fit decreasing · full bins' },
+        { id:'heur', col:3, row:3, t:'Heuristics', x:'fast, good, but no guarantee of optimal' },
+      ],
+      links:[
+        { from:'alg', to:'fmt', label:'' }, { from:'alg', to:'cx', label:'' }, { from:'alg', to:'proof', label:'' },
+        { from:'cx', to:'sort', label:'$O(n^2)$' }, { from:'cx', to:'pack', label:'$O(n^2)$' }, { from:'pack', to:'heur', label:'are', strong:true },
+      ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Complexity orders', items:[
+          { id:'n2', tex:'O(n^2):\\ \\ n\\to kn \\Rightarrow \\text{time}\\times k^2', label:'quadratic', src:'memorise' },
+          { id:'n3', tex:'O(n^3):\\ \\ n\\to kn \\Rightarrow \\text{time}\\times k^3', label:'cubic', src:'memorise' },
+          { id:'ex', tex:'t_2=t_1\\left(\\frac{n_2}{n_1}\\right)^2', label:'scaling a quadratic algorithm’s time', src:'derived' } ]},
+        { id:'g2', col:2, row:1, title:'Worst cases to know', items:[
+          { id:'qs', tex:'\\text{quick sort}: O(n^2)', label:'worst case: e.g. already sorted, pivot = first item', src:'memorise' },
+          { id:'ff', tex:'\\text{first fit (decreasing)}: O(n^2)', label:'', src:'memorise' } ]},
+        { id:'g3', col:3, row:1, title:'Bin packing lower bound', items:[
+          { id:'lb', tex:'\\text{bins}\\ge\\left\\lceil\\frac{\\text{total size}}{\\text{bin capacity}}\\right\\rceil', label:'if a packing achieves this, it’s optimal', src:'derived' } ]},
+      ],
+      links:[ { from:'n2', to:'ex', label:'' }, { from:'n2', to:'qs', label:'' } ],
+      note:'<b>Example:</b> a quadratic algorithm takes 3 s for $n = 500$. For $n = 2000$ (×4), expect about $3 \\times 4^2 = 48$ s.'
+    },
+    graphs:[
+      { title:'How work grows with size', plot:{ w:340, h:240, x:[0,10], y:[0,100], xLabel:'$n$', yLabel:'work',
+          curves:[ { f:n=>10*n, color:'pos', label:'$O(n)$', labelAt:8.6, labelY:76 }, { f:n=>n*n, color:'acc', label:'$O(n^2)$', labelAt:8.2, labelY:95 }, { f:n=>n*n*n/10, color:'neg', label:'$O(n^3)$', labelAt:6.3, labelY:96 } ] },
+        cap:'For small $n$ the constants matter; for large $n$ the order always wins.' },
+      { kind:'html', html:`<div class="mini"><h3>Quick sort example (pivot = first item of each sublist)</h3>
+        <div class="tablewrap"><table class="t">
+        <tr><th>Pass</th><th>List</th><th>Comment</th></tr>
+        <tr><td>start</td><td>8 3 11 5 9 2 7</td><td>pivot 8</td></tr>
+        <tr><td>1</td><td>3 5 2 7 <b>8</b> 11 9</td><td>smaller to the left (order kept), bigger to the right · pivots 3 and 11</td></tr>
+        <tr><td>2</td><td>2 <b>3</b> 5 7 <b>8</b> 9 <b>11</b></td><td>pivot 5 for {5, 7}; 9 alone</td></tr>
+        <tr><td>3</td><td>2 3 <b>5</b> 7 8 9 11</td><td>every item is now a pivot or in a list of one: sorted</td></tr></table></div>
+        <p class="note">Each pass compares every non-pivot item with its sublist’s pivot.</p></div>` }
+    ],
+    defs:[
+      { term:'Algorithm', def:'A finite sequence of operations for carrying out a procedure or solving a problem. ‘Finite’ means that the procedure terminates.' },
+      { term:'Heuristic', def:'A method which finds a solution efficiently, with no guarantee that it is optimal. Important when classic methods are inefficient or fail.' },
+      { term:'Complexity', def:'How the (worst-case) amount of work an algorithm does grows with the size of the problem, written in order notation, e.g. $O(n^2)$.' },
+    ],
+    defsHint:'From the spec’s notes.',
+    extras:[
+      { title:'Packing strategies', html:`<div class="cards2">
+        <div class="mini"><h3>First fit</h3><p>Take items in the given order; put each in the first bin it fits in.</p></div>
+        <div class="mini"><h3>First fit decreasing</h3><p>Sort largest first (a sort itself costs comparisons), then first fit. Usually better, still not guaranteed optimal.</p></div>
+        <div class="mini"><h3>Full bins</h3><p>Look for combinations that fill bins exactly, then pack the rest. Good by hand; hard to make systematic.</p></div>
+      </div>` }
+    ]
+  });
+})();

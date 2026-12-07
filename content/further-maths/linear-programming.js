@@ -1,0 +1,74 @@
+/* Further Maths · Y433 Modelling with Algorithms · Linear programming */
+(function(){
+  const vtx = [[0,0],[3,0],[3,1],[1.5,2.5],[0,3]];
+  Atlas.register('further-maths/linear-programming', {
+    intro:'An LP problem: choose some numbers to make something as big (or small) as possible, subject to straight-line limits. In 2-D you can <b>see</b> it — the best answer is always at a corner of the feasible region. The <b>simplex method</b> is the algebra version: hop from corner to corner, improving every time. For real-sized problems you set it up and let software run it.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'form', col:2, row:1, cls:'core', t:'Formulate', x:'variables · objective · constraints' },
+        { id:'std', col:1, row:2, cls:'soft', t:'Standard form', x:'maximise; constraints “≤ constant”; variables ≥ 0' },
+        { id:'graph', col:2, row:2, cls:'soft', t:'Graphical (2-D)', x:'feasible region · objective line · optimum at a vertex' },
+        { id:'int', col:3, row:2, t:'Integer LP', x:'check lattice points near the LP optimum' },
+        { id:'aug', col:1, row:3, cls:'soft', t:'Augmented form', x:'add slack variables to make equalities' },
+        { id:'simp', col:2, row:3, cls:'core', t:'Simplex', x:'pivot until no negative in the objective row' },
+        { id:'two', col:3, row:3, t:'Two-stage simplex', x:'for “≥” constraints' },
+        { id:'sw', col:2, row:4, t:'Software', x:'set up the LP; interpret the output' },
+      ],
+      links:[
+        { from:'form', to:'std', label:'' }, { from:'form', to:'graph', label:'' }, { from:'graph', to:'int', label:'' },
+        { from:'std', to:'aug', label:'+ slacks' }, { from:'aug', to:'simp', label:'', strong:true }, { from:'simp', to:'two', label:'' }, { from:'simp', to:'sw', label:'' },
+      ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Example LP', items:[
+          { id:'obj', tex:'\\text{Maximise } P=3x+2y', label:'objective function', src:'memorise' },
+          { id:'con', tex:'x+y\\le4,\\ \\ x+3y\\le9,\\ \\ x\\le3,\\ \\ x,y\\ge0', label:'constraints', src:'memorise' } ]},
+        { id:'g2', col:2, row:1, title:'Augmented form', items:[
+          { id:'aug', tex:'x+y+s_1=4,\\ \\ x+3y+s_2=9,\\ \\ x+s_3=3', label:'slacks $s_i \\ge 0$ = unused amount of each resource', src:'memorise' },
+          { id:'prow', tex:'P-3x-2y=0', label:'objective row of the tableau', src:'derived' } ]},
+        { id:'g3', col:3, row:1, title:'Simplex rules', items:[
+          { id:'col', tex:'\\text{pivot column: most negative in } P \\text{ row}', label:'(any negative works)', src:'memorise', display:false },
+          { id:'row', tex:'\\text{pivot row: smallest } \\frac{\\text{RHS}}{\\text{positive entry}}', label:'ratio test — keeps everything feasible', src:'memorise', display:false },
+          { id:'stop', tex:'\\text{stop when no negatives in } P \\text{ row}', label:'read off basic variables', src:'memorise', display:false } ]},
+      ],
+      links:[ { from:'con', to:'aug', label:'+ slacks', strong:true }, { from:'prow', to:'col', label:'' } ],
+      note:'<b>Reformulating:</b> minimise $C$ ⇔ maximise $-C$. An equality $x = 4$ becomes $x \\le 4$ and $x \\ge 4$. A “≥” constraint needs a surplus variable and the two-stage method.'
+    },
+    graphs:[
+      { title:'Feasible region and objective', plot:{ w:340, h:300, x:[-0.3,5], y:[-0.3,4.3], xLabel:'$x$', yLabel:'$y$', origin:'$O$',
+          shades:[{ f:x=> x<=1.5 ? (9-x)/3 : 4-x, from:0, to:3, color:'acc', opacity:0.2 }],
+          curves:[ { f:x=>4-x, from:0, to:4.3, color:'ink', width:1.4, label:'$x+y=4$', labelAt:4.0, labelY:0.55 },
+                   { f:x=>(9-x)/3, from:0, to:5, color:'ink', width:1.4, label:'$x+3y=9$', labelAt:4.4, labelY:1.95 },
+                   { f:x=>(11-3*x)/2, from:2.1, to:3.6, color:'neg', dash:true, width:2, label:'$P = 11$', labelAt:3.7, labelY:0.05 } ],
+          vlines:[{x:3,color:'ink',label:'$x=3$'}],
+          points: vtx.map(([x,y])=>({x,y,r:3.5,color: (x===3&&y===1)?'neg':'ink'})).concat([{x:3,y:1,r:0,label:'$(3,1)$',dx:0.45,dy:0.12}]) },
+        cap:'Vertices: $O$ → 0, (3, 0) → 9, <b>(3, 1) → 11</b>, (1.5, 2.5) → 9.5, (0, 3) → 6. Slide the objective line outwards; the last vertex it touches is optimal.' },
+      { kind:'html', html:`<div class="mini"><h3>Simplex for the same LP</h3><div class="tablewrap"><table class="t">
+        <tr><th></th><th>$P$</th><th>$x$</th><th>$y$</th><th>$s_1$</th><th>$s_2$</th><th>$s_3$</th><th>RHS</th></tr>
+        <tr><td colspan="8"><i>Initial — pivot on $x$ column, row 3 (ratios 4, 9, <b>3</b>)</i></td></tr>
+        <tr><td>P</td><td>1</td><td>−3</td><td>−2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+        <tr><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+        <tr><td>2</td><td>0</td><td>1</td><td>3</td><td>0</td><td>1</td><td>0</td><td>9</td></tr>
+        <tr><td>3</td><td>0</td><td><b>1</b></td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+        <tr><td colspan="8"><i>After pivot 1 — at (3, 0), P = 9; pivot on $y$ column, row 1 (ratios <b>1</b>, 2)</i></td></tr>
+        <tr><td>P</td><td>1</td><td>0</td><td>−2</td><td>0</td><td>0</td><td>3</td><td>9</td></tr>
+        <tr><td>1</td><td>0</td><td>0</td><td><b>1</b></td><td>1</td><td>0</td><td>−1</td><td>1</td></tr>
+        <tr><td>2</td><td>0</td><td>0</td><td>3</td><td>0</td><td>1</td><td>−1</td><td>6</td></tr>
+        <tr><td>3</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+        <tr><td colspan="8"><i>After pivot 2 — no negatives in P row: optimal</i></td></tr>
+        <tr><td>P</td><td>1</td><td>0</td><td>0</td><td>2</td><td>0</td><td>1</td><td>11</td></tr>
+        <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>−1</td><td>1</td></tr>
+        <tr><td>2</td><td>0</td><td>0</td><td>0</td><td>−3</td><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>3</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>3</td></tr></table></div>
+        <p class="note">Read off: $x = 3$, $y = 1$, $s_2 = 3$ (3 units of the second resource unused), $s_1 = s_3 = 0$, $P = 11$. Each tableau is a vertex: $O$ → (3, 0) → (3, 1).</p></div>` }
+    ],
+    defs:[
+      { term:'Standard form', def:'A linear function to be maximised, constraints of the form ‘… ≤ constant’, and non-negative, continuous variables.' },
+      { term:'Augmented (slack) form', def:'As standard form, but using non-negative slack variables to convert the inequalities to equalities.' },
+      { term:'Feasible region', def:'The set of points satisfying all the constraints.' },
+      { term:'Basic / non-basic variables', def:'In a tableau, basic variables have a column with a single 1 and 0s elsewhere and take the RHS values; non-basic variables are set to zero.' },
+    ],
+    defsHint:'From the spec’s notes.'
+  });
+})();

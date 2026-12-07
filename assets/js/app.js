@@ -188,11 +188,16 @@
   }
 
   function renderGraphs(el, list){
-    el.innerHTML = list.map((g,i)=>{
-      if (g.kind==='grid') return `<div id="gg${i}" style="margin-bottom:18px"></div>`;
-      if (g.kind==='html') return `<div style="margin-bottom:16px">${g.html}</div>`;
-      return '';
-    }).join('') + `<div class="graphs">${list.map((g,i)=> (g.kind==='plot'||!g.kind) ? `<div class="gcard ${g.wide?'wide':''}" ${g.wide?'style="grid-column:1/-1"':''}>${g.title?`<h3>${g.title}</h3>`:''}<div id="gp${i}"></div>${g.cap?`<div class="cap">${g.cap}</div>`:''}</div>`:'').join('')}</div>`;
+    // Keep the author's order: runs of consecutive plots share one responsive grid.
+    let html = '', run = [];
+    const flush = () => { if (run.length){ html += `<div class="graphs" style="margin-bottom:16px">${run.join('')}</div>`; run = []; } };
+    list.forEach((g,i)=>{
+      if (g.kind==='grid'){ flush(); html += `<div id="gg${i}" style="margin-bottom:18px"></div>`; }
+      else if (g.kind==='html'){ flush(); html += `<div style="margin-bottom:16px">${g.html}</div>`; }
+      else run.push(`<div class="gcard ${g.wide?'wide':''}" ${g.wide?'style="grid-column:1/-1"':''}>${g.title?`<h3>${g.title}</h3>`:''}<div id="gp${i}"></div>${g.cap?`<div class="cap">${g.cap}</div>`:''}</div>`);
+    });
+    flush();
+    el.innerHTML = html;
     list.forEach((g,i)=>{
       if (g.kind==='grid') renderGraphGrid(document.getElementById('gg'+i), g);
       else if (g.kind==='plot'||!g.kind) Plot.render(document.getElementById('gp'+i), g.plot);
