@@ -54,6 +54,18 @@
       { term:'Systematic sampling', def:'Every $k$th member of the sampling frame is chosen, from a random starting point.' },
       { term:'Opportunity sampling', def:'Using whoever is available at the time — quick, but likely biased.' },
     ],
-    defsHint:'Outlier definition is from the spec; sampling descriptions are standard.'
+    defsHint:'Outlier definition is from the spec; sampling descriptions are standard.',
+    examples:[
+{ title:'Is it a random sample?', marks:3, source:'In the style of OCR MEI H640 Paper 2 (2023 Q8)',
+        q:`<p>A garden centre displays plants in 10 rows of 120. An employee measures every plant in the front row. (a) Is this a simple random sample? (b) Suggest how to take a simple random sample of 50 plants.</p>`,
+        a:`<p><b>(a)</b> No — plants not in the front row have no chance of selection, so not every sample of that size is equally likely (and front-row plants may differ, e.g. more light).</p>
+        <p><b>(b)</b> Number the plants 1–1200 and use a random number generator to pick 50 different numbers.</p>`,
+        tip:'Simple random sample: every possible sample of that size is equally likely to be chosen.' },
+      { title:'Mean, standard deviation, outliers', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>For 20 observations, $\\sum x = 356$ and $\\sum x^2 = 6620$. (a) Find the mean and the sample standard deviation. (b) Is a value of 27 an outlier, using the “2 standard deviations from the mean” rule?</p>`,
+        a:`<p><b>(a)</b> $\\bar x = 17.8$. $S_{xx} = 6620 - \\dfrac{356^2}{20} = 283.2$. $s = \\sqrt{\\dfrac{283.2}{19}} = 3.86$.</p>
+        <p><b>(b)</b> $\\bar x + 2s = 17.8 + 7.72 = 25.5$. $27 > 25.5$, so yes, it is an outlier.</p>`,
+        tip:'MEI uses $s$ with divisor $n - 1$. Don’t automatically remove an outlier — decide if it’s an error or genuine.' }
+    ], // end examples
   });
 })();

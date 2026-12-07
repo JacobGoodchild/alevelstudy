@@ -36,6 +36,17 @@
           segs:[ {x1:0,y1:0,x2:1,y2:3,arrow:true,color:'neg',width:2,label:'$\\mathbf a$',cls:'small'}, {x1:0,y1:0,x2:5,y2:1,arrow:true,color:'pos',width:2,label:'$\\mathbf b$',cls:'small'}, {x1:1,y1:3,x2:5,y2:1,arrow:true,color:'acc',width:2.4,label:'$\\mathbf b - \\mathbf a$',cls:'small box'} ],
           points:[{x:1,y:3,label:'$A(1, 3)$',dx:-0.3,dy:0.4},{x:5,y:1,label:'$B(5, 1)$',dx:0.3,dy:0.4}] }),
         cap:'$\\overrightarrow{AB} = \\binom{5}{1} - \\binom{1}{3} = \\binom{4}{-2}$, length $\\sqrt{20} = 2\\sqrt5$.' },
-    ]
+    ],
+    examples:[
+{ title:'Exact length of a vector', marks:3, source:'In the style of OCR MEI H640 Paper 2 (2023 Q5)',
+        q:`<p>$\\overrightarrow{OA} = \\begin{pmatrix}3\\\\-1\\end{pmatrix}$ and $\\overrightarrow{OB} = \\begin{pmatrix}6\\\\5\\end{pmatrix}$. Find the exact length of $AB$.</p>`,
+        a:`<p>$\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA} = \\begin{pmatrix}3\\\\6\\end{pmatrix}$. $|AB| = \\sqrt{9 + 36} = \\sqrt{45} = 3\\sqrt5$.</p>`,
+        tip:'“Exact” → simplified surd.' },
+      { title:'3D: dividing a line in a ratio', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>$A$ is $(1, 2, -1)$ and $B$ is $(4, -1, 5)$. (a) Find $|\\overrightarrow{AB}|$ exactly. [2] (b) $P$ lies on $AB$ with $AP : PB = 1 : 2$. Find the coordinates of $P$. [2]</p>`,
+        a:`<p><b>(a)</b> $\\overrightarrow{AB} = (3, -3, 6)$; $|\\overrightarrow{AB}| = \\sqrt{9+9+36} = \\sqrt{54} = 3\\sqrt6$.</p>
+        <p><b>(b)</b> $\\overrightarrow{OP} = \\overrightarrow{OA} + \\tfrac13\\overrightarrow{AB} = (1,2,-1) + (1,-1,2) = (2, 1, 1)$.</p>`,
+        tip:'Ratio 1 : 2 means $P$ is $\\tfrac13$ of the way from $A$.' }
+    ], // end examples
   });
 })();

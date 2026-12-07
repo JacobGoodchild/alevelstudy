@@ -40,6 +40,19 @@
       { term:'One-to-one', def:'Each output comes from exactly one input. Only one-to-one functions have inverses (restrict the domain if needed).' },
       { term:'Many-to-one', def:'Some outputs come from more than one input, e.g. $x^2$ on ℝ. Still a function.' },
     ],
-    defsHint:'Key vocabulary.'
+    defsHint:'Key vocabulary.',
+    examples:[
+{ title:'Inverse function: domain and range', marks:5, source:'In the style of OCR MEI H640 SAM Q4',
+        q:`<p>$\\text{f}(x) = x^2 - 4$ for $x \\ge 0$. (a) State the range of $\\text{f}$. [1] (b) Find $\\text{f}^{-1}(x)$ and state its domain and range. [3] (c) Explain why $\\text{f}$ would have no inverse if the domain were all real numbers. [1]</p>`,
+        a:`<p><b>(a)</b> $\\text{f}(x) \\ge -4$.</p>
+        <p><b>(b)</b> $y = x^2 - 4 \\Rightarrow x = \\sqrt{y + 4}$ (positive root, since $x \\ge 0$). So $\\text{f}^{-1}(x) = \\sqrt{x + 4}$, with domain $x \\ge -4$ and range $\\text{f}^{-1}(x) \\ge 0$.</p>
+        <p><b>(c)</b> It would be many-to-one (e.g. $\\text{f}(2) = \\text{f}(-2) = 0$), and only one-to-one functions have inverses.</p>`,
+        tip:'Domain and range swap between $\\text{f}$ and $\\text{f}^{-1}$. The graph of $\\text{f}^{-1}$ is the reflection of $\\text{f}$ in $y = x$.' },
+      { title:'Composite functions', marks:3, source:'In the style of OCR MEI H640',
+        q:`<p>$\\text{f}(x) = x^2 - 4$ and $\\text{g}(x) = 2x + 1$. Find $\\text{fg}(x)$ and solve $\\text{fg}(x) = 5$.</p>`,
+        a:`<p>$\\text{fg}(x) = \\text{f}(2x+1) = (2x+1)^2 - 4$.</p>
+        <p>$(2x+1)^2 - 4 = 5 \\Rightarrow (2x+1)^2 = 9 \\Rightarrow 2x + 1 = \\pm3 \\Rightarrow x = 1$ or $x = -2$.</p>`,
+        tip:'$\\text{fg}(x)$ means “do g first, then f”.' }
+    ], // end examples
   });
 })();

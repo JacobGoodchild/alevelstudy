@@ -43,6 +43,14 @@
     defs:[
       { term:'Conditions for B$(n, p)$', def:'A fixed number $n$ of trials; each trial has two outcomes (success/failure); trials are independent; the probability of success $p$ is the same in every trial.' },
     ],
-    defsHint:'Be ready to comment on whether a binomial model is suitable in context.'
+    defsHint:'Be ready to comment on whether a binomial model is suitable in context.',
+    examples:[
+{ title:'A biased dice', marks:5, source:'In the style of OCR MEI H640 Paper 2 (2023 Q4)',
+        q:`<p>An eight-sided dice has $\\text{P}(X = x) = p$ for $x = 1, \\dots, 7$ and $\\text{P}(X = 8) = 3p$. (a) Find $p$. [2] (b) The dice is rolled 30 times. Find the probability that 8 comes up exactly twice. [2] (c) Find the expected number of 8s. [1]</p>`,
+        a:`<p><b>(a)</b> Probabilities sum to 1: $7p + 3p = 1 \\Rightarrow p = 0.1$. So $\\text{P}(8) = 0.3$.</p>
+        <p><b>(b)</b> $Y \\sim \\text{B}(30, 0.3)$: $\\text{P}(Y = 2) = {}^{30}C_2(0.3)^2(0.7)^{28} = 0.0018$.</p>
+        <p><b>(c)</b> $np = 30\\times0.3 = 9$.</p>`,
+        tip:'Define the binomial variable clearly — $Y$ = number of 8s in 30 rolls — before using it.' }
+    ], // end examples
   });
 })();

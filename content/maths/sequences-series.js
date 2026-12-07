@@ -40,6 +40,19 @@
                    { f:x=>1-x+x*x-x*x*x, color:'acc', label:'$1 - x + x^2 - x^3$', labelAt:0.8, labelY:-0.6 } ],
           vlines:[{x:-1},{x:1}] },
         cap:'Close for $|x| \\lt 1$ (between the dashed lines); useless outside.' },
-    ]
+    ],
+    examples:[
+{ title:'Arithmetic series', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>The 3rd term of an arithmetic sequence is 11 and the 8th term is 31. Find the first term, the common difference, and the sum of the first 20 terms.</p>`,
+        a:`<p>$a + 2d = 11$, $a + 7d = 31$. Subtract: $5d = 20 \\Rightarrow d = 4$, $a = 3$.</p>
+        <p>$S_{20} = \\tfrac{20}{2}\\{2(3) + 19(4)\\} = 10\\times82 = 820$.</p>`,
+        tip:'Two terms → two simultaneous equations in $a$ and $d$.' },
+      { title:'Geometric series and its sum to infinity', marks:5, source:'In the style of OCR MEI H640 Paper 2 (2023 Q1)',
+        q:`<p>A geometric series has first term 24 and sum to infinity 32. (a) Find the common ratio. [2] (b) Find the smallest $n$ for which $S_n$ is within 0.01 of the sum to infinity. [3]</p>`,
+        a:`<p><b>(a)</b> $\\dfrac{24}{1 - r} = 32 \\Rightarrow 1 - r = 0.75 \\Rightarrow r = 0.25$.</p>
+        <p><b>(b)</b> $S_\\infty - S_n = \\dfrac{ar^n}{1-r} = 32(0.25)^n < 0.01 \\Rightarrow 0.25^n < 0.0003125$.</p>
+        <p>$n > \\dfrac{\\ln 0.0003125}{\\ln 0.25} = 5.82$ (the inequality flips because $\\ln 0.25 < 0$). So $n = 6$.</p>`,
+        tip:'Dividing by the log of a number less than 1 reverses the inequality — a classic trap.' }
+    ], // end examples
   });
 })();

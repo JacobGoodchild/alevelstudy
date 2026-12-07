@@ -41,6 +41,27 @@
           curves:[{ f:x=>x*x-x-6, color:'acc' }],
           points:[{x:-2,y:0,label:'$-2$',dx:-0.3,dy:-0.8},{x:3,y:0,label:'$3$',dx:0.3,dy:-0.8}] },
         cap:'$(x-3)(x+2) > 0$ where the curve is above the axis: $x \\lt -2$ or $x > 3$, i.e. $\\{x: x \\lt -2\\} \\cup \\{x: x > 3\\}$.' },
-    ]
+    ],
+    examples:[
+{ title:'Partial fractions', marks:4, source:'In the style of OCR MEI H640 Paper 1 (2023 Q2)',
+        q:`<p>Express $\\dfrac{5x}{x^2 - x - 6}$ in partial fractions.</p>`,
+        a:`<p>Factorise the denominator: $x^2 - x - 6 = (x+2)(x-3)$.</p>
+        <p>$\\dfrac{5x}{(x+2)(x-3)} = \\dfrac{A}{x+2} + \\dfrac{B}{x-3} \\Rightarrow 5x = A(x-3) + B(x+2)$.</p>
+        <p>Put $x = 3$: $15 = 5B \\Rightarrow B = 3$. Put $x = -2$: $-10 = -5A \\Rightarrow A = 2$.</p>
+        <p>$\\dfrac{5x}{x^2-x-6} = \\dfrac{2}{x+2} + \\dfrac{3}{x-3}$.</p>`,
+        tip:'Substituting the roots of each bracket kills the other term instantly. Check by recombining mentally.' },
+      { title:'Factor theorem', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>$\\text{f}(x) = x^3 - 2x^2 - 5x + 6$. (a) Show that $(x-1)$ is a factor of $\\text{f}(x)$. [1] (b) Hence factorise $\\text{f}(x)$ completely and solve $\\text{f}(x) = 0$. [3]</p>`,
+        a:`<p><b>(a)</b> $\\text{f}(1) = 1 - 2 - 5 + 6 = 0$, so by the factor theorem $(x-1)$ is a factor.</p>
+        <p><b>(b)</b> Divide (or compare coefficients): $\\text{f}(x) = (x-1)(x^2 - x - 6) = (x-1)(x-3)(x+2)$. Roots: $x = 1, 3, -2$.</p>`,
+        tip:'“Show that” needs the conclusion in words: “so $(x - 1)$ is a factor”.' },
+      { title:'Binomial expansion with a fractional power', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>(a) Find the first three terms of the expansion of $\\sqrt{4 + x}$ in ascending powers of $x$. [4] (b) State the values of $x$ for which it is valid. [1]</p>`,
+        a:`<p><b>(a)</b> Take out the 4: $\\sqrt{4+x} = 2\\left(1 + \\tfrac{x}{4}\\right)^{1/2}$.</p>
+        <p>$\\left(1 + \\tfrac x4\\right)^{1/2} = 1 + \\tfrac12\\cdot\\tfrac x4 + \\dfrac{\\tfrac12\\left(-\\tfrac12\\right)}{2!}\\left(\\tfrac x4\\right)^2 + \\dots = 1 + \\tfrac x8 - \\tfrac{x^2}{128} + \\dots$</p>
+        <p>So $\\sqrt{4+x} = 2 + \\dfrac x4 - \\dfrac{x^2}{64} + \\dots$</p>
+        <p><b>(b)</b> Valid for $\\left|\\tfrac x4\\right| < 1$, i.e. $|x| < 4$.</p>`,
+        tip:'The bracket must start with 1 before you use the series — factor out $4^{1/2} = 2$, not 4.' }
+    ], // end examples
   });
 })();

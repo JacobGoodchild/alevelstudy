@@ -41,6 +41,14 @@
           curves:[{ f:x=>phi((x-50)/4)/4, color:'acc' }],
           ticks:{ x:[42,46,50,54,58].map(v=>({v,label:String(v)})) }, vlines:[{x:56,to:phi(1.5)/4}] },
         cap:'$\\sigma = 4$ (not 16!). $z = \\frac{56 - 50}{4} = 1.5$; area $= 0.9332$.' },
-    ]
+    ],
+    examples:[
+{ title:'Normal probabilities and inverse Normal', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>Masses of apples are $X \\sim \\text{N}(50, 4^2)$ grams. (a) Find $\\text{P}(X > 56)$. [2] (b) Find the mass exceeded by only 10% of apples. [2] (c) For another variety, $\\mu = 50$ and 5% weigh over 60 g. Find $\\sigma$. [2]</p>`,
+        a:`<p><b>(a)</b> $z = \\dfrac{56 - 50}{4} = 1.5$; $\\text{P}(X > 56) = 1 - \\Phi(1.5) = 0.0668$.</p>
+        <p><b>(b)</b> $\\text{P}(X < a) = 0.9 \\Rightarrow a = 50 + 1.2816\\times4 = 55.1\\text{ g}$.</p>
+        <p><b>(c)</b> $\\dfrac{60 - 50}{\\sigma} = 1.645 \\Rightarrow \\sigma = 6.08\\text{ g}$.</p>`,
+        tip:'Use the calculator’s Normal functions, but write down the distribution and the probability you’re finding for the method marks.' }
+    ], // end examples
   });
 })();

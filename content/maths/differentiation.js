@@ -42,6 +42,24 @@
           points:[{x:0,y:1,label:'max',dx:-0.2,dy:0.6},{x:2,y:-3,label:'min',dx:0,dy:-0.6},{x:1,y:-1,label:'inflection',dx:0.55,dy:0.45}],
           vlines:[{x:1},{x:2}] },
         cap:'$y\' = 0$ at $x = 0$ (max: $y\'\' = -6$) and $x = 2$ (min: $y\'\' = 6$). $y\'\' = 0$ and changes sign at $x = 1$: point of inflection, where $y\'$ is at its lowest.' },
-    ]
+    ],
+    examples:[
+{ title:'Stationary points and their nature', marks:6, source:'In the style of OCR MEI H640 Paper 1 (2023 Q5)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the stationary points of $y = x^3 - 6x^2 + 9x + 1$ and determine their nature.</p>`,
+        a:`<p>$\\dfrac{dy}{dx} = 3x^2 - 12x + 9 = 3(x-1)(x-3) = 0 \\Rightarrow x = 1$ or $3$.</p>
+        <p>$x = 1$: $y = 5$. $x = 3$: $y = 1$.</p>
+        <p>$\\dfrac{d^2y}{dx^2} = 6x - 12$. At $x = 1$: $-6 < 0$ → <b>maximum</b> $(1, 5)$. At $x = 3$: $6 > 0$ → <b>minimum</b> $(3, 1)$.</p>`,
+        tip:'If the second derivative is 0, it tells you nothing — check the sign of $dy/dx$ either side instead.' },
+      { title:'Tangent to a curve', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Find the equation of the tangent to $y = x\\ln x$ at the point where $x = e$.</p>`,
+        a:`<p>Product rule: $\\dfrac{dy}{dx} = 1\\cdot\\ln x + x\\cdot\\dfrac1x = \\ln x + 1$. At $x = e$: gradient $= 2$, and $y = e\\ln e = e$.</p>
+        <p>$y - e = 2(x - e) \\Rightarrow y = 2x - e$.</p>`,
+        tip:'Exact answers: leave $e$ as $e$.' },
+      { title:'Implicit differentiation', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Find the gradient of the curve $x^2 + xy + y^2 = 7$ at the point $(1, 2)$.</p>`,
+        a:`<p>Differentiate term by term: $2x + \\left(y + x\\dfrac{dy}{dx}\\right) + 2y\\dfrac{dy}{dx} = 0$.</p>
+        <p>At $(1,2)$: $2 + 2 + \\dfrac{dy}{dx}(1 + 4) = 0 \\Rightarrow \\dfrac{dy}{dx} = -\\dfrac45$.</p>`,
+        tip:'$xy$ needs the product rule; every $y$ term picks up a $dy/dx$.' }
+    ], // end examples
   });
 })();

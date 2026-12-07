@@ -37,6 +37,20 @@
           labels:[{x:20,y:4.6,html:'30°',cls:'small'},{x:20,y:10.9,html:'45°',cls:'small'},{x:17.7,y:16.2,html:'60°',cls:'small'},{x:10.3,y:20.1,html:'75°',cls:'small'}],
           points:[{x:U*U/g,y:0,label:'max range 40.8 m',dx:0,dy:1.1}] },
         cap:'45° goes furthest. Complementary angles (30° and 60°) give the same range. Steeper launches go higher and stay up longer.' },
-    ]
+    ],
+    examples:[
+{ title:'Projectile from ground level', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>A ball is kicked from level ground at $20\\text{ m s}^{-1}$ at $40^\\circ$ above the horizontal. Ignoring air resistance and taking $g = 9.8$, find (a) the time of flight, (b) the range, (c) the greatest height.</p>`,
+        a:`<p>$u_x = 20\\cos40^\\circ = 15.32$, $u_y = 20\\sin40^\\circ = 12.86\\text{ m s}^{-1}$.</p>
+        <p><b>(a)</b> $y = 0$: $12.86t - 4.9t^2 = 0 \\Rightarrow t = \\dfrac{12.86}{4.9} = 2.62\\text{ s}$.</p>
+        <p><b>(b)</b> Range $= 15.32\\times2.62 = 40.2\\text{ m}$.</p>
+        <p><b>(c)</b> $0 = 12.86^2 - 2(9.8)h \\Rightarrow h = 8.43\\text{ m}$.</p>`,
+        tip:'State your modelling assumptions if asked: ball is a particle, no air resistance, $g$ constant.' },
+      { title:'Equation of the trajectory', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>A particle is projected from the origin with speed $U$ at angle $\\theta$. Show that its path is $y = x\\tan\\theta - \\dfrac{gx^2}{2U^2\\cos^2\\theta}$.</p>`,
+        a:`<p>$x = U\\cos\\theta\\,t \\Rightarrow t = \\dfrac{x}{U\\cos\\theta}$. $y = U\\sin\\theta\\,t - \\tfrac12gt^2$.</p>
+        <p>Substitute: $y = U\\sin\\theta\\cdot\\dfrac{x}{U\\cos\\theta} - \\tfrac12g\\dfrac{x^2}{U^2\\cos^2\\theta} = x\\tan\\theta - \\dfrac{gx^2}{2U^2\\cos^2\\theta}$ ✓</p>`,
+        tip:'Eliminate $t$ between the horizontal and vertical equations.' }
+    ], // end examples
   });
 })();

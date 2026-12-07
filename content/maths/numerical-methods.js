@@ -38,6 +38,20 @@
           curves:[{ f:x=>x, color:'soft', dash:true, label:'$y = x$', labelAt:2.4, labelY:2.25 },{ f:x=>Math.cbrt(2*x+5), color:'acc', label:'$y = g(x)$', labelAt:0.9, labelY:2.1 }],
           segs: cob, points:[{x:1,y:1,label:'$x_0$',dx:0.1,dy:-0.12}] },
         cap:'$g\'(x)$ is small near the root (about 0.15), so the staircase closes in on 2.0946 quickly.' },
-    ]
+    ],
+    examples:[
+{ title:'Newton–Raphson', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>(a) Show that $x^3 - 2x - 5 = 0$ has a root between 2 and 3. [2] (b) Use Newton–Raphson with $x_0 = 2$ to find the root to 4 decimal places. [3]</p>`,
+        a:`<p><b>(a)</b> $\\text{f}(2) = -1 < 0$, $\\text{f}(3) = 16 > 0$. Change of sign, and $\\text{f}$ is continuous, so there is a root between 2 and 3.</p>
+        <p><b>(b)</b> $x_{n+1} = x_n - \\dfrac{x_n^3 - 2x_n - 5}{3x_n^2 - 2}$.</p>
+        <p>$x_1 = 2.1$, $x_2 = 2.094568$, $x_3 = 2.094551$, $x_4 = 2.094551$. Root $= 2.0946$ (4 d.p.).</p>`,
+        tip:'Say “continuous” in a change-of-sign argument. Stop when two iterates agree to the accuracy asked.' },
+      { title:'Trapezium rule', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Use the trapezium rule with 4 strips to estimate $\\displaystyle\\int_0^1 e^{x^2}dx$. State, with a reason, whether it is an over- or under-estimate.</p>`,
+        a:`<p>$h = 0.25$. $y$ values: $1,\\ 1.0645,\\ 1.2840,\\ 1.7551,\\ 2.7183$.</p>
+        <p>$\\approx \\tfrac12(0.25)\\{(1 + 2.7183) + 2(1.0645 + 1.2840 + 1.7551)\\} = 1.491$.</p>
+        <p><b>Over</b>-estimate: the curve is convex (bends upwards) on $[0, 1]$, so each trapezium’s top lies above the curve.</p>`,
+        tip:'More strips → better estimate. The true value is about 1.463.' }
+    ], // end examples
   });
 })();

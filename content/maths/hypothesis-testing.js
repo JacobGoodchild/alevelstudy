@@ -50,6 +50,20 @@
       { term:'Critical region', def:'The set of values of the test statistic that would lead to rejecting $\\text{H}_0$. The boundary value is the critical value.' },
       { term:'Acceptance region', def:'The values of the test statistic for which $\\text{H}_0$ is not rejected.' },
     ],
-    defsHint:'Standard terms; use them precisely.'
+    defsHint:'Standard terms; use them precisely.',
+    examples:[
+{ title:'Binomial hypothesis test', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>A company claims 30% of customers use its app. A manager thinks the true proportion is lower. In a random sample of 20 customers, 2 use the app. Test at the 5% level.</p>`,
+        a:`<p>$H_0: p = 0.3$, $H_1: p < 0.3$, where $p$ is the proportion of all customers who use the app.</p>
+        <p>Under $H_0$, $X \\sim \\text{B}(20, 0.3)$. $\\text{P}(X \\le 2) = 0.0355$.</p>
+        <p>$0.0355 < 0.05$, so reject $H_0$. There is sufficient evidence at the 5% level to suggest fewer than 30% of customers use the app.</p>`,
+        tip:'Define $p$ in context; compare a <b>tail</b> probability ($\\le 2$), not $\\text{P}(X = 2)$; finish with a non-definite conclusion in context.' },
+      { title:'Test for a Normal mean', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>Bags of flour should have mean mass 500 g; masses are Normal with $\\sigma = 12$ g. A random sample of 25 bags has mean 495.5 g. Test at the 5% level whether the mean has changed.</p>`,
+        a:`<p>$H_0: \\mu = 500$, $H_1: \\mu \\ne 500$ ($\\mu$ = mean mass of all bags). Two-tailed.</p>
+        <p>Under $H_0$, $\\bar X \\sim \\text{N}\\left(500, \\dfrac{12^2}{25}\\right)$. $z = \\dfrac{495.5 - 500}{12/5} = -1.875$.</p>
+        <p>Critical values $\\pm1.960$. $|-1.875| < 1.960$ (or: $p$-value $= 0.061 > 0.05$), so do not reject $H_0$. Insufficient evidence that the mean has changed.</p>`,
+        tip:'Two-tailed → 2.5% in each tail. The standard deviation of the sample mean is $\\sigma/\\sqrt n$.' }
+    ], // end examples
   });
 })();

@@ -41,6 +41,19 @@
           params:[{ fx:t=>t*t, fy:t=>2*t, t:[-2.2,2.2], color:'acc' }],
           points:[-2,-1,0,1,2].map(t=>({x:t*t,y:2*t,label:`$t=${t}$`,dx:0.55,dy:0})) },
         cap:'Eliminate $t$: $t = y/2$, so $x = y^2/4$, i.e. $y^2 = 4x$ — a parabola on its side.' },
-    ]
+    ],
+    examples:[
+{ title:'Circle: centre, radius, tangent', marks:6, source:'In the style of OCR MEI H640 Paper 2 (2023 Q2)',
+        q:`<p>A circle has equation $x^2 + y^2 - 6x + 10y + 9 = 0$. (a) Find the centre and radius. [3] (b) Show that $(6, -1)$ lies on the circle and find the equation of the tangent there, in the form $ax + by = c$. [3]</p>`,
+        a:`<p><b>(a)</b> Complete the square: $(x-3)^2 - 9 + (y+5)^2 - 25 + 9 = 0 \\Rightarrow (x-3)^2 + (y+5)^2 = 25$. Centre $(3, -5)$, radius $5$.</p>
+        <p><b>(b)</b> $(6-3)^2 + (-1+5)^2 = 9 + 16 = 25$ ✓. Gradient of radius $= \\dfrac{-1-(-5)}{6-3} = \\dfrac43$, so tangent gradient $= -\\dfrac34$.</p>
+        <p>$y + 1 = -\\tfrac34(x - 6) \\Rightarrow 4y + 4 = -3x + 18 \\Rightarrow 3x + 4y = 14$.</p>`,
+        tip:'Tangent ⟂ radius: multiply gradients to get −1.' },
+      { title:'Line meets curve (detailed reasoning)', marks:5, source:'In the style of OCR MEI H640 (“In this question you must show detailed reasoning”)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the coordinates of the points where the line $y = 2x - 4$ meets the curve $y = x^2 - 3x + 2$.</p>`,
+        a:`<p>$x^2 - 3x + 2 = 2x - 4 \\Rightarrow x^2 - 5x + 6 = 0 \\Rightarrow (x-2)(x-3) = 0$.</p>
+        <p>$x = 2$: $y = 0$. $x = 3$: $y = 2$. Points $(2, 0)$ and $(3, 2)$.</p>`,
+        tip:'“Detailed reasoning” means a calculator answer alone scores nothing — show the equation, its factorisation (or formula), and both $y$ values.' }
+    ], // end examples
   });
 })();

@@ -38,6 +38,23 @@
       { term:'Counter-example', def:'A single case for which a statement is false — enough to disprove a general statement.' },
       { term:'Proof by contradiction', def:'Assume the statement is false and show that this leads to something impossible.' },
     ],
-    defsHint:'Use the language precisely.'
+    defsHint:'Use the language precisely.',
+    examples:[
+{ title:'Proof by contradiction', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>Prove by contradiction that $\\sqrt2$ is irrational.</p>`,
+        a:`<p>Assume $\\sqrt2$ is rational: $\\sqrt2 = \\dfrac ab$, where $a, b$ are integers with no common factor.</p>
+        <p>Then $a^2 = 2b^2$, so $a^2$ is even, so $a$ is even. Write $a = 2k$: $4k^2 = 2b^2 \\Rightarrow b^2 = 2k^2$, so $b$ is even too.</p>
+        <p>Then $a$ and $b$ share the factor 2 — contradicting “no common factor”. So $\\sqrt2$ is irrational.</p>`,
+        tip:'State the assumption clearly at the start and the contradiction clearly at the end.' },
+      { title:'Proof by exhaustion / deduction', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Prove that $n^3 - n$ is divisible by 6 for every integer $n$.</p>`,
+        a:`<p>$n^3 - n = (n-1)n(n+1)$: the product of three consecutive integers.</p>
+        <p>Among any three consecutive integers, at least one is even and exactly one is a multiple of 3. So the product is divisible by 2 and by 3, hence by 6.</p>`,
+        tip:'Factorising first usually unlocks divisibility proofs.' },
+      { title:'Disproof by counter-example', marks:2, source:'In the style of OCR MEI H640',
+        q:`<p>Show that the statement “$n^2 + n + 41$ is prime for every positive integer $n$” is false.</p>`,
+        a:`<p>$n = 40$: $1600 + 40 + 41 = 1681 = 41^2$, which is not prime. One counter-example disproves the statement.</p>`,
+        tip:'Show the calculation <b>and</b> say why it isn’t prime.' }
+    ], // end examples
   });
 })();

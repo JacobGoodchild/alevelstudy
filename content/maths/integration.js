@@ -40,6 +40,29 @@
           shades:[{ f:x=>x, g:x=>x*x, from:0, to:1, color:'acc', opacity:0.25 }],
           curves:[{ f:x=>x, color:'pos', label:'$y = x$', labelAt:1.25, labelY:1.1 },{ f:x=>x*x, color:'neg', label:'$y = x^2$', labelAt:1.05, labelY:1.32 }] },
         cap:'$\\int_0^1 (x - x^2)\\,\\text{d}x = \\tfrac12 - \\tfrac13 = \\tfrac16$.' },
-    ]
+    ],
+    examples:[
+{ title:'Integration by parts', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Find the exact value of $\\displaystyle\\int_0^1 xe^{2x}\\,dx$.</p>`,
+        a:`<p>$u = x$, $\\dfrac{dv}{dx} = e^{2x}$, so $\\dfrac{du}{dx} = 1$, $v = \\tfrac12e^{2x}$.</p>
+        <p>$\\displaystyle\\int xe^{2x}dx = \\tfrac12xe^{2x} - \\int\\tfrac12e^{2x}dx = \\tfrac12xe^{2x} - \\tfrac14e^{2x}$.</p>
+        <p>$\\left[\\tfrac12xe^{2x} - \\tfrac14e^{2x}\\right]_0^1 = \\left(\\tfrac12e^2 - \\tfrac14e^2\\right) - \\left(0 - \\tfrac14\\right) = \\dfrac{e^2 + 1}{4}$.</p>`,
+        tip:'Choose $u$ to be the part that gets simpler when differentiated (here $x$).' },
+      { title:'Area between a line and a curve', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the area enclosed between $y = x^2$ and $y = 2x + 3$.</p>`,
+        a:`<p>Meet where $x^2 = 2x + 3 \\Rightarrow (x-3)(x+1) = 0 \\Rightarrow x = -1, 3$.</p>
+        <p>Area $= \\displaystyle\\int_{-1}^{3}(2x + 3 - x^2)\\,dx = \\left[x^2 + 3x - \\tfrac{x^3}{3}\\right]_{-1}^{3} = (9 + 9 - 9) - \\left(1 - 3 + \\tfrac13\\right) = 9 + \\tfrac53 = \\dfrac{32}{3}$.</p>`,
+        tip:'Top minus bottom, between the crossing points.' },
+      { title:'Separable differential equation', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>Solve $\\dfrac{dy}{dx} = 2xy$, given $y = 3$ when $x = 0$. Give $y$ in terms of $x$.</p>`,
+        a:`<p>Separate: $\\displaystyle\\int\\frac1y\\,dy = \\int2x\\,dx \\Rightarrow \\ln|y| = x^2 + c$.</p>
+        <p>$x = 0, y = 3$: $c = \\ln3$. So $\\ln y = x^2 + \\ln3 \\Rightarrow y = 3e^{x^2}$.</p>`,
+        tip:'Find $c$ before you exponentiate — or write $y = Ae^{x^2}$ and find $A$.' },
+      { title:'Integration by substitution', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Use the substitution $u = x^2 + 5$ to find the exact value of $\\displaystyle\\int_0^2 x\\sqrt{x^2+5}\\,dx$.</p>`,
+        a:`<p>$\\dfrac{du}{dx} = 2x$, so $x\\,dx = \\tfrac12du$. Limits: $x = 0 \\to u = 5$; $x = 2 \\to u = 9$.</p>
+        <p>$\\displaystyle\\int_5^9 \\tfrac12u^{1/2}du = \\left[\\tfrac13u^{3/2}\\right]_5^9 = \\tfrac13(27 - 5\\sqrt5) = 9 - \\dfrac{5\\sqrt5}{3}$.</p>`,
+        tip:'Change the limits to $u$-values — then you never need to substitute back.' }
+    ], // end examples
   });
 })();

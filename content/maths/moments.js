@@ -39,6 +39,21 @@
       { term:'Uniform rod / beam', def:'Mass evenly spread, so its weight acts at its midpoint.' },
       { term:'Rigid body', def:'An object whose size matters (so it can turn) but which doesn’t bend or stretch.' },
     ],
-    defsHint:'Modelling vocabulary.'
+    defsHint:'Modelling vocabulary.',
+    examples:[
+{ title:'Plank on two supports', marks:6, source:'In the style of OCR MEI H640 Paper 1 (2023 Q4)',
+        q:`<p>A uniform plank AB is 4.0 m long and weighs 60 N. It rests on supports at C, 0.5 m from A, and D, 1.0 m from B. A man of weight 700 N stands 2.0 m from A.</p>
+        <ol type="a"><li>Find the reaction forces at C and D. [4]</li><li>The man walks towards B. How far from A can he stand before the plank tips? [2]</li></ol>`,
+        a:`<p><b>(a)</b> Moments about C (C is 0.5 m from A; the weight and the man are both 1.5 m from C; D is 2.5 m from C):</p>
+        <p>$2.5R_D = 60(1.5) + 700(1.5) \\Rightarrow R_D = 456\\text{ N}$. Vertically: $R_C = 760 - 456 = 304\\text{ N}$.</p>
+        <p><b>(b)</b> On the point of tipping about D, $R_C = 0$. The plank’s weight is 1.0 m to the left of D. Moments about D: $700y = 60(1.0) \\Rightarrow y = 0.086\\text{ m}$ beyond D. So up to $3.09\\text{ m}$ from A.</p>`,
+        tip:'“About to tip” → the reaction at the other support becomes zero.' },
+      { title:'Ladder against a smooth wall', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>A uniform ladder of length 5 m and weight $W$ rests on rough ground against a smooth wall, at $60^\\circ$ to the ground. Find the least coefficient of friction for equilibrium.</p>`,
+        a:`<p>Wall reaction $S$ (horizontal); ground: normal $R = W$, friction $F = S$.</p>
+        <p>Moments about the foot: $S(5\\sin60^\\circ) = W(2.5\\cos60^\\circ) \\Rightarrow S = \\dfrac{W}{2\\tan60^\\circ} = 0.289W$.</p>
+        <p>Need $F \\le \\mu R$: $0.289W \\le \\mu W \\Rightarrow \\mu \\ge 0.289$.</p>`,
+        tip:'Least $\\mu$ ⇔ limiting equilibrium, $F = \\mu R$.' }
+    ], // end examples
   });
 })();

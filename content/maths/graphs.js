@@ -44,6 +44,17 @@
       { title:'Proportion', plot:{ w:320, h:240, x:[0,4], y:[0,4], xLabel:'$x$', yLabel:'$y$',
           curves:[ { f:x=>0.8*x, color:'acc', label:'$y = kx$', labelAt:3.3, labelY:2.3 }, { f:x=>1.5/x, from:0.38, to:4, color:'pos', label:'$y = \\tfrac kx$', labelAt:0.9, labelY:3.0 } ] },
         cap:'Direct proportion: straight line through the origin. Inverse proportion: $xy$ = constant.' },
-    ]
+    ],
+    examples:[
+{ title:'Describing transformations', marks:4, source:'In the style of OCR MEI H640 SAM Q2',
+        q:`<p>Describe a sequence of two transformations that maps the curve $y = x^3$ onto $y = 2(x - 1)^3$.</p>`,
+        a:`<p>A <b>translation</b> by vector $\\begin{pmatrix}1\\\\0\\end{pmatrix}$ (gives $y = (x-1)^3$), then a <b>stretch</b> parallel to the $y$-axis, scale factor 2.</p>`,
+        tip:'Full marks need the exact name (translation / stretch), the vector, and the direction and scale factor of the stretch.' },
+      { title:'Modulus equation', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Solve $|2x - 3| = x + 1$.</p>`,
+        a:`<p>Either $2x - 3 = x + 1 \\Rightarrow x = 4$, or $2x - 3 = -(x + 1) \\Rightarrow 3x = 2 \\Rightarrow x = \\tfrac23$.</p>
+        <p>Check both make $x + 1 \\ge 0$: yes. So $x = 4$ or $x = \\tfrac23$.</p>`,
+        tip:'Sketch $y = |2x - 3|$ (a V with vertex at $x = 1.5$) and the line — you can see there are two crossings, and spot any false roots.' }
+    ], // end examples
   });
 })();

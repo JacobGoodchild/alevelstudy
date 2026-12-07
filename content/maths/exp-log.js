@@ -39,6 +39,25 @@
           curves:[ { f:t=>Math.exp(0.35*t), color:'pos', label:'$e^{0.35t}$', labelAt:4.2, labelY:5.0 }, { f:t=>5*Math.exp(-0.6*t), color:'neg', label:'$5e^{-0.6t}$', labelAt:1.4, labelY:2.7 }, { f:t=>5-4*Math.exp(-0.8*t), color:'acc', label:'$5 - 4e^{-0.8t}$', labelAt:3.5, labelY:5.4 } ],
           hlines:[{y:5,color:'soft'}] },
         cap:'Growth, decay, and “approaches a limit” (e.g. a cooling or charging model levelling off at 5).' },
-    ]
+    ],
+    examples:[
+{ title:'Disguised quadratic', marks:4, source:'In the style of OCR MEI H640 Paper 1 (2023 Q9)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Solve $3^{2x} - 4\\times3^x + 3 = 0$.</p>`,
+        a:`<p>Let $u = 3^x$, so $3^{2x} = u^2$: $u^2 - 4u + 3 = 0 \\Rightarrow (u-1)(u-3) = 0$.</p>
+        <p>$3^x = 1 \\Rightarrow x = 0$; $3^x = 3 \\Rightarrow x = 1$.</p>`,
+        tip:'Spot $a^{2x} = (a^x)^2$. If one root were negative you’d reject it — $3^x$ is always positive.' },
+      { title:'Exponential growth model', marks:6, source:'In the style of OCR MEI H640 Paper 1 (2023 Q11 — a modelling question)',
+        q:`<p>The number of bacteria $P$ after $t$ hours is modelled by $P = Ae^{kt}$. Initially $P = 200$; after 5 hours $P = 350$.</p>
+        <ol type="a"><li>Find $A$ and $k$. [3]</li><li>Find when the model predicts 1000 bacteria. [2]</li><li>Give one reason why the model may not be suitable for large $t$. [1]</li></ol>`,
+        a:`<p><b>(a)</b> $t = 0$: $A = 200$. $350 = 200e^{5k} \\Rightarrow k = \\tfrac15\\ln1.75 = 0.112$.</p>
+        <p><b>(b)</b> $1000 = 200e^{0.112t} \\Rightarrow t = \\dfrac{\\ln5}{0.1119} = 14.4$ hours.</p>
+        <p><b>(c)</b> It predicts unlimited growth; in reality food/space run out and the population levels off.</p>`,
+        tip:'Keep $k$ unrounded (or exact, $\\tfrac15\\ln1.75$) in later parts. Criticising a model = say what it predicts that can’t really happen.' },
+      { title:'Using a log–log graph', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>It is thought that $y = ax^n$. A graph of $\\ln y$ against $\\ln x$ is a straight line with gradient 1.5 and intercept 0.70 on the $\\ln y$ axis. Find $a$ and $n$.</p>`,
+        a:`<p>Take logs: $\\ln y = \\ln a + n\\ln x$ — a straight line with gradient $n$ and intercept $\\ln a$.</p>
+        <p>$n = 1.5$; $\\ln a = 0.70 \\Rightarrow a = e^{0.70} = 2.01$. So $y = 2.01x^{1.5}$.</p>`,
+        tip:'$y = ax^n$ → plot $\\ln y$ vs $\\ln x$. $y = ab^x$ → plot $\\ln y$ vs $x$ (gradient $\\ln b$).' }
+    ], // end examples
   });
 })();

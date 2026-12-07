@@ -42,6 +42,20 @@
         <tr><td>B $\\tfrac25$</td><td>R $\\tfrac34$</td><td>BR</td><td>$\\tfrac{6}{20}$</td></tr>
         <tr><td></td><td>B $\\tfrac14$</td><td>BB</td><td>$\\tfrac{2}{20}$</td></tr></table></div>
         <p class="note">P(one of each) $= \\tfrac{6}{20} + \\tfrac{6}{20} = \\tfrac35$. Second-branch probabilities change because the first ball isn’t replaced.</p></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Independence and conditional probability', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>$\\text{P}(A) = 0.4$, $\\text{P}(B) = 0.5$, $\\text{P}(A\\cup B) = 0.7$. (a) Find $\\text{P}(A\\cap B)$. (b) Are $A$ and $B$ independent? (c) Find $\\text{P}(A \\mid B)$.</p>`,
+        a:`<p><b>(a)</b> $\\text{P}(A\\cap B) = 0.4 + 0.5 - 0.7 = 0.2$.</p>
+        <p><b>(b)</b> $\\text{P}(A)\\text{P}(B) = 0.2 = \\text{P}(A\\cap B)$, so yes, independent.</p>
+        <p><b>(c)</b> $\\text{P}(A\\mid B) = \\dfrac{0.2}{0.5} = 0.4$ (equal to $\\text{P}(A)$, as expected for independent events).</p>`,
+        tip:'Always test independence with numbers: does $\\text{P}(A\\cap B) = \\text{P}(A)\\text{P}(B)$?' },
+      { title:'Without replacement', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>A bag has 5 red and 3 blue counters. Two are taken without replacement. Find the probability that (a) both are red, (b) they are different colours, (c) the second is red given that they are different colours.</p>`,
+        a:`<p><b>(a)</b> $\\tfrac58\\times\\tfrac47 = \\tfrac{20}{56} = \\tfrac5{14}$.</p>
+        <p><b>(b)</b> RB + BR $= \\tfrac58\\cdot\\tfrac37 + \\tfrac38\\cdot\\tfrac57 = \\tfrac{30}{56} = \\tfrac{15}{28}$.</p>
+        <p><b>(c)</b> $\\text{P}(\\text{BR}) \\div \\text{P}(\\text{different}) = \\tfrac{15}{56}\\div\\tfrac{30}{56} = \\tfrac12$.</p>`,
+        tip:'A tree diagram keeps the second-pick probabilities right.' }
+    ], // end examples
   });
 })();

@@ -47,6 +47,25 @@
                    { f:t=>3*Math.cos(t)+4*Math.sin(t), color:'acc', width:2.4 } ],
           points:[{x:0.927,y:5,label:'max 5 at $\\theta = \\alpha$',dx:1.3,dy:0.3}] },
         cap:'$R = \\sqrt{3^2 + 4^2} = 5$, $\\tan\\alpha = \\tfrac43$, $\\alpha \\approx 0.927$. Max 5 when $\\theta = \\alpha$, min −5 when $\\theta = \\alpha + \\pi$.' },
-    ]
+    ],
+    examples:[
+{ title:'Trig equation using an identity', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Solve $2\\cos^2x + 3\\sin x = 3$ for $0^\\circ \\le x \\le 360^\\circ$.</p>`,
+        a:`<p>Use $\\cos^2x = 1 - \\sin^2x$: $2 - 2\\sin^2x + 3\\sin x = 3 \\Rightarrow 2\\sin^2x - 3\\sin x + 1 = 0$.</p>
+        <p>$(2\\sin x - 1)(\\sin x - 1) = 0 \\Rightarrow \\sin x = \\tfrac12$ or $\\sin x = 1$.</p>
+        <p>$\\sin x = \\tfrac12$: $x = 30^\\circ, 150^\\circ$. $\\sin x = 1$: $x = 90^\\circ$.</p>`,
+        tip:'Get everything in one trig function, then it’s a quadratic. Use the sine graph to find every solution in the range.' },
+      { title:'The R form', marks:5, source:'In the style of OCR MEI H640',
+        q:`<p>(a) Express $3\\sin x + 4\\cos x$ in the form $R\\sin(x + \\alpha)$, with $R > 0$ and $0 < \\alpha < 90^\\circ$. [3] (b) Hence state the maximum value and the smallest positive $x$ at which it occurs. [2]</p>`,
+        a:`<p><b>(a)</b> $R\\sin(x+\\alpha) = R\\sin x\\cos\\alpha + R\\cos x\\sin\\alpha$. So $R\\cos\\alpha = 3$, $R\\sin\\alpha = 4$.</p>
+        <p>$R = \\sqrt{3^2 + 4^2} = 5$; $\\tan\\alpha = \\tfrac43 \\Rightarrow \\alpha = 53.1^\\circ$. So $5\\sin(x + 53.1^\\circ)$.</p>
+        <p><b>(b)</b> Max $= 5$ when $x + 53.1^\\circ = 90^\\circ$, i.e. $x = 36.9^\\circ$.</p>`,
+        tip:'Expand with the compound-angle formula and match coefficients — don’t try to remember which way round $\\tan\\alpha$ goes.' },
+      { title:'Small-angle approximation', marks:3, source:'In the style of OCR MEI H640',
+        q:`<p>Show that, for small $\\theta$ (in radians), $\\dfrac{1 - \\cos 2\\theta}{\\theta\\tan\\theta} \\approx 2$.</p>`,
+        a:`<p>$\\cos 2\\theta \\approx 1 - \\tfrac12(2\\theta)^2 = 1 - 2\\theta^2$, so $1 - \\cos2\\theta \\approx 2\\theta^2$. And $\\theta\\tan\\theta \\approx \\theta^2$.</p>
+        <p>So the expression $\\approx \\dfrac{2\\theta^2}{\\theta^2} = 2$ ✓</p>`,
+        tip:'Replace the whole angle: $\\cos 2\\theta \\approx 1 - \\tfrac12(2\\theta)^2$, not $1 - 2\\cdot\\tfrac12\\theta^2$.' }
+    ], // end examples
   });
 })();
