@@ -83,4 +83,8 @@ window.ATLAS_READY = [
   'cs/fsm-languages',
   'cs/complexity',
   'cs/turing',
+  'cs/number-systems',
+  'cs/binary',
+  'cs/coding',
+  'cs/representing-data',
 ];

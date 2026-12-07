@@ -154,7 +154,7 @@
       mounts.push(()=> renderFormulas(document.getElementById('m-form'), d.formulas));
     }
     if (d.graphs && d.graphs.length){
-      html += sec(d.graphsTitle||'Graphs and visuals', d.graphsHint||'Drawn from the real equations', `<div id="m-graphs"></div>`);
+      html += sec(d.graphsTitle||'Graphs and visuals', (d.graphsHint!=null?d.graphsHint:'Drawn from the real equations'), `<div id="m-graphs"></div>`);
       mounts.push(()=> renderGraphs(document.getElementById('m-graphs'), d.graphs));
     }
     if (d.defs && d.defs.length){

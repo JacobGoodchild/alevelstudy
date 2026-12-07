@@ -37,9 +37,9 @@
     graphs:[
       { title:'How the work grows with $n$', wide:true, plot:{ w:640, h:280, x:[0,12], y:[0,80], xLabel:'$n$', yLabel:'steps',
           curves:[ { f:n=>3, color:'soft', label:'$O(1)$', labelAt:11.3, labelY:6 },
-                   { f:n=>n<=0?0:4*Math.log2(n), from:0.5, color:'acc', label:'$O(\\log n)$', labelAt:11.3, labelY:19 },
+                   { f:n=>4*Math.log2(n), from:1, color:'acc', label:'$O(\\log n)$', labelAt:11.3, labelY:19 },
                    { f:n=>4*n, color:'neg', label:'$O(n)$', labelAt:11.3, labelY:50 },
-                   { f:n=>n*n, color:'purple', label:'$O(n^2)$', labelAt:8.3, labelY:75 },
+                   { f:n=>n*n, color:'purple', label:'$O(n^2)$', labelAt:7.6, labelY:72 },
                    { f:n=>Math.pow(2,n), color:'pos', label:'$O(2^n)$', labelAt:5.4, labelY:68 } ],
           ticks:{ x:[2,4,6,8,10,12].map(v=>({v,label:String(v)})), y:[20,40,60,80].map(v=>({v,label:String(v)})) } },
         cap:'Constants are just there to separate the curves. Exponential overtakes every polynomial eventually: at $n = 30$, $n^2 = 900$ but $2^n \\approx 10^9$.' },
