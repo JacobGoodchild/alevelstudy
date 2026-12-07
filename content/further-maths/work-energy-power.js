@@ -1,0 +1,53 @@
+/* Further Maths · Y431 Mechanics Minor · Work, energy and power */
+(function(){
+  Atlas.register('further-maths/work-energy-power', {
+    intro:'Instead of tracking forces and accelerations moment by moment, track <b>energy</b>. Work is how forces put energy in or take it out. If only gravity does work, mechanical energy is conserved. If friction or resistance acts, the work–energy principle tells you how much is lost. Power is how fast work is done — and it sets a vehicle’s top speed.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'W', col:2, row:1, cls:'core', t:'Work done by a force', x:'$Fs\\cos\\theta$ · zero if ⟂ to motion' },
+        { id:'ke', col:1, row:2, cls:'soft', t:'Kinetic energy', x:'$\\tfrac12mv^2$' },
+        { id:'pe', col:3, row:2, cls:'soft', t:'Gravitational PE', x:'$mgh$ above a chosen zero level' },
+        { id:'wep', col:1, row:3, cls:'core', t:'Work–energy principle', x:'total work by all external forces = gain in KE' },
+        { id:'coe', col:3, row:3, cls:'core', t:'Conservation of energy', x:'only conservative forces (gravity) do work' },
+        { id:'P', col:2, row:3, cls:'soft', t:'Power', x:'rate of doing work: $P = Fv$' },
+        { id:'vmax', col:2, row:4, t:'Maximum speed', x:'driving force = resistance' },
+      ],
+      links:[
+        { from:'W', to:'ke', label:'' }, { from:'W', to:'pe', label:'' }, { from:'ke', to:'wep', label:'' }, { from:'pe', to:'coe', label:'' },
+        { from:'W', to:'P', label:'per second', strong:true }, { from:'P', to:'vmax', label:'' },
+      ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Work and energy', items:[
+          { id:'W', tex:'W=Fs\\cos\\theta', label:'$\\theta$ = angle between force and displacement', src:'memorise' },
+          { id:'KE', tex:'\\text{KE}=\\tfrac12mv^2', label:'', src:'memorise' },
+          { id:'GPE', tex:'\\text{GPE}=mgh', label:'', src:'memorise' } ]},
+        { id:'g2', col:2, row:1, title:'Principles', items:[
+          { id:'wep', tex:'\\sum W_\\text{ext}=\\tfrac12mv^2-\\tfrac12mu^2', label:'include weight’s work, or use GPE instead — not both', src:'memorise' },
+          { id:'coe', tex:'\\text{KE}+\\text{GPE}=\\text{constant}', label:'when no dissipative forces do work', src:'memorise' } ]},
+        { id:'g3', col:3, row:1, title:'Power', items:[
+          { id:'Pd', tex:'P=\\frac{W}{t}', label:'average power', src:'memorise' },
+          { id:'Fv', tex:'P=Fv', label:'power of a force = force × velocity component along it', src:'memorise' },
+          { id:'vm', tex:'v_\\text{max}:\\ \\frac Pv=R', label:'driving force $D = P/v$ balances resistance', src:'derived' } ]},
+      ],
+      links:[ { from:'KE', to:'wep', label:'' }, { from:'GPE', to:'coe', label:'' }, { from:'Pd', to:'Fv', label:'$W = Fs$, $s/t = v$' }, { from:'Fv', to:'vm', label:'' } ],
+      note:'“Power developed by a car” in an exam means the power of the <b>driving force</b> — the useful power — not the engine’s total output.'
+    },
+    graphs:[
+      { title:'Top speed: driving force against resistance', plot:{ w:340, h:240, x:[0,50], y:[0,3000], xLabel:'$v$ / m s⁻¹', yLabel:'force / N',
+          curves:[ { f:v=>30000/v, from:9, to:50, color:'acc', label:'$D = \\dfrac{30\\,000}{v}$', labelAt:15, labelY:2550 },
+                   { f:v=>400+0.6*v*v, from:0, to:50, color:'neg', label:'resistance $400 + 0.6v^2$', labelAt:30, labelY:1900 } ],
+          points:[{x:30.9,y:30000/30.9,label:'$v_\\text{max}\\approx 31$',dx:4,dy:-480}],
+          ticks:{ x:[10,20,30,40].map(v=>({v,label:String(v)})), y:[1000,2000].map(v=>({v,label:String(v)})) } },
+        cap:'A car with 30 kW driving power. Below the crossing $D$ > resistance so it speeds up; at the crossing it can go no faster. Solve $30000/v = 400 + 0.6v^2$: $v \\approx 30.9$ m s⁻¹.' },
+    ],
+    defs:[
+      { term:'Work–energy principle', def:'The total work done by all the external forces acting on a body is equal to the increase in the kinetic energy of the body.' },
+      { term:'Conservative force', def:'A force (such as gravity) for which the work done depends only on the start and end positions, so the energy can be recovered as potential energy.' },
+      { term:'Dissipative force', def:'A force (such as friction or air resistance) whose work turns mechanical energy into other forms (heat, sound) that can’t be recovered.' },
+      { term:'Power', def:'The rate at which a force does work. Power = (force) × (component of velocity in the direction of the force).', unit:'W' },
+    ],
+    defsHint:'From the spec’s notes.'
+  });
+})();

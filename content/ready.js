@@ -41,4 +41,9 @@ window.ATLAS_READY = [
   'further-maths/polar',
   'further-maths/hyperbolic',
   'further-maths/differential-equations',
+  'further-maths/dimensional-analysis',
+  'further-maths/fm-forces',
+  'further-maths/work-energy-power',
+  'further-maths/momentum-impulse',
+  'further-maths/centre-of-mass',
 ];
