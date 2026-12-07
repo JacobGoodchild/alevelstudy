@@ -53,4 +53,11 @@ window.ATLAS_READY = [
   'further-maths/groups',
   'further-maths/fm-eigen',
   'further-maths/multivariable',
+  'maths/proof',
+  'maths/algebra',
+  'maths/functions',
+  'maths/graphs',
+  'maths/coordinate-geometry',
+  'maths/sequences-series',
+  'maths/trigonometry',
 ];

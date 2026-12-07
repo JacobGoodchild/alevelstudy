@@ -1,0 +1,46 @@
+/* Maths · Pure · Coordinate geometry */
+(function(){
+  const box = (x0,x1,y0, extra) => { const w=320,h=300,m={l:24,r:20,t:20,b:24}; const y1=y0+(x1-x0)*(h-m.t-m.b)/(w-m.l-m.r);
+    return Object.assign({ w,h,x:[x0,x1],y:[y0,y1],margin:m }, extra||{}); };
+  Atlas.register('maths/coordinate-geometry', {
+    intro:'Straight lines need a <b>gradient</b> and a point. Circles need a <b>centre</b> and a <b>radius</b> — complete the square to find them. Circle facts (a tangent is perpendicular to the radius; the perpendicular bisector of a chord passes through the centre) turn into gradient calculations. Parametric equations describe a curve by giving $x$ and $y$ separately in terms of $t$.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'line', col:1, row:1, cls:'core', t:'Straight lines', x:'$y - y_1 = m(x - x_1)$' },
+        { id:'grad', col:1, row:2, cls:'soft', t:'Gradients', x:'parallel: equal · perpendicular: $m_1m_2 = -1$' },
+        { id:'circ', col:2, row:1, cls:'core', t:'Circles', x:'$(x-a)^2 + (y-b)^2 = r^2$' },
+        { id:'facts', col:2, row:2, cls:'soft', t:'Circle facts', x:'tangent ⟂ radius · angle in semicircle 90° · ⟂ bisector of chord through centre' },
+        { id:'int', col:3, row:2, t:'Intersections', x:'substitute → quadratic → discriminant' },
+        { id:'par', col:3, row:1, cls:'soft', t:'Parametric equations', x:'$x = f(t)$, $y = g(t)$ · eliminate $t$ for Cartesian' },
+      ],
+      links:[ { from:'line', to:'grad', label:'' }, { from:'circ', to:'facts', label:'' }, { from:'grad', to:'facts', label:'', strong:true }, { from:'circ', to:'int', label:'' }, { from:'par', to:'int', label:'' } ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Lines', items:[
+          { id:'m', tex:'m=\\frac{y_2-y_1}{x_2-x_1}', label:'', src:'memorise' },
+          { id:'eq', tex:'y-y_1=m(x-x_1)', label:'also $ax + by + c = 0$', src:'memorise' },
+          { id:'perp', tex:'m_1m_2=-1', label:'perpendicular', src:'memorise' } ]},
+        { id:'g2', col:2, row:1, title:'Distance and midpoint', items:[
+          { id:'d', tex:'d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}', label:'', src:'memorise' },
+          { id:'mid', tex:'\\left(\\tfrac{x_1+x_2}2,\\ \\tfrac{y_1+y_2}2\\right)', label:'midpoint', src:'memorise' } ]},
+        { id:'g3', col:3, row:1, title:'Circles', items:[
+          { id:'c', tex:'(x-a)^2+(y-b)^2=r^2', label:'centre $(a, b)$, radius $r$', src:'memorise' },
+          { id:'cg', tex:'x^2+y^2+2gx+2fy+c=0', label:'complete the square: centre $(-g, -f)$, $r = \\sqrt{g^2+f^2-c}$', src:'derived' } ]},
+      ],
+      links:[ { from:'m', to:'eq', label:'' }, { from:'eq', to:'perp', label:'' }, { from:'d', to:'c', label:'Pythagoras', strong:true }, { from:'c', to:'cg', label:'expand' } ],
+      note:'None of these are in the formulae list.'
+    },
+    graphs:[
+      { title:'Tangent to a circle', plot: box(-1,7,-1,{ xLabel:'$x$', yLabel:'$y$',
+          params:[{ fx:t=>3+2.5*Math.cos(t), fy:t=>2+2.5*Math.sin(t), t:[0,2*Math.PI], color:'acc' }],
+          segs:[ {x1:3,y1:2,x2:4.5,y2:4,color:'pos',width:2}, {x1:4.5-2.4,y1:4+1.8,x2:4.5+2.4,y2:4-1.8,color:'neg',width:2} ],
+          points:[{x:3,y:2,label:'$C(3, 2)$',dx:-0.4,dy:-0.45},{x:4.5,y:4,label:'$P(4.5, 4)$',dx:0.9,dy:0.35}] }),
+        cap:'Radius $CP$ has gradient $\\tfrac{2}{1.5} = \\tfrac43$, so the tangent at $P$ has gradient $-\\tfrac34$: $y - 4 = -\\tfrac34(x - 4.5)$.' },
+      { title:'Parametric: $x = t^2$, $y = 2t$', plot:{ w:320, h:300, x:[-0.5,5], y:[-4.5,4.5], xLabel:'$x$', yLabel:'$y$',
+          params:[{ fx:t=>t*t, fy:t=>2*t, t:[-2.2,2.2], color:'acc' }],
+          points:[-2,-1,0,1,2].map(t=>({x:t*t,y:2*t,label:`$t=${t}$`,dx:0.55,dy:0})) },
+        cap:'Eliminate $t$: $t = y/2$, so $x = y^2/4$, i.e. $y^2 = 4x$ — a parabola on its side.' },
+    ]
+  });
+})();

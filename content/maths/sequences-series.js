@@ -1,0 +1,45 @@
+/* Maths · Pure · Sequences and series */
+(function(){
+  Atlas.register('maths/sequences-series', {
+    intro:'An <b>arithmetic</b> sequence adds the same amount each time; a <b>geometric</b> one multiplies by the same amount. Each has a formula for the $n$th term and for the sum. Geometric series with $|r| \\lt 1$ have a finite sum to infinity. The <b>binomial expansion</b> multiplies out $(a + b)^n$ — exactly for whole-number $n$, as an infinite series otherwise.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'seq', col:2, row:1, cls:'core', t:'Sequences', x:'$n$th term $u_n$ · recurrence $u_{n+1} = f(u_n)$' },
+        { id:'ap', col:1, row:2, cls:'soft', t:'Arithmetic', x:'add $d$ · $u_n = a + (n-1)d$' },
+        { id:'gp', col:2, row:2, cls:'soft', t:'Geometric', x:'multiply by $r$ · $u_n = ar^{n-1}$' },
+        { id:'inf', col:2, row:3, t:'Sum to infinity', x:'only if $|r| \\lt 1$' },
+        { id:'beh', col:3, row:2, t:'Behaviour', x:'increasing · decreasing · periodic' },
+        { id:'bin', col:1, row:3, cls:'core', t:'Binomial expansion', x:'$(a + b)^n$ · $(1 + x)^n$ for any $n$' },
+        { id:'sig', col:3, row:3, t:'Sigma notation', x:'$\\sum_{r=1}^n u_r$' },
+      ],
+      links:[ { from:'seq', to:'ap', label:'' }, { from:'seq', to:'gp', label:'' }, { from:'gp', to:'inf', label:'', strong:true }, { from:'seq', to:'beh', label:'' }, { from:'gp', to:'sig', label:'' } ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Arithmetic', items:[
+          { id:'an', tex:'u_n=a+(n-1)d', label:'', src:'memorise' },
+          { id:'as', tex:'S_n=\\tfrac12n(a+l)=\\tfrac12n\\{2a+(n-1)d\\}', label:'', src:'booklet' } ]},
+        { id:'g2', col:2, row:1, title:'Geometric', items:[
+          { id:'gn', tex:'u_n=ar^{n-1}', label:'', src:'memorise' },
+          { id:'gs', tex:'S_n=\\frac{a(1-r^n)}{1-r}', label:'', src:'booklet' },
+          { id:'gi', tex:'S_\\infty=\\frac{a}{1-r},\\ |r|\\lt1', label:'', src:'booklet' } ]},
+        { id:'g3', col:3, row:1, title:'Binomial', items:[
+          { id:'bn', tex:'(a+b)^n=\\sum_{r=0}^n {}^n C_r\\,a^{n-r}b^r', label:'$n$ a positive integer · ${}^nC_r = \\frac{n!}{r!(n-r)!}$', src:'booklet' },
+          { id:'bx', tex:'(1+x)^n=1+nx+\\frac{n(n-1)}{2!}x^2+\\cdots', label:'any rational $n$, valid for $|x| \\lt 1$', src:'booklet' } ]},
+      ],
+      links:[ { from:'an', to:'as', label:'' }, { from:'gn', to:'gs', label:'' }, { from:'gs', to:'gi', label:'$r^n\\to0$', strong:true } ],
+      note:'<b>Validity:</b> $(2 + 3x)^{-1} = \\tfrac12(1 + \\tfrac32x)^{-1}$ is valid for $|\\tfrac32x| \\lt 1$, i.e. $|x| \\lt \\tfrac23$. Always take out the factor so the bracket starts with 1.'
+    },
+    graphs:[
+      { title:'Partial sums of $1 + \\tfrac12 + \\tfrac14 + \\cdots$', plot:{ w:320, h:230, x:[0,10.5], y:[0,2.3], xLabel:'$n$', yLabel:'$S_n$',
+          points: Array.from({length:10},(_,i)=>({x:i+1,y:2*(1-Math.pow(0.5,i+1)),r:3.5,color:'acc'})),
+          hlines:[{y:2,label:'$S_\\infty = 2$',labelX:9.3,cls:'small'}] },
+        cap:'$a = 1$, $r = \\tfrac12$: $S_n = 2(1 - \\tfrac1{2^n}) \\to 2$.' },
+      { title:'$(1 + x)^{-1}$ and its expansion', plot:{ w:320, h:230, x:[-1.5,1.5], y:[-1,5], xLabel:'$x$', yLabel:'$y$',
+          curves:[ { f:x=>1/(1+x), from:-0.83, to:1.5, color:'ink', width:2.4, label:'$\\frac1{1+x}$', labelAt:-0.6, labelY:4.3 },
+                   { f:x=>1-x+x*x-x*x*x, color:'acc', label:'$1 - x + x^2 - x^3$', labelAt:0.8, labelY:-0.6 } ],
+          vlines:[{x:-1},{x:1}] },
+        cap:'Close for $|x| \\lt 1$ (between the dashed lines); useless outside.' },
+    ]
+  });
+})();
