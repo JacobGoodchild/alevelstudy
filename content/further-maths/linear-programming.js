@@ -83,7 +83,17 @@
         <tr><td>1</td><td>−2</td><td>−3</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr><tr><td>0</td><td>1</td><td>3</td><td>0</td><td>1</td><td>6</td></tr></table></div>
         <p>Ratios: $4/1 = 4$, $6/3 = 2$ → pivot on the 3 (row 3). New row 3 $= \\tfrac13$ old: $(0, \\tfrac13, 1, 0, \\tfrac13, 2)$. Row 2 $-$ new row 3: $(0, \\tfrac23, 0, 1, -\\tfrac13, 2)$. Row 1 $+ 3\\times$new row 3: $(1, -1, 0, 0, 1, 6)$.</p>
         <p>Now $P = 6$ at $(0, 2)$. The $-1$ in the $x$ column shows $P$ can still increase — a second iteration reaches $P = 9$.</p>`,
-        tip:'Pivot row = smallest non-negative ratio. Stop when the objective row has no negative entries.' }
+        tip:'Pivot row = smallest non-negative ratio. Stop when the objective row has no negative entries.' },
+{ title:'Formulating a linear programme', marks:5, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>A bakery makes $x$ trays of bread and $y$ trays of rolls each day. A tray of bread needs 3 kg of flour and 20 minutes of oven time; a tray of rolls needs 2 kg of flour and 30 minutes of oven time. There are 60 kg of flour and 10 hours of oven time each day. At least as many trays of bread as rolls must be made. Profit is £12 per tray of bread and £15 per tray of rolls. Formulate this as a linear programming problem.</p>`,
+        a:`<p>Variables: $x$ = trays of bread, $y$ = trays of rolls, each day.</p>
+        <p>Maximise $P = 12x + 15y$</p>
+        <p>subject to:</p>
+        <ul><li>flour: $3x + 2y \\le 60$</li>
+        <li>oven time (in minutes): $20x + 30y \\le 600$, i.e. $2x + 3y \\le 60$</li>
+        <li>bread at least rolls: $x \\ge y$</li>
+        <li>$x \\ge 0$, $y \\ge 0$.</li></ul>`,
+        tip:'Define the variables in words, make the units match (10 hours = 600 minutes), and remember the non-negativity constraints.' }
     ], // end examples
   });
 })();

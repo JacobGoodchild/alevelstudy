@@ -70,7 +70,14 @@
         q:`<p>The speed $v$ of waves on a string may depend on the tension $F$ and the mass per unit length $\\mu$. Find the form of the relationship.</p>`,
         a:`<p>$v = kF^a\\mu^b$. $[F] = \\text{MLT}^{-2}$, $[\\mu] = \\text{ML}^{-1}$, $[v] = \\text{LT}^{-1}$.</p>
         <p>M: $a + b = 0$. T: $-2a = -1 \\Rightarrow a = \\tfrac12$, $b = -\\tfrac12$. Check L: $a - b = 1$ ✓. So $v = k\\sqrt{F/\\mu}$.</p>`,
-        tip:'Use the third equation as a check — if it fails, the proposed variables are wrong.' }
+        tip:'Use the third equation as a check — if it fails, the proposed variables are wrong.' },
+{ title:'Finding the powers in a drag formula', marks:5, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>The drag force $F$ on a moving car is modelled as $F = k\\rho^a v^b A^c$, where $\\rho$ is the density of air, $v$ the speed, $A$ the frontal area and $k$ a dimensionless constant. Use dimensional analysis to find $a$, $b$ and $c$.</p>`,
+        a:`<p>$[F] = \\text{MLT}^{-2}$, $[\\rho] = \\text{ML}^{-3}$, $[v] = \\text{LT}^{-1}$, $[A] = \\text{L}^2$.</p>
+        <p>$\\text{MLT}^{-2} = (\\text{ML}^{-3})^a(\\text{LT}^{-1})^b(\\text{L}^2)^c$.</p>
+        <p>M: $a = 1$. T: $-b = -2 \\Rightarrow b = 2$. L: $-3a + b + 2c = 1 \\Rightarrow -3 + 2 + 2c = 1 \\Rightarrow c = 1$.</p>
+        <p>So $F = k\\rho v^2 A$.</p>`,
+        tip:'Solve M and T first: they usually give single powers straight away. Then L gives the last one.' }
     ], // end examples
   });
 })();

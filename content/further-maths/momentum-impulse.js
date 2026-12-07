@@ -67,6 +67,13 @@
         <p>Impulse = change in momentum $= 0.20(6.0) - 0.20(-8.0) = 2.8\\text{ N s}$, away from the wall.</p>
         <p>KE lost $= \\tfrac12(0.20)(64) - \\tfrac12(0.20)(36) = 6.4 - 3.6 = 2.8\\text{ J}$.</p>`,
         tip:'Take one direction as positive — the velocity changes sign, so the change in momentum is a sum, not a difference. $e = 0$ means the bodies coalesce.' },
+{ title:'Impulse from a bat; particles that coalesce', marks:6, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>(a) A ball of mass 0.2 kg moving at 15 m s$^{-1}$ is hit straight back along its path at 25 m s$^{-1}$. Find the impulse on the ball, and the mean force if contact lasts 0.01 s. [3]</p>
+        <p>(b) A particle of mass 3 kg moving at 4 m s$^{-1}$ hits a particle of mass 2 kg at rest, and they coalesce. Find their common speed and the kinetic energy lost. [3]</p>`,
+        a:`<p><b>(a)</b> Take the final direction as positive: $I = mv - mu = 0.2(25) - 0.2(-15) = 8\\text{ N s}$. Mean force $= \\dfrac{8}{0.01} = 800\\text{ N}$.</p>
+        <p><b>(b)</b> Momentum: $3(4) = 5v \\Rightarrow v = 2.4\\text{ m s}^{-1}$.</p>
+        <p>KE before $= \\tfrac12(3)(16) = 24\\text{ J}$; after $= \\tfrac12(5)(2.4)^2 = 14.4\\text{ J}$; lost $= 9.6\\text{ J}$.</p>`,
+        tip:'Choose a positive direction and stick to it: the ball’s velocity changes sign, which is why the impulse is so large.' },
     ], // end examples
   });
 })();

@@ -55,7 +55,15 @@
         a:`<p>Sum: $3\\alpha = 9 \\Rightarrow \\alpha = 3$.</p>
         <p>Pairs: $(3-d)3 + (3-d)(3+d) + 3(3+d) = 23 \\Rightarrow 9 - 3d + 9 - d^2 + 9 + 3d = 23 \\Rightarrow d^2 = 4$, $d = 2$.</p>
         <p>Roots 1, 3, 5. Product $= 15 = -c \\Rightarrow c = -15$.</p>`,
-        tip:'For $ax^3 + bx^2 + cx + d$: $\\sum\\alpha = -b/a$, $\\sum\\alpha\\beta = c/a$, $\\alpha\\beta\\gamma = -d/a$. Watch the alternating signs.' }
+        tip:'For $ax^3 + bx^2 + cx + d$: $\\sum\\alpha = -b/a$, $\\sum\\alpha\\beta = c/a$, $\\alpha\\beta\\gamma = -d/a$. Watch the alternating signs.' },
+{ title:'Transforming the roots', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>The cubic $x^3 - 2x^2 + 3x - 5 = 0$ has roots $\\alpha$, $\\beta$, $\\gamma$. Find a cubic equation with integer coefficients whose roots are $2\\alpha + 1$, $2\\beta + 1$, $2\\gamma + 1$.</p>`,
+        a:`<p>Let $y = 2x + 1$, so $x = \\dfrac{y - 1}{2}$. Substitute:</p>
+        <p>$\\left(\\dfrac{y-1}{2}\\right)^3 - 2\\left(\\dfrac{y-1}{2}\\right)^2 + 3\\left(\\dfrac{y-1}{2}\\right) - 5 = 0$.</p>
+        <p>Multiply by 8: $(y - 1)^3 - 4(y - 1)^2 + 12(y - 1) - 40 = 0$.</p>
+        <p>Expand: $y^3 - 3y^2 + 3y - 1 - 4y^2 + 8y - 4 + 12y - 12 - 40 = 0$, so $y^3 - 7y^2 + 23y - 57 = 0$.</p>
+        <p>Check: sum of new roots $= 2(\\alpha + \\beta + \\gamma) + 3 = 2(2) + 3 = 7$ ✓.</p>`,
+        tip:'Substitution is quicker than working out all three symmetric functions. Use the sum of the roots as a quick check.' }
     ], // end examples
   });
 })();

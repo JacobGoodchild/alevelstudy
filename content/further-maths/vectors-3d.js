@@ -62,7 +62,14 @@
       { title:'Distance from a point to a plane', marks:3, source:'In the style of OCR MEI Further Maths Y420',
         q:`<p>Find the distance from $(1, 2, 3)$ to the plane $2x - y + 2z = 10$.</p>`,
         a:`<p>$\\dfrac{|2(1) - 2 + 2(3) - 10|}{\\sqrt{4 + 1 + 4}} = \\dfrac{|-4|}{3} = \\dfrac43$.</p>`,
-        tip:'This formula is in the MEI formula book — but make sure the plane is written as $ax + by + cz = d$ first.' }
+        tip:'This formula is in the MEI formula book — but make sure the plane is written as $ax + by + cz = d$ first.' },
+{ title:'Line meets plane; a normal by vector product', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>(a) Find where the line $\\mathbf{r} = \\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix} + t\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ meets the plane $x + 2y + z = 9$. [3]</p>
+        <p>(b) Find a vector perpendicular to both $\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ and $\\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix}$. [2]</p>`,
+        a:`<p><b>(a)</b> A general point is $(1 + 2t, t, 2 - t)$. Substitute: $(1 + 2t) + 2t + (2 - t) = 9 \\Rightarrow 3 + 3t = 9 \\Rightarrow t = 2$. Point $(5, 2, 0)$.</p>
+        <p><b>(b)</b> $\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix} \\times \\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix} = \\begin{pmatrix}1(1) - (-1)(2)\\\\(-1)(1) - 2(1)\\\\2(2) - 1(1)\\end{pmatrix} = \\begin{pmatrix}3\\\\-3\\\\3\\end{pmatrix}$, or $\\begin{pmatrix}1\\\\-1\\\\1\\end{pmatrix}$.</p>
+        <p>Check with dot products: $2 - 1 - 1 = 0$ ✓ and $1 - 2 + 1 = 0$ ✓.</p>`,
+        tip:'Always check a vector product by dotting it with both original vectors: each answer should be 0.' }
     ], // end examples
   });
 })();

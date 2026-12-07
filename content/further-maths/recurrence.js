@@ -67,7 +67,14 @@
         q:`<p>Solve $u_{n+2} = u_{n+1} + 6u_n$, with $u_0 = 1$, $u_1 = 8$.</p>`,
         a:`<p>Auxiliary: $r^2 - r - 6 = 0 \\Rightarrow r = 3, -2$. $u_n = A\\cdot3^n + B(-2)^n$.</p>
         <p>$A + B = 1$, $3A - 2B = 8 \\Rightarrow A = 2$, $B = -1$. $u_n = 2\\cdot3^n - (-2)^n$.</p>`,
-        tip:'Check: $u_2 = 8 + 6 = 14$, and $2(9) - 4 = 14$ ✓.' }
+        tip:'Check: $u_2 = 8 + 6 = 14$, and $2(9) - 4 = 14$ ✓.' },
+{ title:'Repeated root in a second-order recurrence', marks:5, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>Solve $u_{n+2} = 6u_{n+1} - 9u_n$ with $u_0 = 1$ and $u_1 = 6$.</p>`,
+        a:`<p>Auxiliary equation: $r^2 - 6r + 9 = 0 \\Rightarrow (r - 3)^2 = 0$, a repeated root $r = 3$.</p>
+        <p>General solution: $u_n = (A + Bn)3^n$.</p>
+        <p>$u_0 = 1 \\Rightarrow A = 1$. $u_1 = 6 \\Rightarrow 3(1 + B) = 6 \\Rightarrow B = 1$.</p>
+        <p>$u_n = (n + 1)3^n$. Check: $u_2 = 6(6) - 9(1) = 27 = 3 \\times 9$ ✓.</p>`,
+        tip:'Repeated root: the general solution is $(A + Bn)r^n$, not $Ar^n + Br^n$ (that has only one real constant).' }
     ], // end examples
   });
 })();

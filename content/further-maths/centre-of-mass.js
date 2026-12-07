@@ -61,6 +61,15 @@
         q:`<p>Particles of mass 2 kg, 3 kg and 5 kg are at $(0, 0)$, $(4, 0)$ and $(2, 3)$. Find their centre of mass.</p>`,
         a:`<p>Total mass 10 kg. $10\\bar x = 2(0) + 3(4) + 5(2) = 22 \\Rightarrow \\bar x = 2.2$. $10\\bar y = 0 + 0 + 5(3) = 15 \\Rightarrow \\bar y = 1.5$. Centre of mass $(2.2, 1.5)$.</p>`,
         tip:'$\\bar x = \\dfrac{\\sum m_ix_i}{\\sum m_i}$, and the same for $y$.' },
+{ title:'Hanging an L-shaped lamina', marks:6, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A uniform L-shaped lamina is made from a rectangle with corners $(0, 0)$, $(6, 0)$, $(6, 2)$, $(0, 2)$ and a rectangle with corners $(0, 2)$, $(2, 2)$, $(2, 6)$, $(0, 6)$ (units: cm).</p>
+        <p>(a) Find the coordinates of its centre of mass $G$. [4]</p>
+        <p>(b) The lamina hangs freely in equilibrium from the corner $A(6, 0)$. Find the angle between the edge $AO$ and the vertical. [2]</p>`,
+        a:`<p><b>(a)</b> Areas 12 and 8 (mass proportional to area). Centres $(3, 1)$ and $(1, 4)$.</p>
+        <p>$\\bar x = \\dfrac{12(3) + 8(1)}{20} = 2.2$, $\\bar y = \\dfrac{12(1) + 8(4)}{20} = 2.2$. So $G = (2.2, 2.2)$.</p>
+        <p><b>(b)</b> Hanging freely, $G$ is directly below $A$, so $AG$ is vertical. From $A$, $G$ is 3.8 across and 2.2 up.</p>
+        <p>Angle between $AO$ and $AG$: $\\tan^{-1}\\dfrac{2.2}{3.8} = 30.1^\\circ$.</p>`,
+        tip:'"Hangs freely" means the centre of mass is directly below the point of suspension. Draw the right-angled triangle from $A$ to $G$.' },
     ], // end examples
   });
 })();

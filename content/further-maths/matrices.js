@@ -74,7 +74,14 @@
         q:`<p>Three planes: $x + 2y - z = 1$, $2x - y + 3z = 2$, $3x + y + 2z = k$. (a) Show that they do not meet at a unique point. (b) Find $k$ for which they form a sheaf, and describe the arrangement for other $k$.</p>`,
         a:`<p><b>(a)</b> $\\det\\begin{pmatrix}1&2&-1\\\\2&-1&3\\\\3&1&2\\end{pmatrix} = 1(-2-3) - 2(4-9) + (-1)(2+3) = -5 + 10 - 5 = 0$. Singular, so no unique point.</p>
         <p><b>(b)</b> Row 3 = row 1 + row 2 on the left-hand side. Consistent only if $k = 1 + 2 = 3$: then the planes meet in a common line (a <b>sheaf</b>). For $k \\ne 3$: no common point, and no two planes are parallel, so they form a <b>triangular prism</b>.</p>`,
-        tip:'Zero determinant → look for a relationship between the rows, then check whether the right-hand sides obey it.' }
+        tip:'Zero determinant → look for a relationship between the rows, then check whether the right-hand sides obey it.' },
+{ title:'Determinant and area', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>$\\mathbf{M} = \\begin{pmatrix}k & 2\\\\3 & k - 1\\end{pmatrix}$.</p>
+        <p>(a) Find the values of $k$ for which $\\mathbf{M}$ is singular. [2]</p>
+        <p>(b) When $k = 4$, a triangle of area 5 is transformed by $\\mathbf{M}$. Find the area of its image. [2]</p>`,
+        a:`<p><b>(a)</b> $\\det\\mathbf{M} = k(k - 1) - 6 = k^2 - k - 6 = (k - 3)(k + 2) = 0 \\Rightarrow k = 3$ or $k = -2$.</p>
+        <p><b>(b)</b> $\\det\\mathbf{M} = 16 - 4 - 6 = 6$. The determinant is the area scale factor, so the image has area $5 \\times 6 = 30$.</p>`,
+        tip:'Singular means determinant 0 (no inverse). A negative determinant means the orientation is reversed; the area factor is its size.' }
     ], // end examples
   });
 })();

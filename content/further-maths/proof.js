@@ -56,7 +56,15 @@
         q:`<p>Prove that $\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}^n = \\begin{pmatrix}1&2n\\\\0&1\\end{pmatrix}$ for all positive integers $n$.</p>`,
         a:`<p>$n = 1$: true. Assume $\\mathbf{M}^k = \\begin{pmatrix}1&2k\\\\0&1\\end{pmatrix}$. Then $\\mathbf{M}^{k+1} = \\mathbf{M}^k\\mathbf{M} = \\begin{pmatrix}1&2k\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix} = \\begin{pmatrix}1&2k+2\\\\0&1\\end{pmatrix} = \\begin{pmatrix}1&2(k+1)\\\\0&1\\end{pmatrix}$.</p>
         <p>True for $n = 1$, and if true for $k$ then true for $k + 1$; so true for all positive integers $n$.</p>`,
-        tip:'Show the target form $2(k+1)$ explicitly.' }
+        tip:'Show the target form $2(k+1)$ explicitly.' },
+{ title:'Induction: the sum of a series', marks:6, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Prove by induction that $\\displaystyle\\sum_{r=1}^n r(r + 1) = \\tfrac13n(n + 1)(n + 2)$ for all positive integers $n$.</p>`,
+        a:`<p><b>Base case</b> $n = 1$: LHS $= 1 \\times 2 = 2$; RHS $= \\tfrac13(1)(2)(3) = 2$ ✓.</p>
+        <p><b>Assume</b> true for $n = k$: $\\displaystyle\\sum_{r=1}^k r(r + 1) = \\tfrac13k(k + 1)(k + 2)$.</p>
+        <p><b>Then for</b> $n = k + 1$: $\\displaystyle\\sum_{r=1}^{k+1} r(r + 1) = \\tfrac13k(k + 1)(k + 2) + (k + 1)(k + 2)$</p>
+        <p>$= \\tfrac13(k + 1)(k + 2)(k + 3)$, which is the formula with $n = k + 1$.</p>
+        <p><b>Conclusion</b>: true for $n = 1$, and if true for $n = k$ it is true for $n = k + 1$, so by induction it is true for all positive integers $n$.</p>`,
+        tip:'Take out the common factor $(k + 1)(k + 2)$ rather than expanding everything. Write the full conclusion sentence: it carries a mark.' }
     ], // end examples
   });
 })();

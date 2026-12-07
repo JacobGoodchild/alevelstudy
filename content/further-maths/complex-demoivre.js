@@ -113,7 +113,15 @@
         q:`<p>Use de Moivre’s theorem to show that $\\cos3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$.</p>`,
         a:`<p>$\\cos3\\theta + i\\sin3\\theta = (\\cos\\theta + i\\sin\\theta)^3$. Write $c = \\cos\\theta$, $s = \\sin\\theta$:</p>
         <p>$(c + is)^3 = c^3 + 3ic^2s - 3cs^2 - is^3$. Real parts: $\\cos3\\theta = c^3 - 3cs^2 = c^3 - 3c(1 - c^2) = 4c^3 - 3c$ ✓</p>`,
-        tip:'Equate real parts for $\\cos$, imaginary parts for $\\sin$. Use $s^2 = 1 - c^2$ to get everything in cosines.' }
+        tip:'Equate real parts for $\\cos$, imaginary parts for $\\sin$. Use $s^2 = 1 - c^2$ to get everything in cosines.' },
+{ title:'Cube roots of unity', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>$\\omega = \\text{e}^{2\\pi\\text{i}/3}$.</p>
+        <p>(a) Show that $1 + \\omega + \\omega^2 = 0$. [2]</p>
+        <p>(b) Hence simplify $(1 + \\omega)(1 + \\omega^2)$. [2]</p>`,
+        a:`<p><b>(a)</b> $\\omega^3 = \\text{e}^{2\\pi\\text{i}} = 1$, so $\\omega^3 - 1 = 0 \\Rightarrow (\\omega - 1)(1 + \\omega + \\omega^2) = 0$. Since $\\omega \\ne 1$, $1 + \\omega + \\omega^2 = 0$.</p>
+        <p>(Geometrically: the three cube roots of unity are equally spaced round a circle, so they add to zero.)</p>
+        <p><b>(b)</b> $(1 + \\omega)(1 + \\omega^2) = 1 + \\omega + \\omega^2 + \\omega^3 = 0 + 1 = 1$.</p>`,
+        tip:'Use $\\omega^3 = 1$ to cut down any higher power, and $1 + \\omega + \\omega^2 = 0$ to tidy up sums.' }
     ], // end examples
   });
 })();

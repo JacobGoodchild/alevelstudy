@@ -68,7 +68,15 @@
         q:`<p>For the same $\\mathbf M$, use the Cayley–Hamilton theorem to express $\\mathbf M^3$ in the form $a\\mathbf M + b\\mathbf I$.</p>`,
         a:`<p>$\\mathbf M^2 - 7\\mathbf M + 10\\mathbf I = \\mathbf 0 \\Rightarrow \\mathbf M^2 = 7\\mathbf M - 10\\mathbf I$.</p>
         <p>$\\mathbf M^3 = 7\\mathbf M^2 - 10\\mathbf M = 7(7\\mathbf M - 10\\mathbf I) - 10\\mathbf M = 39\\mathbf M - 70\\mathbf I$.</p>`,
-        tip:'Every matrix satisfies its own characteristic equation.' }
+        tip:'Every matrix satisfies its own characteristic equation.' },
+{ title:'Invariant lines from eigenvectors', marks:5, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>$\\mathbf{M} = \\begin{pmatrix}3 & 1\\\\2 & 2\\end{pmatrix}$.</p>
+        <p>(a) Find the eigenvalues of $\\mathbf{M}$ and a corresponding eigenvector for each. [4]</p>
+        <p>(b) Hence write down the equations of two lines through the origin that are invariant under the transformation $\\mathbf{M}$. [1]</p>`,
+        a:`<p><b>(a)</b> $\\det(\\mathbf{M} - \\lambda\\mathbf{I}) = (3 - \\lambda)(2 - \\lambda) - 2 = \\lambda^2 - 5\\lambda + 4 = (\\lambda - 1)(\\lambda - 4) = 0$.</p>
+        <p>$\\lambda = 4$: $-x + y = 0$, eigenvector $\\begin{pmatrix}1\\\\1\\end{pmatrix}$. $\\lambda = 1$: $2x + y = 0$, eigenvector $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$.</p>
+        <p><b>(b)</b> $y = x$ and $y = -2x$. Each point on $y = x$ is stretched by a factor of 4 along the line; each point on $y = -2x$ stays where it is (a line of invariant points, since $\\lambda = 1$).</p>`,
+        tip:'An eigenvector gives the direction of an invariant line through the origin. If its eigenvalue is 1, every point on that line is invariant.' }
     ], // end examples
   });
 })();

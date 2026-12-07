@@ -73,7 +73,17 @@
         a:`<p>Auxiliary: $m^2 - 3m + 2 = 0 \\Rightarrow m = 1, 2$. CF: $Ae^x + Be^{2x}$.</p>
         <p>PI: try $y = px + q$: $0 - 3p + 2(px + q) = 4x \\Rightarrow 2p = 4$, $2q - 3p = 0 \\Rightarrow p = 2$, $q = 3$.</p>
         <p>$y = Ae^x + Be^{2x} + 2x + 3$.</p>`,
-        tip:'GS = CF + PI. Complex auxiliary roots $p \\pm qi$ give $e^{px}(A\\cos qx + B\\sin qx)$ — e.g. $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 13y = 0$ gives $e^{-2x}(A\\cos3x + B\\sin3x)$.' }
+        tip:'GS = CF + PI. Complex auxiliary roots $p \\pm qi$ give $e^{px}(A\\cos qx + B\\sin qx)$ — e.g. $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 13y = 0$ gives $e^{-2x}(A\\cos3x + B\\sin3x)$.' },
+{ title:'Damped oscillations', marks:6, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>A particle’s displacement $x$ satisfies $\\dfrac{d^2x}{dt^2} + 4\\dfrac{dx}{dt} + 13x = 0$, with $x = 0$ and $\\dfrac{dx}{dt} = 6$ when $t = 0$.</p>
+        <p>(a) Find $x$ in terms of $t$. [5]</p>
+        <p>(b) State the type of damping. [1]</p>`,
+        a:`<p><b>(a)</b> Auxiliary equation: $m^2 + 4m + 13 = 0 \\Rightarrow m = \\dfrac{-4 \\pm \\sqrt{16 - 52}}{2} = -2 \\pm 3\\text{i}$.</p>
+        <p>General solution: $x = \\text{e}^{-2t}(A\\cos3t + B\\sin3t)$.</p>
+        <p>$x(0) = 0 \\Rightarrow A = 0$. Then $\\dfrac{dx}{dt} = \\text{e}^{-2t}(-2B\\sin3t + 3B\\cos3t)$, and at $t = 0$: $3B = 6 \\Rightarrow B = 2$.</p>
+        <p>$x = 2\\text{e}^{-2t}\\sin3t$.</p>
+        <p><b>(b)</b> Complex roots, so <b>under-damped</b>: it oscillates with an amplitude that decays.</p>`,
+        tip:'Discriminant < 0: under-damped (oscillates). = 0: critically damped. > 0: over-damped (no oscillation).' }
     ], // end examples
   });
 })();

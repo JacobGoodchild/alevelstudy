@@ -130,7 +130,14 @@
         a:`<p><b>(a)</b> Circle, centre $2 + i$, radius 3.</p>
         <p><b>(b)</b> Points equidistant from $2$ and $-4i$: the <b>perpendicular bisector</b> of the line joining $(2, 0)$ and $(0, -4)$. Midpoint $(1, -2)$; gradient of join $= 2$, so bisector gradient $-\\tfrac12$: $y = -\\tfrac12x - \\tfrac32$.</p>
         <p><b>(c)</b> A <b>half-line</b> from $1$ (not including it) at $45^\\circ$ to the positive real axis.</p>`,
-        tip:'$|z - a|$ = distance from $a$. Note $|z + 4i| = |z - (-4i)|$.' }
+        tip:'$|z - a|$ = distance from $a$. Note $|z + 4i| = |z - (-4i)|$.' },
+{ title:'A cubic with a complex root', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>$1 + 2\\text{i}$ is a root of $z^3 - 4z^2 + 9z - 10 = 0$. Find the other roots.</p>`,
+        a:`<p>The coefficients are real, so the complex conjugate $1 - 2\\text{i}$ is also a root.</p>
+        <p>Quadratic factor: sum of roots $= 2$, product $= 1 + 4 = 5$, so $z^2 - 2z + 5$.</p>
+        <p>$z^3 - 4z^2 + 9z - 10 = (z^2 - 2z + 5)(z - 2)$ (compare constant terms: $5 \\times (-2) = -10$ ✓).</p>
+        <p>Roots: $1 + 2\\text{i}$, $1 - 2\\text{i}$, $2$.</p>`,
+        tip:'Say why the conjugate is a root: "the polynomial has real coefficients". That reason is usually worth a mark.' }
     ], // end examples
   });
 })();

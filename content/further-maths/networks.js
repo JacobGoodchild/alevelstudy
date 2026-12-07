@@ -74,7 +74,20 @@
         a:`<p>Early starts: A 0, B 0, C 3, D 4, E 9. Project takes $9 + 3 = 12$ days.</p>
         <p>Late starts (backwards from 12): E 9, D 4, C 7, B 0, A $\\min(7, 4) - 3 = 1$.</p>
         <p>Critical activities (zero float): B, D, E. Critical path B–D–E, 12 days. Total float: A $= 1$ day, C $= 4$ days.</p>`,
-        tip:'Forward pass: take the maximum. Backward pass: take the minimum.' }
+        tip:'Forward pass: take the maximum. Backward pass: take the minimum.' },
+{ title:'Prim’s algorithm on a table', marks:4, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>The table shows distances (km) between five villages.</p>
+        <div class="tablewrap"><table class="t"><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+        <tr><th>A</th><td>–</td><td>8</td><td>5</td><td>9</td><td>12</td></tr>
+        <tr><th>B</th><td>8</td><td>–</td><td>4</td><td>7</td><td>6</td></tr>
+        <tr><th>C</th><td>5</td><td>4</td><td>–</td><td>10</td><td>11</td></tr>
+        <tr><th>D</th><td>9</td><td>7</td><td>10</td><td>–</td><td>3</td></tr>
+        <tr><th>E</th><td>12</td><td>6</td><td>11</td><td>3</td><td>–</td></tr></table></div>
+        <p>Use Prim’s algorithm, starting at A, to find a minimum connector. Show the order in which you choose the arcs and give its total length.</p>`,
+        a:`<p>Start with A. Each step adds the shortest arc from any chosen vertex to any unchosen one:</p>
+        <ol><li>AC (5)</li><li>CB (4)</li><li>BE (6), the shortest from {A, B, C}, beating BD (7)</li><li>ED (3)</li></ol>
+        <p>Total length $= 5 + 4 + 6 + 3 = 18$ km.</p>`,
+        tip:'In table form: cross out the row of each new vertex, label its column, then look down all the labelled columns for the smallest number left.' }
     ], // end examples
   });
 })();

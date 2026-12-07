@@ -61,7 +61,14 @@
       { title:'Using standard sums', marks:4, source:'In the style of OCR MEI Further Maths Y420',
         q:`<p>Show that $\\displaystyle\\sum_{r=1}^{n}r(r+2) = \\tfrac16n(n+1)(2n+7)$.</p>`,
         a:`<p>$\\sum r^2 + 2\\sum r = \\tfrac16n(n+1)(2n+1) + n(n+1) = \\tfrac16n(n+1)[(2n+1) + 6] = \\tfrac16n(n+1)(2n+7)$ ✓</p>`,
-        tip:'Factor out $\\tfrac16n(n+1)$ early — it avoids expanding a cubic.' }
+        tip:'Factor out $\\tfrac16n(n+1)$ early — it avoids expanding a cubic.' },
+{ title:'Maclaurin series by multiplying', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>(a) Using the standard series, find the Maclaurin series of $\\text{e}^x\\sin x$ up to the term in $x^3$. [3]</p>
+        <p>(b) Hence find $\\displaystyle\\lim_{x \\to 0}\\frac{\\text{e}^x\\sin x - x}{x^2}$. [2]</p>`,
+        a:`<p><b>(a)</b> $\\text{e}^x\\sin x = \\left(1 + x + \\tfrac{x^2}{2} + \\dots\\right)\\left(x - \\tfrac{x^3}{6} + \\dots\\right)$</p>
+        <p>$= x + x^2 + \\tfrac{x^3}{2} - \\tfrac{x^3}{6} + \\dots = x + x^2 + \\tfrac13x^3 + \\dots$</p>
+        <p><b>(b)</b> $\\dfrac{\\text{e}^x\\sin x - x}{x^2} = \\dfrac{x^2 + \\tfrac13x^3 + \\dots}{x^2} = 1 + \\tfrac13x + \\dots \\to 1$.</p>`,
+        tip:'Only keep the terms you need: any product that gives a power above $x^3$ can be dropped straight away.' }
     ], // end examples
   });
 })();

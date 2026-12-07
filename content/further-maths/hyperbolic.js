@@ -71,7 +71,13 @@
         q:`<p>Show that $\\text{arsinh}\\,x = \\ln\\left(x + \\sqrt{x^2+1}\\right)$.</p>`,
         a:`<p>Let $y = \\text{arsinh}\\,x$, so $x = \\sinh y = \\tfrac12(e^y - e^{-y})$. Then $e^{2y} - 2xe^y - 1 = 0$.</p>
         <p>$e^y = x \\pm \\sqrt{x^2 + 1}$. Since $e^y > 0$ and $x - \\sqrt{x^2+1} < 0$, take the plus sign: $y = \\ln\\left(x + \\sqrt{x^2+1}\\right)$ ✓</p>`,
-        tip:'Justify rejecting the negative root — it’s a mark.' }
+        tip:'Justify rejecting the negative root — it’s a mark.' },
+{ title:'An integral giving a logarithm', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Show that $\\displaystyle\\int_0^4 \\frac{1}{\\sqrt{x^2 + 9}}\\,dx = \\ln 3$.</p>`,
+        a:`<p>From the formula booklet, $\\displaystyle\\int \\frac{1}{\\sqrt{x^2 + a^2}}\\,dx = \\text{arsinh}\\frac{x}{a} + c$, with $a = 3$.</p>
+        <p>$\\left[\\text{arsinh}\\dfrac x3\\right]_0^4 = \\text{arsinh}\\dfrac43 - 0$.</p>
+        <p>$\\text{arsinh}\\,x = \\ln\\left(x + \\sqrt{x^2 + 1}\\right)$, so $\\text{arsinh}\\dfrac43 = \\ln\\left(\\dfrac43 + \\sqrt{\\dfrac{16}9 + 1}\\right) = \\ln\\left(\\dfrac43 + \\dfrac53\\right) = \\ln 3$.</p>`,
+        tip:'"Show that" questions need every step written out: the arsinh form, the limits, and the log conversion.' }
     ], // end examples
   });
 })();

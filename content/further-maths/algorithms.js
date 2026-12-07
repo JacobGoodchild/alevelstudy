@@ -68,7 +68,16 @@
         q:`<p>Items of size 4, 8, 1, 4, 2, 1, 6, 3 are packed into bins of capacity 10. (a) Use first-fit decreasing. (b) Find a lower bound for the number of bins and say whether the packing is optimal.</p>`,
         a:`<p><b>(a)</b> Sorted: 8, 6, 4, 4, 3, 2, 1, 1. Bin 1: 8, 2. Bin 2: 6, 4. Bin 3: 4, 3, 1, 1. Three bins.</p>
         <p><b>(b)</b> Total $= 29$, so at least $\\lceil 29/10 \\rceil = 3$ bins. FFD used 3, so it’s optimal.</p>`,
-        tip:'First-fit decreasing is a heuristic: it’s quick but not guaranteed to be optimal in general.' }
+        tip:'First-fit decreasing is a heuristic: it’s quick but not guaranteed to be optimal in general.' },
+{ title:'Quick sort, counting comparisons', marks:5, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>(a) Use quick sort to arrange $5, 8, 2, 9, 1, 7, 3$ in ascending order, using the first item of each sub-list as the pivot. Show the list after each pass. [3]</p>
+        <p>(b) Count the comparisons made, and state the greatest number of comparisons quick sort could need for a list of 7 items. [2]</p>`,
+        a:`<p><b>(a)</b> Pass 1 (pivot 5): $2, 1, 3, \\boxed{5}, 8, 9, 7$.</p>
+        <p>Pass 2 (pivots 2 and 8): $1, \\boxed{2}, 3, \\boxed{5}, 7, \\boxed{8}, 9$.</p>
+        <p>All the sub-lists now have one item, so the list is sorted: $1, 2, 3, 5, 7, 8, 9$.</p>
+        <p><b>(b)</b> Pass 1: 6 comparisons (5 with each other item). Pass 2: 2 + 2 = 4. Total 10.</p>
+        <p>Worst case (e.g. a list already in order, so each pivot only removes itself): $6 + 5 + 4 + 3 + 2 + 1 = 21$ comparisons, which is $\\tfrac12n(n - 1)$: quadratic order.</p>`,
+        tip:'Keep the items that go into each sub-list in their original order, and mark every pivot once it is fixed in place.' }
     ], // end examples
   });
 })();

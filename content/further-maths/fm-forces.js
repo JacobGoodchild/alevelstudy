@@ -63,7 +63,14 @@
         q:`<p>Forces $(3\\mathbf i + 4\\mathbf j)$ N, $(-5\\mathbf i + 2\\mathbf j)$ N and $\\mathbf F$ act on a particle in equilibrium. Find the magnitude of $\\mathbf F$ and its direction relative to $\\mathbf i$.</p>`,
         a:`<p>$\\mathbf F = -(3 - 5)\\mathbf i - (4 + 2)\\mathbf j = 2\\mathbf i - 6\\mathbf j$.</p>
         <p>$|\\mathbf F| = \\sqrt{40} = 6.32\\text{ N}$, at $\\arctan3 = 71.6^\\circ$ below the $\\mathbf i$ direction.</p>`,
-        tip:'Equilibrium: the vector sum is zero.' }
+        tip:'Equilibrium: the vector sum is zero.' },
+{ title:'Horizontal force on a rough slope', marks:6, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A box of mass 5 kg rests on a rough plane inclined at $30^\\circ$ to the horizontal. The coefficient of friction is 0.2. A horizontal force $P$ N acts on the box, in the vertical plane containing the line of greatest slope. The box is on the point of sliding <b>down</b> the plane. Find $P$. ($g = 9.8$)</p>`,
+        a:`<p>About to slide down, so friction acts <b>up</b> the slope and $F = \\mu R$.</p>
+        <p>Perpendicular to the plane: $R = 5g\\cos30^\\circ + P\\sin30^\\circ = 42.44 + 0.5P$.</p>
+        <p>Along the plane (up positive): $P\\cos30^\\circ + 0.2R = 5g\\sin30^\\circ = 24.5$.</p>
+        <p>$0.866P + 0.2(42.44 + 0.5P) = 24.5 \\Rightarrow 0.966P = 16.01 \\Rightarrow P = 16.6\\text{ N}$.</p>`,
+        tip:'A horizontal force on a slope has a component into the plane, which increases $R$ and therefore the friction. Resolve it both ways.' }
     ], // end examples
   });
 })();

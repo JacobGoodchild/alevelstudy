@@ -60,7 +60,16 @@
         q:`<p>A 4 kg box is projected at 6 m s⁻¹ up a rough slope at $20^\\circ$ to the horizontal ($\\mu = 0.25$). Use the work–energy principle to find how far up the slope it travels. Take $g = 9.8$.</p>`,
         a:`<p>Friction $= 0.25\\times4g\\cos20^\\circ = 9.21\\text{ N}$. Over distance $d$: KE lost = GPE gained + work against friction.</p>
         <p>$\\tfrac12(4)(36) = 4g\\,d\\sin20^\\circ + 9.21d \\Rightarrow 72 = (13.41 + 9.21)d \\Rightarrow d = 3.18\\text{ m}$.</p>`,
-        tip:'Write the energy equation in words first, then substitute. Friction work = friction × distance.' }
+        tip:'Write the energy equation in words first, then substitute. Friction work = friction × distance.' },
+{ title:'Power up a hill', marks:5, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A car of mass 1200 kg drives up a slope inclined at $\\alpha$ to the horizontal, where $\\sin\\alpha = \\tfrac1{20}$, at a constant 15 m s$^{-1}$. Resistance to motion is a constant 400 N. ($g = 9.8$)</p>
+        <p>(a) Find the power of the engine. [3]</p>
+        <p>(b) With the same power and resistance, find the greatest constant speed on level ground. [2]</p>`,
+        a:`<p><b>(a)</b> Constant speed, so driving force = resistance + weight component down the slope:</p>
+        <p>$D = 400 + 1200(9.8)\\left(\\tfrac1{20}\\right) = 400 + 588 = 988\\text{ N}$.</p>
+        <p>$P = Dv = 988 \\times 15 = 14\\,820\\text{ W} \\approx 14.8\\text{ kW}$.</p>
+        <p><b>(b)</b> On level ground, at top speed $D = 400$ N: $v = \\dfrac{14\\,820}{400} = 37.1\\text{ m s}^{-1}$.</p>`,
+        tip:'Power = driving force × speed. "Greatest constant speed" means no acceleration, so the driving force just balances the resistance.' }
     ], // end examples
   });
 })();
