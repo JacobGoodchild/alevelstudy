@@ -78,4 +78,9 @@ window.ATLAS_READY = [
   'cs/oop',
   'cs/data-structures',
   'cs/graphs-trees',
+  'cs/algorithms',
+  'cs/abstraction',
+  'cs/fsm-languages',
+  'cs/complexity',
+  'cs/turing',
 ];
