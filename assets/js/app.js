@@ -16,6 +16,27 @@
   };
   const tex = (s, display) => { try { return katex.renderToString(s, {throwOnError:false, displayMode:!!display}); } catch(e){ return s; } };
   Atlas.tex = tex;
+  // Code block with light C# highlighting. Leading indentation common to all lines is removed.
+  const KW = 'abstract|as|base|bool|break|case|catch|char|class|const|continue|default|do|double|else|enum|false|finally|float|for|foreach|if|in|int|interface|internal|is|long|new|null|object|out|override|private|protected|public|readonly|ref|return|static|string|struct|switch|this|throw|true|try|using|var|virtual|void|while|DateTime|List|Dictionary|Stack|Queue|Console|Math|Convert';
+  const TOK = new RegExp('(//.*$)|("(?:[^"\\\\]|\\\\.)*"|\'(?:[^\'\\\\]|\\\\.)\')|\\b('+KW+')\\b|(\\b\\d+(?:\\.\\d+)?\\b)', 'gm');
+  Atlas.code = (src, title, lang) => {
+    const lines = String(src).replace(/^\n+|\s+$/g,'').split('\n');
+    const ind = Math.min(...lines.filter(l=>l.trim()).map(l=>l.match(/^ */)[0].length));
+    const body = lines.map(l=>l.slice(ind)).join('\n');
+    const e = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    let out = '', last = 0;
+    if (lang === 'plain') out = e(body);
+    else {
+      body.replace(TOK, (m, com, str, kw, num, off) => {
+        out += e(body.slice(last, off));
+        const c = com ? 'c-com' : str ? 'c-str' : kw ? 'c-kw' : 'c-num';
+        out += `<span class="${c}">${e(m)}</span>`;
+        last = off + m.length; return m;
+      });
+      out += e(body.slice(last));
+    }
+    return `<div class="codeblock">${title?`<div class="code-title">${title}</div>`:''}<pre class="code"><code>${out}</code></pre></div>`;
+  };
 
   // ---------- helpers ----------
   const subj = id => SUBJECTS.find(s=>s.id===id);
@@ -127,16 +148,17 @@
       mounts.push(()=> renderBig(document.getElementById('m-big'), d.big));
     }
     if (d.formulas){
-      html += sec('Formula map', 'Grouped by what they’re for · arrows show how one leads to the next',
-        `<div id="m-form"></div><div class="key"><span class="src booklet">booklet</span> given in the exam booklet <span class="src memorise">memorise</span> not given — learn it <span class="src derived">derived</span> follows from others ${d.formulas.note?'':''}</div>${d.formulas.note?`<div class="note">${d.formulas.note}</div>`:''}`);
+      const hasBooklet = d.formulas.groups.some(g=>g.items.some(it=>it.src==='booklet'));
+      html += sec(d.formulas.title||'Formula map', d.formulas.hint||'Grouped by what they’re for · arrows show how one leads to the next',
+        `<div id="m-form"></div><div class="key">${hasBooklet?'<span class="src booklet">booklet</span> given in the exam booklet ':''}<span class="src memorise">memorise</span> not given — learn it <span class="src derived">derived</span> follows from others ${d.formulas.note?'':''}</div>${d.formulas.note?`<div class="note">${d.formulas.note}</div>`:''}`);
       mounts.push(()=> renderFormulas(document.getElementById('m-form'), d.formulas));
     }
     if (d.graphs && d.graphs.length){
-      html += sec(d.graphsTitle||'Graphs and visuals', 'Drawn from the real equations', `<div id="m-graphs"></div>`);
+      html += sec(d.graphsTitle||'Graphs and visuals', d.graphsHint||'Drawn from the real equations', `<div id="m-graphs"></div>`);
       mounts.push(()=> renderGraphs(document.getElementById('m-graphs'), d.graphs));
     }
     if (d.defs && d.defs.length){
-      html += sec('Definitions', d.defsHint||'Learn these word for word-ish', `<div class="defs">${d.defs.map(x=>`
+      html += sec(d.defsTitle||'Definitions', d.defsHint||'Learn these word for word-ish', `<div class="defs">${d.defs.map(x=>`
         <div class="def"><div class="dt"><span>${x.term}</span>${x.ref?`<span class="ref">${x.ref}</span>`:''}</div><div class="dd">${x.def}</div>${x.unit?`<div class="unit">Unit: ${x.unit}</div>`:''}</div>`).join('')}</div>`);
     }
     (d.extras||[]).forEach(x=>{

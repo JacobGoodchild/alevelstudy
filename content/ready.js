@@ -74,4 +74,8 @@ window.ATLAS_READY = [
   'maths/binomial',
   'maths/normal',
   'maths/hypothesis-testing',
+  'cs/programming',
+  'cs/oop',
+  'cs/data-structures',
+  'cs/graphs-trees',
 ];
