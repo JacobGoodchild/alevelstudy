@@ -47,14 +47,14 @@
         cap:'Draw the steepest and least steep lines that still pass through <b>every</b> error bar. Uncertainty in gradient $\\approx \\tfrac12(m_\\text{max}-m_\\text{min})$; here $\\tfrac12(2.18-1.68) = 0.25$, so $m = 1.97 \\pm 0.25$.' },
     ],
     defs:[
-      { term:'Resolution', def:'The smallest change in the quantity being measured that gives a change in the reading of the instrument.' },
+      { term:'Resolution', def:'The smallest change in the quantity being measured that gives a perceptible change in the reading of the instrument.' },
       { term:'Accurate', def:'A measurement result is accurate if it is close to the true value.' },
       { term:'Precise', def:'Measurements are precise if repeated readings are close to each other (little spread). Precise results need not be accurate.' },
       { term:'Random error', def:'An error that makes readings scatter unpredictably either side of the true value. Reduced by repeating and averaging.' },
       { term:'Systematic error', def:'An error that shifts every reading by the same amount or in the same direction (e.g. a zero error). Not reduced by repeating; spotted as a non-zero intercept where zero is expected.' },
       { term:'Uncertainty', def:'The interval within which the true value can be expected to lie, e.g. $l = 0.452 \\pm 0.002$ m.' },
     ],
-    defsHint:'These aren’t in the Eduqas glossary; wording follows the standard school-science vocabulary. ' + Atlas.CHECK('Check against the wording your teacher uses'),
+    defsHint:'These aren’t in the Eduqas definitions list. The wording follows the school-science standard (the ASE guide The Language of Measurement), which UK exam boards use. ' + Atlas.CHECK('I could not open the ASE guide itself to compare word for word; the meanings match the international measurement vocabulary (VIM).'),
     extras:[
       { title:'Habits that pick up marks', html:`<div class="cards2">
         <div class="mini"><h3>Significant figures</h3><p>Give a final answer to the same number of s.f. as the least precise data (usually 2 or 3). Uncertainties: 1 s.f. (sometimes 2), and match the decimal places of the value.</p></div>
