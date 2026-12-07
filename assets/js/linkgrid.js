@@ -13,7 +13,7 @@
       const st = `grid-column:${it.col||1} / span ${it.colSpan||1};grid-row:${it.row||1} / span ${it.rowSpan||1};${it.style||''}`;
       return `<div class="${it.cls||''}" data-lid="${it.id}" style="${st}">${it.html}</div>`;
     }).join('') + `<svg class="lg-svg" xmlns="${NS}"><defs>
-      <marker id="${id}a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c8790"/></marker>
+      <marker id="${id}a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink3)"/></marker>
       <marker id="${id}s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
       </defs><g></g></svg>`;
     const svg = el.querySelector(':scope > svg.lg-svg'), g = svg.querySelector(':scope > g');

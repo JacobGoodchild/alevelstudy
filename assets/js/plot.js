@@ -2,7 +2,7 @@
    Text labels are HTML overlays (so KaTeX can render them). */
 (function(){
   const NS = 'http://www.w3.org/2000/svg';
-  const COLORS = { pos:'#b4533c', neg:'#2f6690', ink:'#1d2730', soft:'#7c8790', acc:'var(--accent)', good:'#4c7a4c', warn:'#a86b12', purple:'#6a4c93' };
+  const COLORS = { pos:'var(--pos)', neg:'var(--neg)', ink:'var(--ink)', soft:'var(--ink3)', acc:'var(--accent)', good:'var(--good)', warn:'var(--warn)', purple:'var(--purple,#6a4c93)' };
   const col = c => COLORS[c] || c || COLORS.ink;
   let uid = 0;
 
@@ -19,14 +19,14 @@
     const LP = (px,py,html,cls) => labels.push({px,py,html,cls});
 
     parts.push(`<defs><clipPath id="${id}"><rect x="${m.l-1}" y="${m.t-6}" width="${W-m.l-m.r+2}" height="${H-m.t-m.b+12}"/></clipPath>
-      <marker id="ah${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d2730"/></marker>
-      <marker id="am${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c8790"/></marker></defs>`);
+      <marker id="ah${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker>
+      <marker id="am${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink3)"/></marker></defs>`);
 
     // grid lines (optional)
     if (s.gridlines){
       const g = s.gridlines;
-      for (let x=Math.ceil(x0/g.x)*g.x; x<=x1+1e-9; x+=g.x) parts.push(`<line x1="${X(x)}" y1="${Y(y0)}" x2="${X(x)}" y2="${Y(y1)}" stroke="#eeeae0" stroke-width="1"/>`);
-      for (let y=Math.ceil(y0/g.y)*g.y; y<=y1+1e-9; y+=g.y) parts.push(`<line x1="${X(x0)}" y1="${Y(y)}" x2="${X(x1)}" y2="${Y(y)}" stroke="#eeeae0" stroke-width="1"/>`);
+      for (let x=Math.ceil(x0/g.x)*g.x; x<=x1+1e-9; x+=g.x) parts.push(`<line x1="${X(x)}" y1="${Y(y0)}" x2="${X(x)}" y2="${Y(y1)}" stroke="var(--grid)" stroke-width="1"/>`);
+      for (let y=Math.ceil(y0/g.y)*g.y; y<=y1+1e-9; y+=g.y) parts.push(`<line x1="${X(x0)}" y1="${Y(y)}" x2="${X(x1)}" y2="${Y(y)}" stroke="var(--grid)" stroke-width="1"/>`);
     }
 
     // shaded areas
@@ -42,14 +42,14 @@
     const ax = (y0<=0 && y1>=0) ? 0 : y0;   // where x-axis sits
     const ay = (x0<=0 && x1>=0) ? 0 : x0;   // where y-axis sits
     if (!s.noAxes){
-      parts.push(`<line x1="${X(x0)}" y1="${Y(ax)}" x2="${X(x1)+8}" y2="${Y(ax)}" stroke="#1d2730" stroke-width="1.3" marker-end="url(#ah${id})"/>`);
-      parts.push(`<line x1="${X(ay)}" y1="${Y(y0)}" x2="${X(ay)}" y2="${Y(y1)-8}" stroke="#1d2730" stroke-width="1.3" marker-end="url(#ah${id})"/>`);
+      parts.push(`<line x1="${X(x0)}" y1="${Y(ax)}" x2="${X(x1)+8}" y2="${Y(ax)}" stroke="var(--ink)" stroke-width="1.3" marker-end="url(#ah${id})"/>`);
+      parts.push(`<line x1="${X(ay)}" y1="${Y(y0)}" x2="${X(ay)}" y2="${Y(y1)-8}" stroke="var(--ink)" stroke-width="1.3" marker-end="url(#ah${id})"/>`);
       if (s.xLabel) LP(X(x1)+10, Y(ax)+ (s.xLabelUp? -12: 13), s.xLabel, 'r');
       if (s.yLabel) LP(X(ay)+8, Y(y1)-8, s.yLabel, 'l');
       if (s.origin!==false && ax===0 && ay===0) LP(X(0)-8, Y(0)+10, s.origin||'$0$', 'small');
     }
-    (s.ticks&&s.ticks.x||[]).forEach(t=>{ parts.push(`<line x1="${X(t.v)}" y1="${Y(ax)-3}" x2="${X(t.v)}" y2="${Y(ax)+3}" stroke="#1d2730"/>`); LP(X(t.v), Y(ax)+(t.up?-12:13), t.label!=null?t.label:`$${t.v}$`, 'small'); });
-    (s.ticks&&s.ticks.y||[]).forEach(t=>{ parts.push(`<line x1="${X(ay)-3}" y1="${Y(t.v)}" x2="${X(ay)+3}" y2="${Y(t.v)}" stroke="#1d2730"/>`); LP(X(ay)-6, Y(t.v), t.label!=null?t.label:`$${t.v}$`, 'small r'); });
+    (s.ticks&&s.ticks.x||[]).forEach(t=>{ parts.push(`<line x1="${X(t.v)}" y1="${Y(ax)-3}" x2="${X(t.v)}" y2="${Y(ax)+3}" stroke="var(--ink)"/>`); LP(X(t.v), Y(ax)+(t.up?-12:13), t.label!=null?t.label:`$${t.v}$`, 'small'); });
+    (s.ticks&&s.ticks.y||[]).forEach(t=>{ parts.push(`<line x1="${X(ay)-3}" y1="${Y(t.v)}" x2="${X(ay)+3}" y2="${Y(t.v)}" stroke="var(--ink)"/>`); LP(X(ay)-6, Y(t.v), t.label!=null?t.label:`$${t.v}$`, 'small r'); });
 
     // reference lines
     (s.vlines||[]).forEach(v=>{
@@ -98,7 +98,7 @@
     });
     // points
     (s.points||[]).forEach(p=>{
-      parts.push(`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${p.r||3.4}" fill="${p.hollow?'#fff':col(p.color)}" stroke="${col(p.color)}" stroke-width="1.5"/>`);
+      parts.push(`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${p.r||3.4}" fill="${p.hollow?'var(--card)':col(p.color)}" stroke="${col(p.color)}" stroke-width="1.5"/>`);
       if (p.label) L(p.x + (p.dx||0), p.y + (p.dy||0), p.label, p.cls||'small l');
     });
     (s.labels||[]).forEach(l=> L(l.x, l.y, l.html, l.cls||''));

@@ -410,5 +410,8 @@
     if (e.key==='ArrowLeft' && nav.prev) location.hash = nav.prev;
     if (e.key==='ArrowRight' && nav.next) location.hash = nav.next;
   });
+  const tb = document.getElementById('themeBtn');
+  if (tb) tb.onclick = ()=>{ const t = document.documentElement.dataset.theme==='dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t; try { localStorage.setItem('atlas.theme', t); } catch(e){} };
   route();
 })();

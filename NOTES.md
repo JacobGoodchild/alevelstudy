@@ -42,6 +42,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - `content/ready.js` also holds `ATLAS_EXAMPLES` (question counts per topic, shown on home and subject pages). Never edit it by hand: run `tools/build.py`.
 - Practice mode: `#/practice`, `#/practice/<subject>`, `#/practice/<subject>/<group id>` shows one random question at a time. Self-marks (“Got it” / “Not yet”) are saved in localStorage under `atlas.marks` as `{"subject/topic#index": "got"|"again"}`, so reordering a page’s examples shifts its marks.
 - `#/<subject>/memorise` collects every formula with `src:'memorise'` from that subject’s pages onto one sheet (with a hide-and-reveal self-test). Give memorise items a `label` so the self-test has a prompt.
+- Dark mode: `html[data-theme]` is set by an inline script in `index.html` (saved choice in localStorage `atlas.theme`, else the device setting). Use the CSS variables (`--ink`, `--card`, `--grid`, `--pos`…) for any new colour, including in SVG attributes, never fixed hex.
 - In a `q`/`a` template literal, a maths `$` directly followed by `{` must be written `\${` (otherwise JS reads it as `${...}` interpolation).
 - Don’t put `overflow` on `li` elements: it hides the list markers. Scroll the `ol`/`ul` instead.
 - Every page has an `all` tab (`#/subject/topic/all`) that shows every section on one long page.

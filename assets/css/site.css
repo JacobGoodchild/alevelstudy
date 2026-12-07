@@ -4,6 +4,7 @@
   --line:#e2ded3; --line2:#cfc9bb; --soft:#efece4;
   --accent:#2f5d62; --accent-soft:#e3eeee;
   --pos:#b4533c; --neg:#2f6690; --good:#4c7a4c; --warn:#a86b12;
+  --grid:#eeeae0; --glass:rgba(246,244,238,.92); --onacc:#fff;
   --radius:14px; --shadow:0 1px 2px rgba(30,30,20,.05),0 4px 14px rgba(30,30,20,.05);
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
@@ -16,9 +17,9 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
 a{color:inherit}
 .topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 20px;
-  background:rgba(246,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  background:var(--glass);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:8px;font-weight:650;text-decoration:none;letter-spacing:.2px;white-space:nowrap}
-.brand-dot{width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 4px var(--accent),inset 0 0 0 7px #fff}
+.brand-dot{width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 4px var(--accent),inset 0 0 0 7px var(--card)}
 .crumbs{display:flex;gap:6px;align-items:center;color:var(--ink3);font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .crumbs a{text-decoration:none;color:var(--ink2)} .crumbs a:hover{color:var(--accent)}
 .crumbs .sep{opacity:.5}
@@ -131,7 +132,7 @@ h3{font-size:16px;margin:0 0 8px}
 .plot svg{display:block;width:100%;height:auto;overflow:visible}
 .plot .pl{position:absolute;transform:translate(-50%,-50%);font-size:12.5px;white-space:nowrap;color:var(--ink);line-height:1.2;pointer-events:none}
 .plot .pl.small{font-size:11.5px;color:var(--ink2)}
-.plot .pl.box{background:rgba(255,255,255,.9);border-radius:6px;padding:1px 5px;border:1px solid var(--line)}
+.plot .pl.box{background:var(--card);border-radius:6px;padding:1px 5px;border:1px solid var(--line)}
 .plot .pl.l{transform:translate(0,-50%)} .plot .pl.r{transform:translate(-100%,-50%)}
 .plot .pl.t{transform:translate(-50%,0)} .plot .pl.b{transform:translate(-50%,-100%)}
 
@@ -208,7 +209,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 
 /* ---------- topic tabs ---------- */
 .tabs{position:sticky;top:49px;z-index:15;display:flex;gap:4px;margin:6px -20px 18px;padding:8px 20px;
-  background:rgba(246,244,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  background:var(--glass);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
   overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;text-decoration:none;font-size:14.5px;font-weight:550;color:var(--ink2);padding:7px 13px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
@@ -335,3 +336,24 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 #memo.hide .memo-x.shown>*{visibility:visible}
 @media (max-width:520px){.memo-row{grid-template-columns:minmax(0,1fr)}.memo-row .memo-l{order:0}}
 @media print{.memo-tools,.subj-practice{display:none}.memo-topic{box-shadow:none;break-inside:avoid}}
+
+/* ---------- dark mode (follows the device; the sun/moon button overrides and is remembered) ---------- */
+html[data-theme="dark"]{color-scheme:dark;
+  --bg:#13171b; --card:#1b2127; --ink:#e4e8eb; --ink2:#b3bcc4; --ink3:#89939c;
+  --line:#2a323a; --line2:#3a444e; --soft:#232a31; --grid:#252d34; --glass:rgba(19,23,27,.9);
+  --pos:#e0806a; --neg:#6fa8d8; --good:#5f9e5f; --warn:#c88f2f;
+  --accent:#4f949a; --accent-soft:#1d3134; --shadow:0 1px 2px rgba(0,0,0,.3)}
+html[data-theme="dark"] body[data-subject="physics"]{--accent:#4f949a;--accent-soft:#1d3134}
+html[data-theme="dark"] body[data-subject="further-maths"]{--accent:#8471b8;--accent-soft:#2a2540}
+html[data-theme="dark"] body[data-subject="maths"]{--accent:#5b925b;--accent-soft:#1f2f1f}
+html[data-theme="dark"] body[data-subject="cs"]{--accent:#b07a35;--accent-soft:#33281a}
+html[data-theme="dark"] .tile,html[data-theme="dark"] .chip,html[data-theme="dark"] .btn:not(.primary){--c:var(--ink)}
+html[data-theme="dark"] .pfrom .qs,html[data-theme="dark"] .qres .qs{color:var(--ink2)}
+html[data-theme="dark"] img{opacity:.92}
+.theme-btn{margin-left:auto;flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;font-size:16px;line-height:1;display:grid;place-items:center}
+.theme-btn:hover{border-color:var(--line2);color:var(--ink)}
+.theme-btn::before{content:'☾'}
+html[data-theme="dark"] .theme-btn::before{content:'☀'}
+@media print{.theme-btn{display:none}}
+html[data-theme="dark"]{--purple:#9b84c9}
+html[data-theme="dark"] .pbtns .btn:not(.primary){color:var(--ink);border-color:var(--c)}
