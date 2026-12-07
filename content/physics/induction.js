@@ -53,6 +53,25 @@
         <div class="mini"><h3>Moving rod on rails</h3><p>Induced current in the rod feels $F = BIl$ backwards, opposing the motion. Keep it moving at steady speed: your force $= BIl$, power $= Fv = \\mathcal{E}I$.</p></div>
         <div class="mini"><h3>Falling magnet in a tube</h3><p>Through a copper tube it falls slowly: eddy currents in the tube oppose its motion. Through a plastic tube it falls freely.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Sliding rod in the Earth’s field', marks:6, source:'In the style of Eduqas Component 3 (2023 sliding conductor)',
+        q:`<p>A metal rod $0.80\\text{ m}$ long slides at a steady $3.0\\text{ m s}^{-1}$ along two horizontal metal rails joined at one end. The vertical component of the Earth’s field is $4.5\\times10^{-5}\\text{ T}$ and the circuit resistance is $0.20\\text{ Ω}$.</p>
+        <ol type="a"><li>Explain why only the vertical component of the Earth’s field matters. [1]</li><li>Calculate the induced e.m.f. and current. [3]</li>
+        <li>Explain why a force is needed to keep the rod moving at a steady speed. [2]</li></ol>`,
+        a:`<p><b>(a)</b> The rod moves horizontally, so it only cuts field lines that are vertical — the horizontal component gives no change in flux through the (horizontal) circuit.</p>
+        <p><b>(b)</b> Flux cut per second: $\\varepsilon = Blv = (4.5\\times10^{-5})(0.80)(3.0) = 1.1\\times10^{-4}\\text{ V}$. $I = \\dfrac{\\varepsilon}{R} = \\dfrac{1.08\\times10^{-4}}{0.20} = 5.4\\times10^{-4}\\text{ A}$.</p>
+        <p><b>(c)</b> The induced current in the rod is in a magnetic field, so it feels a force $BIl$. By Lenz’s law this force <b>opposes</b> the motion. To keep a steady speed, an equal and opposite force must push it — the work done becomes electrical energy (then heat).</p>`,
+        tip:'Lenz’s law is energy conservation: the induced current always makes life harder for whatever caused it.' },
+      { title:'Faraday’s law for a coil', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>A coil of 200 turns and area $4.0\\times10^{-4}\\text{ m}^2$ sits at right angles to a $0.30\\text{ T}$ field. The field falls steadily to zero in $0.050\\text{ s}$. Calculate the induced e.m.f.</p>`,
+        a:`<p>Change in flux linkage: $\\Delta(N\\Phi) = NA\\,\\Delta B = 200\\times4.0\\times10^{-4}\\times0.30 = 0.024\\text{ Wb}$.</p>
+        <p>$\\varepsilon = \\dfrac{\\Delta(N\\Phi)}{\\Delta t} = \\dfrac{0.024}{0.050} = 0.48\\text{ V}$.</p>`,
+        tip:'Don’t forget the number of turns $N$ — flux <b>linkage</b> is $N\\Phi$.' },
+      { title:'Magnet dropped through a copper tube', marks:4, source:'Explain-style question',
+        q:`<p>A strong magnet falls much more slowly through a vertical copper tube than through a plastic tube of the same size. Explain why.</p>`,
+        a:`<p>As the magnet falls, the magnetic flux through each ring of the copper tube changes, so an e.m.f. is induced (Faraday). Copper is a good conductor, so this drives <b>eddy currents</b> round the tube. By Lenz’s law these currents create a magnetic field that <b>opposes</b> the change — repelling the magnet as it approaches and attracting it as it leaves — giving an upward force on the magnet. Its kinetic energy becomes heat in the tube, so it reaches a low terminal speed. Plastic is an insulator: no currents, so no opposing force.</p>`,
+        tip:'Chain: changing flux → induced e.m.f. → current (needs a conductor) → opposing force (Lenz).' }
+    ], // end examples
   });
 })();

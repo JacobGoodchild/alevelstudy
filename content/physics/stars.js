@@ -94,6 +94,26 @@
         <div class="mini"><h3>Spectrum questions</h3><p>Continuous part = dense hot surface. Absorption lines = thin atmosphere in front, absorbing photons of energies matching its atoms’ energy-level gaps.</p></div>
         <div class="mini"><h3>Multiwavelength astronomy</h3><p>Different wavelengths come from different processes (e.g. radio from cool gas, X-rays from very hot gas), so observing one region at many wavelengths gives the full picture.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'A star’s temperature, luminosity and brightness', marks:7, source:'In the style of Eduqas Component 2 (2023 Q7, 2024 Q8)',
+        q:`<p>A star has a surface temperature of $5200\\text{ K}$ and a diameter of $2.0\\times10^{9}\\text{ m}$. It is 20 light years from Earth ($1\\text{ ly} = 9.46\\times10^{15}\\text{ m}$).</p>
+        <ol type="a"><li>Calculate the peak wavelength and state the region of the spectrum. [2]</li><li>Calculate its luminosity. [2]</li>
+        <li>Calculate the intensity of its radiation at the Earth. [3]</li></ol>`,
+        a:`<p><b>(a)</b> Wien: $\\lambda_{\\max} = \\dfrac{W}{T} = \\dfrac{2.90\\times10^{-3}}{5200} = 5.6\\times10^{-7}\\text{ m}$ (560 nm): visible (green–yellow).</p>
+        <p><b>(b)</b> Stefan: $L = 4\\pi r^2\\sigma T^4 = 4\\pi(1.0\\times10^9)^2(5.67\\times10^{-8})(5200)^4 = 5.2\\times10^{26}\\text{ W}$.</p>
+        <p><b>(c)</b> $d = 20\\times9.46\\times10^{15} = 1.89\\times10^{17}\\text{ m}$. $I = \\dfrac{L}{4\\pi d^2} = \\dfrac{5.2\\times10^{26}}{4\\pi(1.89\\times10^{17})^2} = 1.2\\times10^{-9}\\text{ W m}^{-2}$.</p>`,
+        tip:'Use the <b>radius</b> in $4\\pi r^2$ — the question gave a diameter. Keep the two $4\\pi r^2$s apart: one is the star’s surface, the other a sphere as big as the distance to Earth.' },
+      { title:'The star swells', marks:3, source:'In the style of Eduqas Component 2 (2023 Q7c)',
+        q:`<p>As a star evolves, its radius doubles and its luminosity increases by a factor of 3. Show that its surface temperature falls by less than 10%.</p>`,
+        a:`<p>$L = 4\\pi r^2\\sigma T^4$, so $T^4 \\propto \\dfrac{L}{r^2}$.</p>
+        <p>$\\dfrac{T_2^4}{T_1^4} = \\dfrac{3}{2^2} = 0.75 \\Rightarrow \\dfrac{T_2}{T_1} = 0.75^{1/4} = 0.931$.</p>
+        <p>The temperature falls by about 7%, which is less than 10% ✓</p>`,
+        tip:'Ratio questions: write the proportionality, cancel the constants, then take the fourth root at the very end.' },
+      { title:'Spectra of a star', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>Explain how dark absorption lines form in the spectrum of a star, and how the lines tell astronomers which elements are in its atmosphere.</p>`,
+        a:`<p>The hot, dense surface emits a <b>continuous</b> spectrum. As it passes through the cooler gas of the star’s outer atmosphere, atoms absorb photons whose energy exactly equals the gap between two of their energy levels ($hf = E_2 - E_1$). Those wavelengths are re-emitted in all directions, so fewer reach us along the line of sight: dark lines. Each element has its own set of energy levels, so its own pattern of lines, matched against lab spectra.</p>`,
+        tip:'Key phrases: “cooler outer layers”, “photons of particular energy absorbed”, “re-emitted in random directions”, “unique to each element”.' }
+    ], // end examples
   });
 })();

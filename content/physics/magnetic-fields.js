@@ -63,6 +63,26 @@
         <div class="mini"><h3>Synchrotron</h3><p>Fixed-radius ring. As the particles speed up, $B$ is increased so that $r = mv/Bq$ stays the same (and the accelerating frequency is adjusted). Used for very high energies, e.g. the LHC.</p></div>
         <div class="mini"><h3>Specified practicals</h3><p>Force on a current: wire over a magnet on a top-pan balance; plot $F$ against $I$, gradient $= Bl$. Hall probe: measure $B$ e.g. against distance from a wire or along a solenoid.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Force on a current-carrying wire', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>A $5.0\\text{ cm}$ length of wire carrying $3.0\\text{ A}$ sits in a uniform field of $0.15\\text{ T}$. Calculate the force when the wire is (a) at right angles to the field and (b) at $30^\\circ$ to the field. State the rule that gives the direction.</p>`,
+        a:`<p><b>(a)</b> $F = BIl\\sin\\theta = 0.15\\times3.0\\times0.050\\times1 = 0.0225\\text{ N} \\approx 0.023\\text{ N}$.</p>
+        <p><b>(b)</b> $\\sin30^\\circ = 0.5$, so $F = 0.011\\text{ N}$. Direction: Fleming’s <b>left-hand</b> rule (the force is perpendicular to both the wire and the field).</p>`,
+        tip:'$\\theta$ is the angle between the <b>wire</b> and the <b>field</b>. Parallel to the field → no force.' },
+      { title:'Protons in a magnetic field (cyclotron/synchrotron)', marks:6, source:'In the style of Eduqas Component 3 / 2 (synchrotron questions)',
+        q:`<p>Protons moving at $2.0\\times10^{6}\\text{ m s}^{-1}$ enter a uniform magnetic field of $0.40\\text{ T}$ at right angles.</p>
+        <ol type="a"><li>Calculate the radius of their circular path. [3]</li>
+        <li>Show that the time for one orbit does not depend on the speed, and calculate the orbit frequency. [3]</li></ol>`,
+        a:`<p><b>(a)</b> The magnetic force provides the centripetal force: $Bqv = \\dfrac{mv^2}{r} \\Rightarrow r = \\dfrac{mv}{Bq} = \\dfrac{(1.67\\times10^{-27})(2.0\\times10^6)}{(0.40)(1.60\\times10^{-19})} = 0.052\\text{ m}$.</p>
+        <p><b>(b)</b> $T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi m}{Bq}$ — the $v$ cancels. $f = \\dfrac{Bq}{2\\pi m} = \\dfrac{(0.40)(1.60\\times10^{-19})}{2\\pi(1.67\\times10^{-27})} = 6.1\\times10^{6}\\text{ Hz}$.</p>
+        <p>This is why a cyclotron can use a fixed-frequency alternating p.d. In a synchrotron, $r$ is kept fixed, so $B$ must be increased as the particles speed up.</p>`,
+        tip:'A magnetic force is always at right angles to the motion: it changes direction, never speed, so it does no work.' },
+      { title:'Hall probe', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>(a) Explain how a Hall voltage is set up across a thin slice of semiconductor carrying a current in a magnetic field. [3] (b) Explain why the Hall voltage is proportional to $B$ if the current is kept constant. [1]</p>`,
+        a:`<p><b>(a)</b> The charge carriers move along the slice. The magnetic field exerts a force $Bqv$ on them at right angles to their motion (Fleming’s left-hand rule), pushing them to one side. Charge builds up on that side (and the opposite charge on the other side), creating a p.d. and an electric field across the slice. This builds up until the electric force $qE$ balances the magnetic force: a steady Hall voltage.</p>
+        <p><b>(b)</b> At balance $qV_H/d = Bqv$, so $V_H = Bvd$. With constant current the drift velocity $v$ is constant, so $V_H \\propto B$.</p>`,
+        tip:'Semiconductors are used because they have far fewer charge carriers (small $n$), so $v$ and $V_H$ are much bigger than in a metal.' }
+    ], // end examples
   });
 })();

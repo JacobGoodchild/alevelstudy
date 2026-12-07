@@ -74,6 +74,27 @@
         <div class="mini"><h3>R against temperature</h3><p>Coil of wire in a water bath; measure $R$ at several temperatures. Expect an almost straight line.</p></div>
         <div class="mini"><h3>Superconductor uses</h3><p>MRI scanners and particle accelerators: huge currents in coils with no heating, giving very strong magnetic fields.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Resistivity from a graph, with uncertainty', marks:7, source:'In the style of Eduqas Component 2 (2024 Q3)',
+        q:`<p>A student measures the resistance $R$ of different lengths $l$ of a nichrome wire. The gradient of the best-fit line of $R$ against $l$ is $22.0\\text{ Ω m}^{-1}$; the steepest and shallowest acceptable lines give $23.0$ and $21.0\\text{ Ω m}^{-1}$. The cross-sectional area of the wire is $(3.1\\pm0.2)\\times10^{-7}\\text{ m}^2$.</p>
+        <ol type="a"><li>The line does not pass through the origin. Suggest two causes, and explain why the resistivity can still be found accurately. [3]</li>
+        <li>Determine the resistivity with its absolute uncertainty, to an appropriate number of significant figures. [4]</li></ol>`,
+        a:`<p><b>(a)</b> A systematic error, e.g. the resistance of the leads/crocodile clips, a zero error on the ohmmeter, or measuring length from the wrong point on the clip. These shift every point by the same amount, which moves the line up or down but doesn’t change its <b>gradient</b> — and the resistivity comes from the gradient.</p>
+        <p><b>(b)</b> $R = \\dfrac{\\rho l}{A}$, so gradient $= \\dfrac{\\rho}{A}$ and $\\rho = \\text{gradient}\\times A = 22.0\\times3.1\\times10^{-7} = 6.82\\times10^{-6}\\text{ Ω m}$.</p>
+        <p>% uncertainty in gradient $= \\dfrac{1.0}{22.0} = 4.5\\%$; in area $= \\dfrac{0.2}{3.1} = 6.5\\%$. Add: $11\\%$. $11\\%$ of $6.82\\times10^{-6} = 0.75\\times10^{-6}$.</p>
+        <p>$\\rho = (6.8\\pm0.8)\\times10^{-6}\\text{ Ω m}$.</p>`,
+        tip:'When you multiply or divide, add <b>percentage</b> uncertainties. Give the uncertainty to 1 s.f. and round the value to the same decimal place.' },
+      { title:'Filament lamp: why the resistance changes', marks:5, source:'In the style of Eduqas Component 2 (2024 Q1)',
+        q:`<p>A filament lamp draws $0.20\\text{ A}$ at $2.0\\text{ V}$ and $0.32\\text{ A}$ at $6.0\\text{ V}$. Show by calculation that its resistance changes, and explain why in terms of particles.</p>`,
+        a:`<p>$R = \\dfrac{V}{I}$: at 2.0 V, $R = \\dfrac{2.0}{0.20} = 10\\text{ Ω}$; at 6.0 V, $R = \\dfrac{6.0}{0.32} = 19\\text{ Ω}$. So the resistance increases.</p>
+        <p>A bigger current heats the filament. The metal ions in the lattice vibrate with bigger amplitude, so the free electrons collide with them more often. This reduces the drift velocity for a given p.d., so the resistance rises. (The number of free electrons stays about the same in a metal.)</p>`,
+        tip:'Use $V/I$ at each point — <b>not</b> the gradient of the $I$–$V$ graph. Ohm’s law only holds while the temperature stays constant.' },
+      { title:'Superconductors', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>(a) State what is meant by a superconductor. [1] (b) Sketch a graph of resistance against temperature for a superconducting metal and label its key feature. [2]</p>`,
+        a:`<p><b>(a)</b> A material whose resistance becomes <b>exactly zero</b> below a certain temperature (its critical temperature, $T_c$).</p>
+        <p><b>(b)</b> Resistance falls gradually as temperature falls (like any metal), then drops <b>suddenly to zero</b> at $T_c$ and stays at zero below it. Label $T_c$ on the temperature axis.</p>`,
+        tip:'The drop is vertical at $T_c$ — not a smooth curve to zero. Uses: MRI magnets, particle accelerators, lossless power cables.' }
+    ], // end examples
   });
 })();

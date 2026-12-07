@@ -41,6 +41,21 @@
         <div class="mini"><h3>Units</h3><p>Charge in coulombs (C). Current in ampères (A), where A = C s⁻¹. The electron charge $e$ is a very small fraction of a coulomb.</p></div>
         <div class="mini"><h3>Conduction in metals</h3><p>Free electrons drift through the lattice of metal ions. With no p.d. they move randomly with no net flow; a p.d. adds a small drift along the wire.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Free electrons in copper', marks:4, source:'In the style of Eduqas Component 2 (2023 Q2)',
+        q:`<p>Copper has a density of $8960\\text{ kg m}^{-3}$ and each atom has a mass of $1.06\\times10^{-25}\\text{ kg}$. Each atom gives one free electron.</p>
+        <ol type="a"><li>Show that the number of free electrons per unit volume is about $8.5\\times10^{28}\\text{ m}^{-3}$. [2]</li>
+        <li>Calculate the drift velocity when a current of $2.0\\text{ A}$ flows in a copper wire of diameter $1.0\\text{ mm}$. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Atoms per m³ $= \\dfrac{\\text{mass of 1 m}^3}{\\text{mass of one atom}} = \\dfrac{8960}{1.06\\times10^{-25}} = 8.45\\times10^{28}$. One electron each, so $n \\approx 8.5\\times10^{28}\\text{ m}^{-3}$ ✓</p>
+        <p><b>(b)</b> $A = \\pi r^2 = \\pi(0.50\\times10^{-3})^2 = 7.85\\times10^{-7}\\text{ m}^2$.</p>
+        <p>$v = \\dfrac{I}{nAe} = \\dfrac{2.0}{(8.45\\times10^{28})(7.85\\times10^{-7})(1.60\\times10^{-19})} = 1.9\\times10^{-4}\\text{ m s}^{-1}$ (about 0.2 mm per second!).</p>`,
+        tip:'Use the radius, not the diameter, for the area. The drift speed is tiny — the lamp comes on at once because the electric field travels through the wire almost at the speed of light.' },
+      { title:'Thick wire and thin wire', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>A copper wire of diameter $2.0\\text{ mm}$ is joined in series to a copper wire of diameter $1.0\\text{ mm}$. A current flows through both. Determine the ratio of the drift velocities $v_{\\text{thin}} : v_{\\text{thick}}$, explaining your reasoning.</p>`,
+        a:`<p>In series the current $I$ is the same in both wires, and $n$ and $e$ are the same (same metal).</p>
+        <p>$I = nAve$ so $v \\propto \\dfrac1A \\propto \\dfrac1{d^2}$. Halving the diameter quarters the area, so $v_{\\text{thin}} : v_{\\text{thick}} = 4 : 1$.</p>`,
+        tip:'Say what is constant before you use a proportion — that is where the method marks are.' }
+    ], // end examples
   });
 })();

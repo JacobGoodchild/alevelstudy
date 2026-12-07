@@ -131,7 +131,16 @@
         <li>Measured speeds stay roughly constant at large distances instead of falling. Explain what this suggests. [2]</li></ol>`,
         a:`<p><b>(a)</b> $v = \\sqrt{\\dfrac{GM}{r}} = \\sqrt{\\dfrac{(6.67\\times10^{-11})(3\\times10^{41})}{5\\times10^{20}}} = 2\\times10^{5}\\text{ m s}^{-1}$ (200 km s⁻¹).</p>
         <p><b>(b)</b> If almost all the mass were near the centre, $v \\propto 1/\\sqrt r$ and should drop off. Flat rotation curves mean the mass inside radius $r$ keeps growing with $r$: there is a lot of unseen mass spread through and around the galaxy — <b>dark matter</b>.</p>`,
-        tip:'Link the evidence to the equation: $v = \\sqrt{GM/r}$ with constant $v$ needs $M \\propto r$.' }
+        tip:'Link the evidence to the equation: $v = \\sqrt{GM/r}$ with constant $v$ needs $M \\propto r$.' },
+      { title:'Hubble’s law and the critical density', marks:7, source:'In the style of Eduqas Component 2 (2023 Q8)',
+        q:`<p>Use $H_0 = 2.20\\times10^{-18}\\text{ s}^{-1}$ and $1\\text{ light year} = 9.46\\times10^{15}\\text{ m}$.</p>
+        <ol type="a"><li>A galaxy is $1.5\\times10^{9}$ light years away. Calculate its recession speed. [2]</li>
+        <li>The hydrogen line at $656.3\\text{ nm}$ in the lab is seen in this galaxy’s spectrum. Calculate the wavelength observed. [2]</li>
+        <li>Calculate the critical density of the universe and show it is equivalent to about 5 hydrogen atoms per cubic metre. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $D = 1.5\\times10^9\\times9.46\\times10^{15} = 1.42\\times10^{25}\\text{ m}$. $v = H_0D = (2.20\\times10^{-18})(1.42\\times10^{25}) = 3.1\\times10^{7}\\text{ m s}^{-1}$.</p>
+        <p><b>(b)</b> $\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c} = \\dfrac{3.12\\times10^7}{3.00\\times10^8} = 0.104$. $\\Delta\\lambda = 68\\text{ nm}$, so $\\lambda = 724\\text{ nm}$ (redshifted).</p>
+        <p><b>(c)</b> $\\rho_c = \\dfrac{3H_0^2}{8\\pi G} = \\dfrac{3(2.20\\times10^{-18})^2}{8\\pi(6.67\\times10^{-11})} = 8.7\\times10^{-27}\\text{ kg m}^{-3}$. Divide by the mass of a hydrogen atom ($1.67\\times10^{-27}\\text{ kg}$): $5.2$ atoms per m³ ✓</p>`,
+        tip:'$v \\ll c$ here so $\\Delta\\lambda/\\lambda = v/c$ is fine. Redshift means the wavelength gets <b>longer</b> — add the shift.' }
     ], // end examples
   });
 })();

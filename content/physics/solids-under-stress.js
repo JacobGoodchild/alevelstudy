@@ -85,6 +85,29 @@
         <div class="mini"><h3>Pinning dislocations</h3><p>Anything that blocks dislocations makes the metal stronger: foreign atoms (alloys), other dislocations (work hardening), more grain boundaries (smaller grains).</p></div>
         <div class="mini"><h3>Specified practicals</h3><p>Young modulus of a metal wire: long wire, measure diameter with a micrometer, add loads, measure extension; gradient of $F$–$\\Delta l$ gives $E = \\text{gradient}\\times l/A$. Force–extension for rubber: load then unload to see hysteresis.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Towing cable', marks:6, source:'In the style of Eduqas Component 2 (2023 Q4)',
+        q:`<p>A steel cable tows a barge at constant speed. The cable makes an angle of $25^\\circ$ to the horizontal and the total horizontal resistive force on the barge is $3.6\\times10^{3}\\text{ N}$. The cable is $30\\text{ m}$ long with diameter $2.0\\text{ cm}$; Young modulus of steel $= 200\\text{ GPa}$.</p>
+        <ol type="a"><li>Show that the extension of the cable is about $2\\text{ mm}$. [4]</li><li>Calculate the elastic energy stored in the cable. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Constant speed, so the horizontal part of the tension balances the resistance: $T\\cos25^\\circ = 3600 \\Rightarrow T = 3.97\\times10^{3}\\text{ N}$.</p>
+        <p>$A = \\pi(0.010)^2 = 3.14\\times10^{-4}\\text{ m}^2$. $\\Delta l = \\dfrac{Tl}{AE} = \\dfrac{(3970)(30)}{(3.14\\times10^{-4})(2.0\\times10^{11})} = 1.9\\times10^{-3}\\text{ m}$ ✓</p>
+        <p><b>(b)</b> $W = \\tfrac12F\\Delta l = \\tfrac12(3970)(1.9\\times10^{-3}) = 3.8\\text{ J}$.</p>`,
+        tip:'Resolve first: the cable tension is bigger than the resistive force. Watch GPa → Pa (× 10⁹) and cm → m.' },
+      { title:'Two wires clamped together', marks:5, source:'In the style of Eduqas Component 2 (2024 Q6)',
+        q:`<p>A titanium wire ($E = 400\\text{ GPa}$) and a steel wire ($E = 200\\text{ GPa}$) have the same diameter ($1.0\\text{ mm}$) and length ($1.5\\text{ m}$). They are clamped together at both ends and hang side by side from a support, carrying a total load of $24\\text{ N}$, so both stretch by the same amount.</p>
+        <ol type="a"><li>Show that the force in the titanium wire is twice that in the steel. [2]</li><li>Calculate the extension. [2]</li>
+        <li>A student says both wires store the same energy because they stretch the same amount. Determine whether this is right. [1]</li></ol>`,
+        a:`<p><b>(a)</b> $F = \\dfrac{EA\\Delta l}{l}$. Same $A$, $\\Delta l$ and $l$, so $F \\propto E$: $\\dfrac{F_{\\text{Ti}}}{F_{\\text{steel}}} = \\dfrac{400}{200} = 2$ ✓</p>
+        <p><b>(b)</b> $F_{\\text{Ti}} + F_{\\text{steel}} = 24 \\Rightarrow F_{\\text{steel}} = 8\\text{ N}$. $\\Delta l = \\dfrac{Fl}{EA} = \\dfrac{8(1.5)}{(2.0\\times10^{11})(7.85\\times10^{-7})} = 7.6\\times10^{-5}\\text{ m}$.</p>
+        <p><b>(c)</b> Wrong: energy $= \\tfrac12F\\Delta l$. Same extension, but titanium carries twice the force, so it stores <b>twice</b> the energy.</p>`,
+        tip:'When things share an extension, the stiffer one takes more of the load.' },
+      { title:'Materials: explain the behaviour', marks:5, source:'In the style of Eduqas Component 2',
+        q:`<p>(a) Explain why concrete beams are often <b>pre-stressed</b> with steel rods, and where the rods should go in a beam supported at each end. [3]</p>
+        <p>(b) Explain, in terms of what happens to atoms or molecules, why a metal shows <b>necking</b> before it breaks. [2]</p>`,
+        a:`<p><b>(a)</b> Concrete is strong in compression but weak in tension; cracks grow from the surface under tension. A loaded beam sags, putting its <b>lower</b> side in tension. Steel rods are stretched, set in the concrete near the bottom, then released: they squeeze the concrete into compression. Under load the lower side must first lose this compression before it goes into tension, so cracks don’t open.</p>
+        <p><b>(b)</b> Metals are ductile: dislocations move (planes of atoms slip) so the metal flows plastically. Once a section becomes slightly thinner, the stress there is bigger, so it thins faster — a neck forms, and the stress there gets high enough to break it.</p>`,
+        tip:'Use the key words: compression vs tension, crack propagation, dislocations, ductile.' }
+    ], // end examples
   });
 })();
