@@ -118,11 +118,11 @@
       html += `<a class="dot ${k===i?'here':''} ${ready[k]?'':'todo'}" href="#/${s.id}/${x.id}" title="${esc(x.title)}"></a>`;
     });
     html += `<a class="arrow ${next<0?'off':''}" href="${next<0?'#':'#/'+s.id+'/'+ts[next].id}" title="${next<0?'':esc(ts[next].title)}" aria-label="Next topic">→</a>`;
-    Atlas._nav = { prev: prev<0?null:'#/'+s.id+'/'+ts[prev].id, next: next<0?null:'#/'+s.id+'/'+ts[next].id };
+    Atlas._nav = { prev: prev<0?null:'#/'+s.id+'/'+ts[prev].id, next: next<0?null:'#/'+s.id+'/'+ts[next].id, prevTitle: prev<0?'':ts[prev].title, nextTitle: next<0?'':ts[next].title };
     return `<nav class="dots">${html}</nav>`;
   }
 
-  function topic(s, t){
+  function topic(s, t, tab){
     document.body.dataset.subject = s.id;
     setCrumbs([{t:s.name, href:'#/'+s.id},{t:t.title}]);
     document.title = t.title+' · '+s.name;
@@ -131,43 +131,79 @@
       app.innerHTML = head + `<div class="section"><p style="margin:0">This page hasn’t been written yet. It’s on the list — check back soon.</p></div>`;
       return;
     }
-    app.innerHTML = head + `<p class="loading">Loading…</p>`;
-    load(s.id+'/'+t.id).then(d=>{ renderTopic(s,t,d,head); }).catch((e)=>{ console.error(e);
+    if (!store[s.id+'/'+t.id]) app.innerHTML = head + `<p class="loading">Loading…</p>`;
+    load(s.id+'/'+t.id).then(d=>{ renderTopic(s,t,d,head,tab); }).catch((e)=>{ console.error(e);
       app.innerHTML = head + `<div class="section">Couldn’t load this page.</div>`;
     });
   }
 
-  function renderTopic(s,t,d,head){
-    let n = 0;
-    const sec = (title, hint, body, cls) => `<section class="section ${cls||''}"><div class="section-head"><h2><span class="sec-num">${++n}</span>${title}</h2>${hint?`<span class="hint">${hint}</span>`:''}</div>${body}</section>`;
-    let html = head;
-    if (d.intro) html += `<p class="lede">${d.intro}</p>`;
+  // Which tabs a topic has, in order.
+  function topicTabs(s, d){
+    const tabs = [{ id:'overview', name:'Overview' }];
+    if (d.formulas) tabs.push({ id:'formulas', name: d.formulas.tab || (s.id==='cs' ? 'Key rules' : 'Formulas') });
+    if (d.graphs && d.graphs.length) tabs.push({ id:'graphs', name: d.graphsTab || (s.id==='cs' ? 'Diagrams & code' : 'Graphs') });
+    if (d.defs && d.defs.length) tabs.push({ id:'defs', name:'Definitions' });
+    if (d.examples && d.examples.length) tabs.push({ id:'examples', name:'Exam practice', count:d.examples.length });
+    if (d.extras && d.extras.length) tabs.push({ id:'more', name:'More' });
+    return tabs;
+  }
+
+  function renderTopic(s,t,d,head,tab){
+    const tabs = topicTabs(s, d);
+    const all = tab==='all';
+    let cur = tabs.findIndex(x=>x.id===tab); if (cur<0 && !all) cur = 0;
+    const base = '#/'+s.id+'/'+t.id;
+    const sec = (title, hint, body, cls) => `<section class="section ${cls||''}"><div class="section-head"><h2>${title}</h2>${hint?`<span class="hint">${hint}</span>`:''}</div>${body}</section>`;
     const mounts = [];
-    if (d.big){
-      html += sec('Big picture', d.big.hint||'How the ideas in this topic connect', `<div id="m-big"></div>${d.big.note?`<div class="note">${d.big.note}</div>`:''}`);
-      mounts.push(()=> renderBig(document.getElementById('m-big'), d.big));
-    }
-    if (d.formulas){
-      const hasBooklet = d.formulas.groups.some(g=>g.items.some(it=>it.src==='booklet'));
-      html += sec(d.formulas.title||'Formula map', d.formulas.hint||'Grouped by what they’re for · arrows show how one leads to the next',
-        `<div id="m-form"></div><div class="key">${hasBooklet?'<span class="src booklet">booklet</span> given in the exam booklet ':''}<span class="src memorise">memorise</span> not given — learn it <span class="src derived">derived</span> follows from others ${d.formulas.note?'':''}</div>${d.formulas.note?`<div class="note">${d.formulas.note}</div>`:''}`);
-      mounts.push(()=> renderFormulas(document.getElementById('m-form'), d.formulas));
-    }
-    if (d.graphs && d.graphs.length){
-      html += sec(d.graphsTitle||'Graphs and visuals', (d.graphsHint!=null?d.graphsHint:'Drawn from the real equations'), `<div id="m-graphs"></div>`);
-      mounts.push(()=> renderGraphs(document.getElementById('m-graphs'), d.graphs));
-    }
-    if (d.defs && d.defs.length){
-      html += sec(d.defsTitle||'Definitions', d.defsHint||'Learn these word for word-ish', `<div class="defs">${d.defs.map(x=>`
-        <div class="def"><div class="dt"><span>${x.term}</span>${x.ref?`<span class="ref">${x.ref}</span>`:''}</div><div class="dd">${x.def}</div>${x.unit?`<div class="unit">Unit: ${x.unit}</div>`:''}</div>`).join('')}</div>`);
-    }
-    (d.extras||[]).forEach(x=>{
-      html += sec(x.title, x.hint||'', x.html);
-    });
-    app.innerHTML = html;
+    const parts = {
+      overview: () => (d.intro?`<p class="lede">${d.intro}</p>`:'') + (d.big ? (mounts.push(()=>renderBig(document.getElementById('m-big'), d.big)),
+          sec('Big picture', d.big.hint||'How the ideas in this topic connect', `<div id="m-big"></div>${d.big.note?`<div class="note">${d.big.note}</div>`:''}`)) : '')
+        + (all ? '' : `<div class="tab-guide">${tabs.slice(1).map(x=>`<a href="${base}/${x.id}"><b>${x.name}</b><span>${tabBlurb(x.id,s)}</span></a>`).join('')}</div>`),
+      formulas: () => { const hasBooklet = d.formulas.groups.some(g=>g.items.some(it=>it.src==='booklet'));
+        mounts.push(()=>renderFormulas(document.getElementById('m-form'), d.formulas));
+        return sec(d.formulas.title||'Formula map', d.formulas.hint||'Grouped by what they’re for · arrows show how one leads to the next',
+          `<div id="m-form"></div><div class="key">${hasBooklet?'<span class="src booklet">booklet</span> given in the exam booklet ':''}<span class="src memorise">memorise</span> not given — learn it <span class="src derived">derived</span> follows from others</div>${d.formulas.note?`<div class="note">${d.formulas.note}</div>`:''}`); },
+      graphs: () => { mounts.push(()=>renderGraphs(document.getElementById('m-graphs'), d.graphs));
+        return sec(d.graphsTitle||'Graphs and visuals', (d.graphsHint!=null?d.graphsHint:'Drawn from the real equations'), `<div id="m-graphs"></div>`); },
+      defs: () => sec(d.defsTitle||'Definitions', d.defsHint||'Learn these word for word-ish', `<div class="defs">${d.defs.map(x=>`
+        <div class="def"><div class="dt"><span>${x.term}</span>${x.ref?`<span class="ref">${x.ref}</span>`:''}</div><div class="dd">${x.def}</div>${x.unit?`<div class="unit">Unit: ${x.unit}</div>`:''}</div>`).join('')}</div>`),
+      examples: () => sec('Exam practice', d.examplesHint||'Try it first, then open the worked solution', renderExamples(d.examples)),
+      more: () => (d.extras||[]).map(x=>sec(x.title, x.hint||'', x.html)).join(''),
+    };
+    const bar = `<nav class="tabs" role="tablist">${tabs.map((x,i)=>`<a role="tab" class="tab ${i===cur&&!all?'on':''}" href="${base}/${x.id}">${x.name}${x.count?` <span class="n">${x.count}</span>`:''}</a>`).join('')}<a class="tab all ${all?'on':''}" href="${base}/all" title="Everything on one long page">One page</a></nav>`;
+    let body;
+    if (all) body = tabs.map(x=>parts[x.id]()).join('');
+    else body = parts[tabs[cur].id]();
+    // bottom navigation: next section, or next topic at the end
+    let foot = '';
+    if (!all){
+      const prev = cur>0 ? `<a class="pn prev" href="${base}/${tabs[cur-1].id}"><small>Previous</small>${tabs[cur-1].name}</a>` : (Atlas._nav&&Atlas._nav.prev ? `<a class="pn prev" href="${Atlas._nav.prev}"><small>Previous topic</small>${esc(Atlas._nav.prevTitle)}</a>` : '<span></span>');
+      const next = cur<tabs.length-1 ? `<a class="pn next" href="${base}/${tabs[cur+1].id}"><small>Next</small>${tabs[cur+1].name} →</a>` : (Atlas._nav&&Atlas._nav.next ? `<a class="pn next" href="${Atlas._nav.next}"><small>Next topic</small>${esc(Atlas._nav.nextTitle)} →</a>` : '<span></span>');
+      foot = `<nav class="pagenav">${prev}${next}</nav>`;
+      Atlas._tabNav = { prev: cur>0 ? base+'/'+tabs[cur-1].id : (Atlas._nav&&Atlas._nav.prev), next: cur<tabs.length-1 ? base+'/'+tabs[cur+1].id : (Atlas._nav&&Atlas._nav.next) };
+    } else Atlas._tabNav = null;
+    app.innerHTML = head + bar + `<div class="tabbody">${body}</div>` + foot;
     mounts.forEach(f=>f());
     Atlas.math(app);
-    window.scrollTo(0,0);
+    if (Atlas._lastTopic !== base) window.scrollTo(0,0);
+    else { const tb = app.querySelector('.tabs'); if (tb && tb.getBoundingClientRect().top < 0) tb.scrollIntoView(); }
+    Atlas._lastTopic = base;
+  }
+
+  function tabBlurb(id, s){
+    return ({ formulas: s.id==='cs' ? 'The rules and numbers to know' : 'Every formula, and which ones are in the booklet',
+      graphs: s.id==='cs' ? 'Worked diagrams, traces and code' : 'Key graphs, drawn from the real equations',
+      defs: 'The wording examiners look for', examples: 'Exam-style questions with full worked solutions', more: 'Comparisons, uses and extra detail' })[id] || '';
+  }
+
+  function renderExamples(list){
+    return `<div class="examples">${list.map((ex,i)=>`
+      <article class="ex">
+        <div class="ex-head"><span class="ex-num">Q${i+1}</span><h3>${ex.title||''}</h3>${ex.marks?`<span class="marks">${ex.marks} marks</span>`:''}</div>
+        ${ex.source?`<div class="ex-src">${ex.source}</div>`:''}
+        <div class="ex-q">${ex.q}</div>
+        <details class="ex-a"><summary>Show worked solution</summary><div class="ex-sol">${ex.a}</div>${ex.tip?`<div class="ex-tip"><b>Examiner tip</b> ${ex.tip}</div>`:''}</details>
+      </article>`).join('')}</div>`;
   }
 
   function renderBig(el, b){
@@ -245,21 +281,22 @@
   // ---------- router ----------
   function route(){
     const parts = location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
-    Atlas._nav = null;
+    Atlas._nav = null; Atlas._tabNav = null;
     if (!parts.length) return home();
     const s = subj(parts[0]);
     if (!s) return home();
     if (parts.length===1) return subject(s);
     const t = allTopics(s).find(x=>x.id===parts[1]);
     if (!t) return subject(s);
-    topic(s,t);
+    topic(s,t,parts[2]);
   }
   window.addEventListener('hashchange', route);
   document.addEventListener('keydown', e=>{
     if (!Atlas._nav || e.altKey || e.ctrlKey || e.metaKey) return;
     if (/input|textarea|select/i.test((e.target.tagName||''))) return;
-    if (e.key==='ArrowLeft' && Atlas._nav.prev) location.hash = Atlas._nav.prev;
-    if (e.key==='ArrowRight' && Atlas._nav.next) location.hash = Atlas._nav.next;
+    const nav = Atlas._tabNav || Atlas._nav;
+    if (e.key==='ArrowLeft' && nav.prev) location.hash = nav.prev;
+    if (e.key==='ArrowRight' && nav.next) location.hash = nav.next;
   });
   route();
 })();
