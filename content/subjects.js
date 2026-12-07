@@ -123,11 +123,11 @@ window.ATLAS_SUBJECTS = [
   blurb:'Paper 1 (on screen, C#): programming, data structures, algorithms, theory. Paper 2 (written): everything else.',
   groups:[
     { id:'p1', name:'Paper 1', sub:'On screen · C#', topics:[
-      {id:'programming', title:'Programming fundamentals', short:'Data types, selection, iteration, subroutines', as:true, ref:'4.1.1'},
+      {id:'programming', title:'Programming fundamentals', short:'Data types, selection, iteration, subroutines', as:'part', ref:'4.1.1'},
       {id:'oop', title:'Programming paradigms and OOP', short:'Classes, inheritance, polymorphism', as:'part', ref:'4.1.2'},
       {id:'data-structures', title:'Data structures', short:'Arrays, files, stacks, queues', as:'part', ref:'4.2.1–4.2.3'},
       {id:'graphs-trees', title:'Graphs, trees, hash tables', short:'Graphs, trees, hash tables, dictionaries, vectors', ref:'4.2.4–4.2.8'},
-      {id:'algorithms', title:'Algorithms', short:'Traversals, RPN, searching, sorting, Dijkstra', as:'part', ref:'4.3'},
+      {id:'algorithms', title:'Algorithms', short:'Traversals, RPN, searching, sorting, Dijkstra', ref:'4.3'},
       {id:'abstraction', title:'Abstraction and automation', short:'Abstraction, decomposition, composition', as:true, ref:'4.4.1'},
       {id:'fsm-languages', title:'Regular and context-free languages', short:'FSMs, sets, regular expressions, BNF', as:'part', ref:'4.4.2–4.4.3'},
       {id:'complexity', title:'Classification of algorithms', short:'Big-O, tractable, halting problem', ref:'4.4.4'},
@@ -137,7 +137,7 @@ window.ATLAS_SUBJECTS = [
       {id:'number-systems', title:'Number systems and bases', short:'Number sets, bases, units of information', as:true, ref:'4.5.1–4.5.3'},
       {id:'binary', title:'Binary numbers', short:'Two’s complement, fixed and floating point', as:'part', ref:'4.5.4'},
       {id:'coding', title:'Information coding', short:'ASCII, Unicode, parity, checksums', as:true, ref:'4.5.5'},
-      {id:'representing-data', title:'Images, sound and compression', short:'Bitmaps, vectors, sampling, compression, encryption', as:true, ref:'4.5.6'},
+      {id:'representing-data', title:'Images, sound and compression', short:'Bitmaps, vectors, sampling, compression, encryption', as:'part', ref:'4.5.6'},
       {id:'hardware-software', title:'Hardware, software and translators', short:'OS, language levels, translators', as:true, ref:'4.6.1–4.6.3'},
       {id:'logic', title:'Logic gates and Boolean algebra', short:'Gates, circuits, adders, flip-flops, simplification', as:'part', ref:'4.6.4–4.6.5'},
       {id:'organisation', title:'Computer organisation', short:'Stored program, processor, FDE cycle', as:true, ref:'4.7.1–4.7.3'},

@@ -81,6 +81,16 @@
       { term:'Composition', def:'Combining procedures to form compound procedures, or combining data objects to form compound data (e.g. a tree).', ref:'4.4.1.10' },
       { term:'Automation', def:'Putting models (abstractions of real-world objects/phenomena) into action to solve problems: creating algorithms, implementing them in program code, implementing the models in data structures, and executing the code.', ref:'4.4.1.11' },
     ],
-    defsHint:'Spec wording — these are asked almost word for word.'
+    defsHint:'Spec wording — these are asked almost word for word.',
+    extras:[
+      { title:'Systematic approach to problem solving (4.13)', hint:'The stages of software development', html:`<div class="tablewrap"><table class="t">
+        <tr><th>Stage</th><th>What happens</th></tr>
+        <tr><td><b>Analysis</b></td><td>Define the problem; establish the requirements by talking to the intended users; create a data model (abstraction of the real world). May use prototyping / an agile approach to clarify requirements.</td></tr>
+        <tr><td><b>Design</b></td><td>Plan the data structures, algorithms, modular structure (with clear documented interfaces) and the user interface — before coding. Can be iterative.</td></tr>
+        <tr><td><b>Implementation</b></td><td>Turn the models and algorithms into data structures and code. Often iterative (prototyping/agile), solving the critical path first.</td></tr>
+        <tr><td><b>Testing</b></td><td>Test with <b>normal</b> (typical), <b>boundary</b> (at the edges of what’s allowed, just inside and just outside) and <b>erroneous</b> (invalid) data. Then <b>acceptance testing</b> with the intended users to check it meets the specification.</td></tr>
+        <tr><td><b>Evaluation</b></td><td>Judge the finished system against criteria: does it meet every requirement? Is it effective, efficient, usable, maintainable, robust? What would you improve?</td></tr></table></div>
+        <p class="note">Example for “enter an age from 0 to 120”: normal 35; boundary 0, 120 (accept) and −1, 121 (reject); erroneous “abc”.</p>` }
+    ]
   });
 })();
