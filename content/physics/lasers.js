@@ -55,7 +55,14 @@
         q:`<p>A $1.0\\text{ mW}$ laser emits light of wavelength $633\\text{ nm}$. Calculate the number of photons emitted per second.</p>`,
         a:`<p>Photon energy $= \\dfrac{hc}{\\lambda} = \\dfrac{(6.63\\times10^{-34})(3.00\\times10^8)}{633\\times10^{-9}} = 3.14\\times10^{-19}\\text{ J}$.</p>
         <p>Number per second $= \\dfrac{1.0\\times10^{-3}}{3.14\\times10^{-19}} = 3.2\\times10^{15}\\text{ s}^{-1}$.</p>`,
-        tip:'Power ÷ energy per photon = photons per second.' }
+        tip:'Power ÷ energy per photon = photons per second.' },
+{ title:'Three-level and four-level lasers', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>Explain why a population inversion is easier to achieve in a four-level laser system than in a three-level system.</p>`,
+        a:`<ul><li>In a <b>three-level</b> system, the lower laser level is the ground state, which starts with almost all the atoms in it. To get a population inversion ($N_2 \\gt N_1$), more than half of all the atoms must be pumped out of the ground state, which needs a lot of pumping.</li>
+        <li>In a <b>four-level</b> system, the lower laser level is above the ground state and is almost empty to begin with.</li>
+        <li>Electrons leave that lower level very quickly (it has a very short lifetime), so it stays nearly empty.</li>
+        <li>So even a small number of atoms in the upper (metastable) level gives $N_2 \\gt N_1$: much less pumping is needed.</li></ul>`,
+        tip:'Name the levels involved. Say which level is the lower laser level and why it is (or is not) easy to keep it nearly empty.' }
     ], // end examples
   });
 })();

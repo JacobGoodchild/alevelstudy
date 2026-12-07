@@ -55,7 +55,14 @@
         q:`<p>A copper wire of diameter $2.0\\text{ mm}$ is joined in series to a copper wire of diameter $1.0\\text{ mm}$. A current flows through both. Determine the ratio of the drift velocities $v_{\\text{thin}} : v_{\\text{thick}}$, explaining your reasoning.</p>`,
         a:`<p>In series the current $I$ is the same in both wires, and $n$ and $e$ are the same (same metal).</p>
         <p>$I = nAve$ so $v \\propto \\dfrac1A \\propto \\dfrac1{d^2}$. Halving the diameter quarters the area, so $v_{\\text{thin}} : v_{\\text{thick}} = 4 : 1$.</p>`,
-        tip:'Say what is constant before you use a proportion — that is where the method marks are.' }
+        tip:'Say what is constant before you use a proportion — that is where the method marks are.' },
+{ title:'Charge from a current–time graph', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>The current in a wire rises steadily from 0 to 3.0 A over 4.0 s, then stays at 3.0 A for a further 2.0 s.</p>
+        <p>(a) Calculate the total charge that flows. [2]</p>
+        <p>(b) Calculate how many electrons pass a point in the wire in this time. [2]</p>`,
+        a:`<p><b>(a)</b> Charge is the area under the $I$–$t$ graph: triangle + rectangle $= \\tfrac12 \\times 4.0 \\times 3.0 + 3.0 \\times 2.0 = 6.0 + 6.0 = 12\\text{ C}$.</p>
+        <p><b>(b)</b> $N = \\dfrac{Q}{e} = \\dfrac{12}{1.60 \\times 10^{-19}} = 7.5 \\times 10^{19}$ electrons.</p>`,
+        tip:'$Q = It$ only works for a steady current. When the current changes, use the area under the graph.' }
     ], // end examples
   });
 })();

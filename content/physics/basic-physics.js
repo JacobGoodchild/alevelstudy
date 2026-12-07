@@ -82,7 +82,16 @@
         q:`<p>A sledge is pulled along level snow by a rope at $30^\\circ$ above the horizontal with a tension of $80\\text{ N}$. It moves at constant velocity. Calculate the friction force and the horizontal and vertical components of the tension.</p>`,
         a:`<p>Horizontal component $= 80\\cos30^\\circ = 69\\text{ N}$. Vertical component $= 80\\sin30^\\circ = 40\\text{ N}$ (upwards, reducing the normal reaction).</p>
         <p>Constant velocity → resultant force zero (Newton’s 1st law), so friction $= 69\\text{ N}$.</p>`,
-        tip:'“Constant velocity” or “equilibrium” in the question means: forces balance in every direction.' }
+        tip:'“Constant velocity” or “equilibrium” in the question means: forces balance in every direction.' },
+{ title:'Beam on two supports', marks:5, source:'In the style of Eduqas Component 1',
+        q:`<p>A uniform plank of length 4.0 m and weight 600 N rests on two supports, one at each end, A and B. A person of weight 900 N stands 1.0 m from A.</p>
+        <p>(a) Calculate the force each support exerts on the plank. [3]</p>
+        <p>(b) Explain what happens to the force at A as the person walks towards B. [2]</p>`,
+        a:`<p><b>(a)</b> Take moments about A (this removes the unknown force at A):</p>
+        <p>clockwise = anticlockwise: $600 \\times 2.0 + 900 \\times 1.0 = R_B \\times 4.0 \\Rightarrow R_B = 525\\text{ N}$.</p>
+        <p>Up = down: $R_A + 525 = 1500 \\Rightarrow R_A = 975\\text{ N}$.</p>
+        <p><b>(b)</b> The person’s moment about B gets smaller as they get closer to B, so less upward force is needed at A: $R_A$ decreases (from 1200 N when they stand at A down to 300 N, half the plank’s weight, when they stand at B).</p>`,
+        tip:'Take moments about the point where an unknown force acts. That force then has no moment, and you get the other one in a single line.' }
     ], // end examples
   });
 })();

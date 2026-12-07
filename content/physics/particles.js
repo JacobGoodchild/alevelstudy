@@ -63,7 +63,19 @@
         q:`<p>A stationary neutral particle $X$ decays into two gamma photons, each of energy $67.5\\text{ MeV}$. Calculate its mass in kg, and explain why two photons are produced, not one.</p>`,
         a:`<p>Total energy $= 135\\text{ MeV} = 135\\times10^6\\times1.60\\times10^{-19} = 2.16\\times10^{-11}\\text{ J}$. $m = \\dfrac{E}{c^2} = \\dfrac{2.16\\times10^{-11}}{(3.00\\times10^8)^2} = 2.4\\times10^{-28}\\text{ kg}$ (it’s a neutral pion, $\\pi^0$).</p>
         <p>It starts at rest with zero momentum. A single photon always carries momentum, so momentum is only conserved if two photons go off in opposite directions.</p>`,
-        tip:'MeV → J: multiply by $1.60\\times10^{-13}$.' }
+        tip:'MeV → J: multiply by $1.60\\times10^{-13}$.' },
+{ title:'Beta-minus decay', marks:5, source:'In the style of Eduqas Component 3',
+        q:`<p>In $\\beta^-$ decay, a neutron changes into a proton: $\\text{n} \\to \\text{p} + \\text{e}^- + \\bar\\nu_e$.</p>
+        <p>(a) Show that charge, baryon number and lepton number are all conserved. [3]</p>
+        <p>(b) Describe the change at quark level, and name the interaction responsible. [2]</p>`,
+        a:`<p><b>(a)</b></p>
+        <div class="tablewrap"><table class="t"><tr><th></th><th>n</th><th>→</th><th>p</th><th>e⁻</th><th>$\\bar\\nu_e$</th></tr>
+        <tr><td>Charge</td><td>0</td><td></td><td>+1</td><td>−1</td><td>0</td></tr>
+        <tr><td>Baryon number</td><td>1</td><td></td><td>1</td><td>0</td><td>0</td></tr>
+        <tr><td>Lepton number</td><td>0</td><td></td><td>0</td><td>+1</td><td>−1</td></tr></table></div>
+        <p>Each row totals the same on both sides (0, 1 and 0), so all three are conserved.</p>
+        <p><b>(b)</b> udd → uud: a <b>down quark changes into an up quark</b>. Only the <b>weak interaction</b> can change quark flavour (and it is the only one that involves neutrinos).</p>`,
+        tip:'An antineutrino has lepton number −1. That is exactly why it has to be there: it balances the electron’s +1.' }
     ], // end examples
   });
 })();

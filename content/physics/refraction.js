@@ -67,7 +67,16 @@
       { title:'Snell’s law', marks:3, source:'In the style of Eduqas Component 3 (2023 Q3)',
         q:`<p>Light in air hits a glass block ($n = 1.50$) at $40^\\circ$ to the normal. Calculate the angle of refraction, and the critical angle for glass to air.</p>`,
         a:`<p>$n_1\\sin\\theta_1 = n_2\\sin\\theta_2$: $1.00\\sin40^\\circ = 1.50\\sin\\theta_2 \\Rightarrow \\theta_2 = 25.4^\\circ$.</p><p>$\\sin c = \\dfrac{1}{1.50} \\Rightarrow c = 41.8^\\circ$.</p>`,
-        tip:'To test Snell’s law from data, plot $\\sin i$ against $\\sin r$: a straight line through the origin, gradient $n$.' }
+        tip:'To test Snell’s law from data, plot $\\sin i$ against $\\sin r$: a straight line through the origin, gradient $n$.' },
+{ title:'Multimode dispersion', marks:5, source:'In the style of Eduqas Component 2',
+        q:`<p>A multimode fibre is 2.0 km long. The core has refractive index 1.50 and the cladding 1.45.</p>
+        <p>(a) Calculate the time for light travelling along the axis to pass through the fibre. [2]</p>
+        <p>(b) A ray that hits the core–cladding boundary at the critical angle travels a path $\\dfrac{1}{\\sin C}$ times longer. Calculate the difference in arrival times. [2]</p>
+        <p>(c) Explain why this limits the rate of data transfer. [1]</p>`,
+        a:`<p><b>(a)</b> Speed in core $= \\dfrac{c}{n} = 2.00 \\times 10^8\\text{ m/s}$, so $t = \\dfrac{2000}{2.00 \\times 10^8} = 1.0 \\times 10^{-5}\\text{ s}$.</p>
+        <p><b>(b)</b> $\\sin C = \\dfrac{1.45}{1.50} = 0.967$. Longest time $= \\dfrac{1.0 \\times 10^{-5}}{0.967} = 1.034 \\times 10^{-5}\\text{ s}$. Difference $= 3.4 \\times 10^{-7}\\text{ s}$ (about 0.34 μs).</p>
+        <p><b>(c)</b> A short pulse spreads out by this time, so pulses sent too close together overlap and can’t be told apart. Pulses must be spaced out, which limits the data rate (and gets worse the longer the fibre). Monomode fibres avoid this.</p>`,
+        tip:'A cladding with a refractive index close to the core’s gives a bigger critical angle, so rays zig-zag less and dispersion is smaller.' }
     ], // end examples
   });
 })();

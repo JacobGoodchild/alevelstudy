@@ -74,7 +74,14 @@
         q:`<p>A student measures the diameter of a wire with a micrometer that reads $0.02\\text{ mm}$ when fully closed. (a) What type of error is this, and how should it be dealt with? (b) Why should the diameter be measured at several places along the wire?</p>`,
         a:`<p><b>(a)</b> A <b>systematic</b> (zero) error: every reading is $0.02\\text{ mm}$ too big. Subtract $0.02\\text{ mm}$ from every reading. Repeating does <b>not</b> remove it.</p>
         <p><b>(b)</b> The wire may not be perfectly uniform or circular. Taking readings at several places and directions and averaging reduces the effect of these <b>random</b> variations.</p>`,
-        tip:'Repeats and averages reduce random errors; only better technique or correction removes systematic ones.' }
+        tip:'Repeats and averages reduce random errors; only better technique or correction removes systematic ones.' },
+{ title:'Uncertainty in a density', marks:5, source:'In the style of Eduqas Component 3 (practical analysis)',
+        q:`<p>A student measures a metal cylinder: diameter $d = 12.0 \\pm 0.1$ mm, height $h = 50.0 \\pm 0.5$ mm, mass $m = 48.0 \\pm 0.2$ g. Calculate the density and its absolute uncertainty.</p>`,
+        a:`<p>Volume $= \\pi\\left(\\tfrac d2\\right)^2h = \\pi(0.600)^2(5.00) = 5.655\\text{ cm}^3$, so $\\rho = \\dfrac{48.0}{5.655} = 8.49\\text{ g cm}^{-3} = 8490\\text{ kg m}^{-3}$.</p>
+        <p>Percentage uncertainties: $d$: $\\tfrac{0.1}{12.0} = 0.83\\%$, which is <b>doubled</b> because $d$ is squared: 1.7%. $h$: 1.0%. $m$: 0.42%.</p>
+        <p>Total $= 1.7 + 1.0 + 0.4 = 3.1\\%$. Absolute uncertainty $= 0.031 \\times 8490 \\approx 260\\text{ kg m}^{-3}$.</p>
+        <p>$\\rho = (8.5 \\pm 0.3) \\times 10^3\\text{ kg m}^{-3}$.</p>`,
+        tip:'Multiplying or dividing: add percentage uncertainties. A power: multiply its percentage uncertainty by the power. Give the uncertainty to 1 or 2 s.f., then round the value to match.' }
     ], // end examples
   });
 })();

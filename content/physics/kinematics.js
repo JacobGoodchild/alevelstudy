@@ -83,7 +83,13 @@
         a:`<p>Graph: straight line up from (0, 0) to (5, 8), flat to (15, 8), straight down to (19, 0).</p>
         <p>Distance = area under the graph $= \\tfrac12(5)(8) + (10)(8) + \\tfrac12(4)(8) = 20 + 80 + 16 = 116\\text{ m}$.</p>
         <p>Deceleration = gradient of the last section $= \\dfrac{8.0}{4.0} = 2.0\\text{ m s}^{-2}$.</p>`,
-        tip:'Gradient = acceleration; area = displacement. These two facts answer most graph questions.' }
+        tip:'Gradient = acceleration; area = displacement. These two facts answer most graph questions.' },
+{ title:'Stopping distance', marks:4, source:'In the style of Eduqas Component 1',
+        q:`<p>A driver travelling at 20 m/s sees a hazard. Their reaction time is 0.70 s, and the car then decelerates uniformly at 6.5 m s$^{-2}$. Calculate the total stopping distance.</p>`,
+        a:`<p><b>Thinking distance</b> (constant speed): $20 \\times 0.70 = 14\\text{ m}$.</p>
+        <p><b>Braking distance</b>: $v^2 = u^2 + 2ax \\Rightarrow 0 = 20^2 - 2(6.5)x \\Rightarrow x = \\dfrac{400}{13} = 30.8\\text{ m}$.</p>
+        <p>Total $= 14 + 30.8 = 45\\text{ m}$.</p>`,
+        tip:'Split the motion into stages. suvat only works while the acceleration is constant, and it is zero during the reaction time.' }
     ], // end examples
   });
 })();

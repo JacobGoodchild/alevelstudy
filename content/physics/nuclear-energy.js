@@ -59,7 +59,16 @@
         a:`<p>Mass of separate nucleons $= 26(1.007276) + 30(1.008665) = 56.449126\\text{ u}$. Mass defect $= 56.449126 - 55.920663 = 0.528463\\text{ u}$.</p>
         <p>Binding energy $= 0.528463\\times931 = 492\\text{ MeV}$; per nucleon $= 492/56 = 8.79\\text{ MeV}$.</p>
         <p>Iron is at (very near) the peak of the binding energy per nucleon curve. Energy is released only when the products are <b>more</b> tightly bound per nucleon; splitting iron or fusing it both move <b>down</b> the curve, so they need energy instead.</p>`,
-        tip:'Binding energy is the energy needed to pull the nucleus apart — it is not energy stored “in” the nucleus.' }
+        tip:'Binding energy is the energy needed to pull the nucleus apart — it is not energy stored “in” the nucleus.' },
+{ title:'Energy released in fission', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>One possible fission of uranium-235 is \${}^{235}_{92}\\text{U} + {}^1_0\\text{n} \\to {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^1_0\\text{n}$.</p>
+        <p>Masses: U-235 235.043930 u; Ba-141 140.914411 u; Kr-92 91.926156 u; neutron 1.008665 u.</p>
+        <p>Calculate the energy released, in MeV. [4]</p>`,
+        a:`<p>Mass before $= 235.043930 + 1.008665 = 236.052595\\text{ u}$.</p>
+        <p>Mass after $= 140.914411 + 91.926156 + 3(1.008665) = 235.866562\\text{ u}$.</p>
+        <p>Mass defect $= 0.186033\\text{ u} = 0.186033 \\times 1.66 \\times 10^{-27} = 3.088 \\times 10^{-28}\\text{ kg}$.</p>
+        <p>$E = mc^2 = 3.088 \\times 10^{-28} \\times (3.00 \\times 10^8)^2 = 2.78 \\times 10^{-11}\\text{ J} = \\dfrac{2.78 \\times 10^{-11}}{1.60 \\times 10^{-13}} = 174\\text{ MeV}$.</p>`,
+        tip:'Keep every decimal place while you subtract the masses: the difference is tiny compared with the masses themselves. Count the neutrons on both sides.' }
     ], // end examples
   });
 })();

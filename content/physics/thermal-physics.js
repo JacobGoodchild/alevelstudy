@@ -70,7 +70,16 @@
         a:`<p><b>(a)</b> Isothermal: $pV$ constant. $p_B = \\dfrac{2.0\\times10^5\\times1.0\\times10^{-3}}{3.0\\times10^{-3}} = 6.7\\times10^{4}\\text{ Pa}$.</p>
         <p><b>(b)</b> Same temperature → no change in internal energy, $\\Delta U = 0$. First law $\\Delta U = Q - W$, so $Q = W = 220\\text{ J}$ <b>into</b> the gas.</p>
         <p><b>(c)</b> Back to the start → $\\Delta U = 0$ for the whole cycle. $Q = W = +90\\text{ J}$: a net $90\\text{ J}$ of heat flows <b>into</b> the gas (the area enclosed by the loop).</p>`,
-        tip:'Eduqas uses $\\Delta U = Q - W$ with $W$ = work done <b>by</b> the gas. Round a full cycle, $\\Delta U = 0$ always.' }
+        tip:'Eduqas uses $\\Delta U = Q - W$ with $W$ = work done <b>by</b> the gas. Round a full cycle, $\\Delta U = 0$ always.' },
+{ title:'First law with negative values', marks:4, source:'In the style of Eduqas Component 1',
+        q:`<p>A gas is compressed. 250 J of work is done on the gas, and at the same time it loses 400 J of heat to its surroundings.</p>
+        <p>(a) Use $\\Delta U = Q - W$ to find the change in internal energy of the gas. [3]</p>
+        <p>(b) State what happens to the temperature of the gas. [1]</p>`,
+        a:`<p><b>(a)</b> In $\\Delta U = Q - W$: $Q$ is heat <b>supplied to</b> the gas, and $W$ is work done <b>by</b> the gas.</p>
+        <p>Heat is lost, so $Q = -400\\text{ J}$. Work is done <i>on</i> the gas, so $W = -250\\text{ J}$.</p>
+        <p>$\\Delta U = -400 - (-250) = -150\\text{ J}$. The internal energy falls by 150 J.</p>
+        <p><b>(b)</b> For an ideal gas, internal energy is proportional to temperature, so the temperature <b>falls</b>.</p>`,
+        tip:'Write down the sign of $Q$ and $W$ in words before substituting. Most errors come from forgetting that work done on the gas makes $W$ negative.' }
     ], // end examples
   });
 })();

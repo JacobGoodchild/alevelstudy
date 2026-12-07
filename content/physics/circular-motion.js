@@ -65,7 +65,16 @@
         q:`<p>A car drives over a hump-backed bridge whose top is part of a circle of radius $20\\text{ m}$. (a) Explain why the car feels lighter at the top. (b) Calculate the speed at which its wheels would just lose contact with the road.</p>`,
         a:`<p><b>(a)</b> At the top, the resultant force must point down, towards the centre: $mg - R = \\dfrac{mv^2}{r}$. So the reaction $R = mg - \\dfrac{mv^2}{r}$ is less than the weight.</p>
         <p><b>(b)</b> Contact is lost when $R = 0$: $mg = \\dfrac{mv^2}{r} \\Rightarrow v = \\sqrt{gr} = \\sqrt{9.81\\times20} = 14\\text{ m s}^{-1}$.</p>`,
-        tip:'Always ask “which way is the centre?” — the resultant force points that way.' }
+        tip:'Always ask “which way is the centre?” — the resultant force points that way.' },
+{ title:'Conical pendulum', marks:6, source:'In the style of Eduqas Component 1',
+        q:`<p>A ball of mass 0.15 kg on a string of length 0.80 m moves in a horizontal circle. The string makes an angle of $30^\\circ$ with the vertical.</p>
+        <p>(a) By considering vertical forces, calculate the tension in the string. [2]</p>
+        <p>(b) Calculate the angular velocity of the ball, and the time for one revolution. [4]</p>`,
+        a:`<p><b>(a)</b> No vertical acceleration: $T\\cos30^\\circ = mg \\Rightarrow T = \\dfrac{0.15 \\times 9.81}{\\cos30^\\circ} = 1.70\\text{ N}$.</p>
+        <p><b>(b)</b> Radius $r = 0.80\\sin30^\\circ = 0.40\\text{ m}$. The horizontal part of the tension provides the centripetal force:</p>
+        <p>$T\\sin30^\\circ = m\\omega^2 r \\Rightarrow \\omega^2 = \\dfrac{1.70 \\times 0.5}{0.15 \\times 0.40} = 14.2 \\Rightarrow \\omega = 3.76\\text{ rad s}^{-1}$.</p>
+        <p>Period $= \\dfrac{2\\pi}{\\omega} = 1.67\\text{ s}$.</p>`,
+        tip:'The radius of the circle is $L\\sin\\theta$, not the string length. Using $L$ as the radius is the most common slip.' }
     ], // end examples
   });
 })();

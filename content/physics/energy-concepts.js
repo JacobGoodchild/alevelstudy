@@ -68,7 +68,16 @@
         q:`<p>A box is dragged $12\\text{ m}$ across a floor by a rope at $25^\\circ$ to the horizontal, with a tension of $50\\text{ N}$, in $8.0\\text{ s}$. Calculate the work done by the tension and the average power.</p>`,
         a:`<p>$W = Fx\\cos\\theta = 50\\times12\\times\\cos25^\\circ = 544\\text{ J} \\approx 540\\text{ J}$.</p>
         <p>$P = \\dfrac{W}{t} = \\dfrac{544}{8.0} = 68\\text{ W}$.</p>`,
-        tip:'Only the component of force <b>along</b> the motion does work.' }
+        tip:'Only the component of force <b>along</b> the motion does work.' },
+{ title:'Skier on a slope with friction', marks:5, source:'In the style of Eduqas Component 1',
+        q:`<p>A skier of mass 60 kg starts from rest at the top of a slope. The top is 25 m higher than the bottom, and the slope is 120 m long. She reaches the bottom at 18 m/s.</p>
+        <p>(a) Calculate the energy transferred to the surroundings. [3]</p>
+        <p>(b) Calculate the mean resistive force acting on her. [2]</p>`,
+        a:`<p><b>(a)</b> Loss in GPE $= mg\\Delta h = 60 \\times 9.81 \\times 25 = 14\\,715\\text{ J}$.</p>
+        <p>Gain in KE $= \\tfrac12mv^2 = \\tfrac12 \\times 60 \\times 18^2 = 9720\\text{ J}$.</p>
+        <p>Energy transferred $= 14\\,715 - 9720 = 4995 \\approx 5.0 \\times 10^3\\text{ J}$.</p>
+        <p><b>(b)</b> Work done against resistance = force × distance along the slope: $F = \\dfrac{4995}{120} = 42\\text{ N}$.</p>`,
+        tip:'Use the distance along the slope for the work done by friction, but the vertical height for the change in GPE.' }
     ], // end examples
   });
 })();

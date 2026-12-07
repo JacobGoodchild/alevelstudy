@@ -91,7 +91,15 @@
         a:`<p><b>Method.</b> Connect each LED in series with a protective resistor and a variable supply, with a voltmeter across the LED. Increase the p.d. slowly until the LED just lights (view through a tube to block other light). Record this striking voltage $V$. Repeat for each colour; find each LED’s wavelength $\\lambda$ from the manufacturer or with a diffraction grating.</p>
         <p><b>Theory.</b> At switch-on, the energy given to one electron equals one photon’s energy: $eV = \\dfrac{hc}{\\lambda}$.</p>
         <p><b>Graph.</b> Plot $V$ against $1/\\lambda$: a straight line through the origin, gradient $= \\dfrac{hc}{e}$. So $h = \\dfrac{e\\times\\text{gradient}}{c}$.</p>`,
-        tip:'The QER marks reward a complete chain: circuit → what to measure and how → the equation → what to plot → how to get $h$ from the gradient.' }
+        tip:'The QER marks reward a complete chain: circuit → what to measure and how → the equation → what to plot → how to get $h$ from the gradient.' },
+{ title:'Energy levels and a spectral line', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>Three energy levels of hydrogen are −13.6 eV, −3.40 eV and −1.51 eV.</p>
+        <p>(a) Calculate the wavelength of the photon emitted when an electron drops from −1.51 eV to −3.40 eV. [3]</p>
+        <p>(b) State the ionisation energy of hydrogen in its ground state. [1]</p>`,
+        a:`<p><b>(a)</b> $\\Delta E = -1.51 - (-3.40) = 1.89\\text{ eV} = 1.89 \\times 1.60 \\times 10^{-19} = 3.02 \\times 10^{-19}\\text{ J}$.</p>
+        <p>$\\lambda = \\dfrac{hc}{\\Delta E} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^8}{3.02 \\times 10^{-19}} = 6.6 \\times 10^{-7}\\text{ m}$ (red light).</p>
+        <p><b>(b)</b> 13.6 eV: the energy needed to lift an electron from the ground state (−13.6 eV) to 0.</p>`,
+        tip:'Convert eV to J (× $1.60 \\times 10^{-19}$) before using $E = hc/\\lambda$. Energy levels are negative because 0 is the free (ionised) electron.' }
     ], // end examples
   });
 })();
