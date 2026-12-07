@@ -126,6 +126,23 @@
       { term:'Reverse Polish notation', def:'Postfix notation: operators come after their operands. Eliminates the need for brackets and is suitable for evaluation using a stack.', ref:'4.3.3' },
       { term:'Divide and conquer', def:'Repeatedly split a problem into smaller sub-problems, solve them, then combine the results — e.g. merge sort, binary search.' },
       { term:'Dijkstra’s algorithm', def:'Finds the shortest path from a start vertex to every other vertex in a weighted graph (with no negative weights), by repeatedly fixing the unvisited vertex with the smallest known distance.' },
-    ]
+    ],
+    examples:[
+{ title:'Binary search trace', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>Trace a binary search for 41 in the sorted list [3, 8, 15, 22, 29, 36, 41, 50, 57] (indexes 0–8), using mid = (low + high) DIV 2.</p>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>low</th><th>high</th><th>mid</th><th>list[mid]</th><th>action</th></tr>
+        <tr><td>0</td><td>8</td><td>4</td><td>29</td><td>41 > 29 → low = 5</td></tr>
+        <tr><td>5</td><td>8</td><td>6</td><td>41</td><td>found at index 6</td></tr></table></div>`,
+        tip:'Binary search is $O(\\log n)$ but needs the list sorted first.' },
+      { title:'Dijkstra’s algorithm', marks:5, source:'In the style of AQA 7517/1',
+        q:`<p>Edges: A–B 4, A–C 1, C–B 2, B–D 5, C–D 8, D–E 3. Use Dijkstra’s algorithm from A to find the shortest distance to each vertex and the route to E.</p>`,
+        a:`<p>Visit A (0): C = 1, B = 4. Visit C (1): B = min(4, 1 + 2) = 3, D = 9. Visit B (3): D = min(9, 3 + 5) = 8. Visit D (8): E = 11. Visit E.</p>
+        <p>Distances: A 0, C 1, B 3, D 8, E 11. Route A → C → B → D → E.</p>`,
+        tip:'Always visit the unvisited vertex with the smallest current distance next; record each vertex’s previous vertex to rebuild the route.' },
+      { title:'Merge sort', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>State the time complexity of merge sort and bubble sort, and explain why merge sort is better for large lists.</p>`,
+        a:`<p>Merge sort $O(n\\log n)$; bubble sort $O(n^2)$. The list is halved $\\log n$ times and each level does about $n$ work merging, so time grows much more slowly than $n^2$ as $n$ grows. (Merge sort needs extra memory for the merged lists.)</p>`,
+        tip:'Give the complexity <i>and</i> the reason in terms of how the work grows.' }
+    ], // end examples
   });
 })();

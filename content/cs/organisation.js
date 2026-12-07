@@ -68,6 +68,21 @@
       { term:'Clock', def:'Generates a regular signal that synchronises the processor’s operations; one instruction step per tick (or more).' },
       { term:'Processor instruction set', def:'All the instructions a processor can execute. It is processor specific. Each instruction is an opcode plus one or more operands (a value, memory address or register).', ref:'4.7.3.3' },
       { term:'I/O controller', def:'An interface between the processor’s buses and an input or output device, translating signals and buffering data.' },
-    ]
+    ],
+    examples:[
+{ title:'Fetch–execute cycle', marks:5, source:'In the style of AQA 7517/2',
+        q:`<p>Describe the fetch stage of the fetch–decode–execute cycle, naming the registers and buses used.</p>`,
+        a:`<ol><li>The address in the <b>PC</b> is copied to the <b>MAR</b>.</li><li>The address is sent along the <b>address bus</b>; a read signal goes on the <b>control bus</b>.</li>
+        <li>The instruction at that address is sent along the <b>data bus</b> into the <b>MBR</b>.</li><li>The <b>PC</b> is incremented.</li><li>The instruction is copied from the MBR to the <b>CIR</b>, ready to decode.</li></ol>`,
+        tip:'Use the register names exactly; order matters.' },
+      { title:'Interrupts', marks:3, source:'In the style of AQA 7517/2 (2023 Q4)',
+        q:`<p>Describe what an interrupt is and how the processor handles one.</p>`,
+        a:`<p>An interrupt is a signal to the processor that a device or program needs attention (e.g. I/O finished, error, timer). At the end of the current fetch–execute cycle the processor checks for interrupts; if one has high enough priority, it saves the volatile environment (PC and other registers) on a stack, runs the interrupt service routine, then restores the registers and carries on.</p>`,
+        tip:'“Saves the volatile environment” is the phrase examiners look for.' },
+      { title:'Processor performance', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Explain three factors that affect processor performance.</p>`,
+        a:`<ul><li><b>Multiple cores</b>: tasks can run in parallel (if the software is written to use them).</li><li><b>Cache size</b>: more frequently used data close to the CPU, fewer slow RAM accesses.</li><li><b>Clock speed</b>, <b>word length</b> and <b>bus widths</b>: more instructions per second, more bits processed/transferred at once.</li></ul>`,
+        tip:'Say <i>why</i> each one helps, not just name it.' }
+    ], // end examples
   });
 })();

@@ -73,6 +73,23 @@
         <div class="mini"><h3>Why MIDI?</h3><ul><li>Much smaller files than sampled audio.</li><li>Easy to edit: change notes, tempo, instruments.</li><li>Can be played back on any MIDI instrument or synthesiser.</li><li>But it can’t store voices or real recorded sounds, and it sounds only as good as the playback device.</li></ul>
           <h3 style="margin-top:10px">Lossy vs lossless</h3><ul><li>Lossy (JPEG, MP3): much smaller; fine for photos, music, streaming.</li><li>Lossless (PNG, ZIP, FLAC): must use for text and programs, where every bit matters.</li></ul></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Sound file size and Nyquist', marks:4, source:'In the style of AQA 7517/2 (2023 Q1)',
+        q:`<p>A 3-minute stereo recording is sampled at 44.1 kHz with 16-bit samples. (a) Calculate its size in megabytes (1 MB = 10⁶ bytes), to 2 d.p. [2] (b) Why is 44.1 kHz chosen when human hearing goes up to about 20 kHz? [1] (c) Name the component that converts the analogue signal from a microphone into digital data. [1]</p>`,
+        a:`<p><b>(a)</b> $44\\,100\\times16\\times2\\times180 = 254\\,016\\,000$ bits $= 31\\,752\\,000$ bytes $= 31.75\\text{ MB}$.</p>
+        <p><b>(b)</b> Nyquist’s theorem: sample at least twice the highest frequency (2 × 20 kHz = 40 kHz) to reproduce it accurately.</p>
+        <p><b>(c)</b> An analogue-to-digital converter (ADC).</p>`,
+        tip:'Sample rate × bits per sample × channels × seconds = bits. Divide by 8 for bytes.' },
+      { title:'Vernam cipher', marks:3, source:'In the style of AQA 7517/2 (2023 Q3)',
+        q:`<p>(a) State two conditions for the Vernam cipher to be perfectly secure. (b) Why is the Caesar cipher easy to crack?</p>`,
+        a:`<p><b>(a)</b> The key must be truly random, at least as long as the message, used only once, and kept secret (shared securely).</p>
+        <p><b>(b)</b> There are only 25 possible shifts, so brute force works instantly; and letter frequencies are preserved, so frequency analysis works too.</p>`,
+        tip:'Vernam is the only cipher with perfect security; others are only computationally secure.' },
+      { title:'Bitmap image size', marks:2, source:'In the style of AQA 7517/2',
+        q:`<p>Calculate the size in MB of a 1920 × 1080 bitmap with 24-bit colour depth (ignore metadata).</p>`,
+        a:`<p>$1920\\times1080\\times24 = 49\\,766\\,400$ bits $= 6\\,220\\,800$ bytes $\\approx 6.22\\text{ MB}$.</p>`,
+        tip:'Colour depth $n$ bits → $2^n$ colours.' }
+    ], // end examples
   });
 })();

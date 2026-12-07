@@ -91,6 +91,16 @@
         <tr><td><b>Testing</b></td><td>Test with <b>normal</b> (typical), <b>boundary</b> (at the edges of what’s allowed, just inside and just outside) and <b>erroneous</b> (invalid) data. Then <b>acceptance testing</b> with the intended users to check it meets the specification.</td></tr>
         <tr><td><b>Evaluation</b></td><td>Judge the finished system against criteria: does it meet every requirement? Is it effective, efficient, usable, maintainable, robust? What would you improve?</td></tr></table></div>
         <p class="note">Example for “enter an age from 0 to 120”: normal 35; boundary 0, 120 (accept) and −1, 121 (reject); erroneous “abc”.</p>` }
-    ]
+    ],
+    examples:[
+{ title:'Types of abstraction', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>A satnav stores roads as a weighted graph with junctions as nodes and travel times as weights. Identify the type of abstraction and explain one detail that has been removed.</p>`,
+        a:`<p><b>Representational abstraction</b>: unnecessary details are removed. E.g. the exact shape and scenery of each road, buildings, road surface — only the connections and travel times matter for route-finding. (It is also <b>problem reduction</b>: route planning becomes a shortest-path problem, already solved by Dijkstra.)</p>`,
+        tip:'Name the abstraction using the spec’s exact term, then link it to the scenario.' },
+      { title:'Test data', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>A program accepts a percentage mark from 0 to 100. Give normal, boundary and erroneous test data.</p>`,
+        a:`<p>Normal: 57. Boundary: 0 and 100 (accepted), −1 and 101 (rejected). Erroneous: “abc” or 12.5 if only whole numbers are allowed.</p>`,
+        tip:'Boundary data sits exactly at, and just beyond, the limits.' }
+    ], // end examples
   });
 })();

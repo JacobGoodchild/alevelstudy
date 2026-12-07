@@ -79,6 +79,18 @@
       { term:'Half adder', def:'A circuit that adds two bits, giving a sum (A XOR B) and a carry (A AND B).' },
       { term:'Full adder', def:'A circuit that adds two bits plus a carry-in, giving a sum and a carry-out; made from two half adders and an OR gate.' },
       { term:'D-type flip-flop', def:'An edge-triggered memory unit: on the clock’s rising edge the output Q takes the value of input D and holds it until the next edge. Stores one bit.' },
-    ]
+    ],
+    examples:[
+{ title:'Simplify a Boolean expression', marks:4, source:'In the style of AQA 7517/2 (2023 Q9)',
+        q:`<p>Simplify $\\overline{\\overline{A}\\cdot B} + A\\cdot\\overline{B} + \\overline{A}$, showing your working.</p>`,
+        a:`<p>De Morgan: $\\overline{\\overline A\\cdot B} = A + \\overline B$. Expression $= A + \\overline B + A\\cdot\\overline B + \\overline A$.</p>
+        <p>$A + \\overline A = 1$, and $1 + \\text{anything} = 1$. So the whole expression $= 1$ (always true).</p>`,
+        tip:'Write the law you use at each step. Useful ones: $X + \\overline X = 1$, $X\\cdot\\overline X = 0$, $X + XY = X$, De Morgan.' },
+      { title:'Half adder', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Draw the truth table for a half adder and state the gates used for each output.</p>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>A</th><th>B</th><th>Sum</th><th>Carry</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td></tr></table></div>
+        <p>Sum = A XOR B; Carry = A AND B. A full adder adds a carry-in too (two half adders + an OR gate).</p>`,
+        tip:'A D-type flip-flop stores one bit, changing only on the clock edge.' }
+    ], // end examples
   });
 })();

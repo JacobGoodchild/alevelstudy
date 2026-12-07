@@ -96,6 +96,19 @@
         <tr><td>Best for</td><td>Dense graphs, lots of edge queries</td><td>Sparse graphs, few edges</td></tr></table></div>
         <div class="cols2" style="margin-top:12px"><div class="mini"><h3>Uses of rooted trees</h3><ul><li>File systems (folders)</li><li>Binary search trees for fast lookup</li><li>Expression (syntax) trees in compilers</li><li>Decision trees</li></ul></div>
         <div class="mini"><h3>Uses of hash tables</h3><ul><li>Database indexing</li><li>Caches</li><li>Symbol tables in compilers</li><li>Implementing dictionaries</li></ul></div></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Binary search tree and traversals', marks:5, source:'In the style of AQA 7517/1',
+        q:`<p>Insert 50, 30, 70, 20, 40, 60, 80 in that order into an empty binary search tree. Give the pre-order, in-order and post-order traversals.</p>`,
+        a:`<p>Root 50; left 30 (children 20, 40); right 70 (children 60, 80).</p>
+        <p>Pre-order (root, left, right): 50, 30, 20, 40, 70, 60, 80.</p>
+        <p>In-order (left, root, right): 20, 30, 40, 50, 60, 70, 80 — sorted order.</p>
+        <p>Post-order (left, right, root): 20, 40, 30, 60, 80, 70, 50.</p>`,
+        tip:'Uses: in-order outputs a BST in order; post-order deletes a tree / evaluates expression trees; pre-order copies a tree.' },
+      { title:'Graph representations', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Explain when an adjacency list is a better choice than an adjacency matrix.</p>`,
+        a:`<p>When the graph is <b>sparse</b> (few edges): a list stores only the edges that exist, saving memory, whereas a matrix always stores $n^2$ entries. A matrix is better when the graph is dense, or when you often need to test quickly whether a particular edge exists.</p>`,
+        tip:'Always link the choice to how many edges there are and what operations you need.' }
+    ], // end examples
   });
 })();

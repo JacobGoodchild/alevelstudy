@@ -144,6 +144,23 @@
         <tr><td>Access</td><td>Direct by index — fast</td><td>Often by following pointers — slower</td></tr>
         <tr><td>Extra storage</td><td>None</td><td>Pointers to the next item</td></tr>
         <tr><td>Overflow</td><td>Possible when full</td><td>Only when the heap runs out</td></tr></table></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Circular queue', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A circular queue is stored in an array of size 5 (indexes 0–4) with front and rear pointers. Initially it is empty with front = 0, rear = −1, size = 0. Show the contents and pointers after: Enqueue A, B, C, D; Dequeue; Dequeue; Enqueue E, F, G.</p>`,
+        a:`<p>After A, B, C, D: [A, B, C, D, _], front 0, rear 3, size 4.</p>
+        <p>After two dequeues (A then B removed): front 2, rear 3, size 2.</p>
+        <p>Enqueue E → index 4 (rear 4). F → rear wraps to $(4 + 1) \\bmod 5 = 0$. G → rear 1. Array: [F, G, C, D, E], front 2, rear 1, size 5 (full).</p>`,
+        tip:'Rear moves with <code>rear = (rear + 1) MOD size</code>. Dequeued items usually stay in the array — they’re just no longer between front and rear.' },
+      { title:'Hash table with collisions', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Keys 27, 18, 29, 38 are inserted into a hash table of size 9 using hash = key MOD 9, with collisions handled by linear probing (try the next slot). Where does each key go? Why can’t a deleted slot simply be emptied?</p>`,
+        a:`<p>27 MOD 9 = 0 → slot 0. 18 MOD 9 = 0 → collision → slot 1. 29 MOD 9 = 2 → slot 2. 38 MOD 9 = 2 → collision → slot 3.</p>
+        <p>If 18 were deleted and slot 1 emptied, a search for a key that was probed past slot 1 would stop at the empty slot and wrongly report “not found”. Use a “deleted” marker instead.</p>`,
+        tip:'Clustering makes linear probing slow when the table is nearly full — keep the load factor low or rehash into a bigger table.' },
+      { title:'Evaluate Reverse Polish', marks:2, source:'In the style of AQA 7517/1',
+        q:`<p>Use a stack to evaluate <code>3 4 + 2 * 5 -</code>, showing the stack after each step.</p>`,
+        a:`<p>3 → [3]; 4 → [3, 4]; + → [7]; 2 → [7, 2]; * → [14]; 5 → [14, 5]; − → [9]. Result 9 (infix: $(3 + 4)\\times2 - 5$).</p>`,
+        tip:'For − and ÷ the order matters: pop the right operand first.' }
+    ], // end examples
   });
 })();

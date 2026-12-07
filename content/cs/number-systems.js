@@ -55,6 +55,17 @@
       { term:'Bit', def:'The fundamental unit of information: either 0 or 1.', ref:'4.5.3.1' },
       { term:'Byte', def:'A group of 8 bits.', ref:'4.5.3.1' },
     ],
-    defsHint:'Spec wording.'
+    defsHint:'Spec wording.',
+    examples:[
+{ title:'Number bases', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Convert 181 (denary) to binary and hexadecimal. Why is hex used by programmers?</p>`,
+        a:`<p>181 = 128 + 32 + 16 + 4 + 1 = 1011 0101₂. Split into nibbles: 1011 = B, 0101 = 5 → B5₁₆.</p>
+        <p>Hex is shorter and easier to read than binary, and converts to and from binary easily (one hex digit = 4 bits), so it reduces errors.</p>`,
+        tip:'Hex is <b>not</b> stored by the computer — it’s only a human-friendly way to write binary.' },
+      { title:'Sets of numbers', marks:2, source:'In the style of AQA 7517/2',
+        q:`<p>State the smallest set ($\\mathbb N$, $\\mathbb Z$, $\\mathbb Q$, $\\mathbb R$) each belongs to: −7, 0.75, $\\sqrt2$, 12.</p>`,
+        a:`<p>−7 ∈ $\\mathbb Z$; 0.75 ∈ $\\mathbb Q$ (= 3/4); $\\sqrt2$ ∈ $\\mathbb R$ (irrational); 12 ∈ $\\mathbb N$.</p>`,
+        tip:'Natural numbers start at 0 in the AQA spec. Ordinal numbers describe position; real numbers are used for measurement.' }
+    ], // end examples
   });
 })();

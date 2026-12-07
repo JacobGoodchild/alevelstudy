@@ -73,6 +73,18 @@
       { term:'Regular language', def:'A language that can be represented by a regular expression; equivalently, any language that an FSM will accept.', ref:'4.4.2.4' },
       { term:'Finite state machine', def:'A model of computation with a fixed number of states, a start state, transitions triggered by inputs and (without output) accepting states. A Mealy machine produces an output on each transition.' },
     ],
-    defsHint:'Spec wording for the set and language terms.'
+    defsHint:'Spec wording for the set and language terms.',
+    examples:[
+{ title:'Regular expressions', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Which of these strings match the regular expression <code>a(b|c)*d+</code>? <code>ad</code>, <code>abcbdd</code>, <code>abc</code>, <code>bcd</code>, <code>acccd</code>.</p>`,
+        a:`<p>Matches: <code>ad</code> (zero b/c, one d), <code>abcbdd</code>, <code>acccd</code>.</p>
+        <p>No: <code>abc</code> (needs at least one d at the end), <code>bcd</code> (must start with a).</p>`,
+        tip:'<code>*</code> = zero or more, <code>+</code> = one or more, <code>?</code> = zero or one, <code>|</code> = or.' },
+      { title:'BNF', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Given <code>&lt;digit&gt; ::= 0|1|2|3|4|5|6|7|8|9</code> and <code>&lt;integer&gt; ::= &lt;digit&gt; | &lt;digit&gt;&lt;integer&gt;</code>, write a rule for <code>&lt;signed&gt;</code> that allows an optional + or − before an integer. Why can BNF describe this but a regular expression cannot describe balanced brackets?</p>`,
+        a:`<p><code>&lt;signed&gt; ::= &lt;integer&gt; | +&lt;integer&gt; | -&lt;integer&gt;</code></p>
+        <p>BNF rules can be <b>recursive</b> in a way that needs memory (a stack) to match nested brackets; regular expressions describe only regular languages, which an FSM (with no memory beyond its state) can recognise.</p>`,
+        tip:'Recursion in a BNF rule is what lets it describe things of unlimited length or nesting.' }
+    ], // end examples
   });
 })();

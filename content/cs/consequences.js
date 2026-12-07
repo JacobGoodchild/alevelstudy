@@ -45,6 +45,18 @@
       { term:'Legal issue', def:'Whether something is allowed or forbidden by law, and how the law can be applied and enforced.' },
       { term:'Cultural issue', def:'How a technology interacts with the values, traditions and expectations of different groups and societies.' },
     ],
-    defsHint:'Standard meanings; the spec itself gives no definitions here.'
+    defsHint:'Standard meanings; the spec itself gives no definitions here.',
+    examples:[
+{ title:'Discuss a moral and legal issue', marks:9, source:'In the style of AQA 7517/2 extended response',
+        q:`<p>A supermarket uses its loyalty card data and machine learning to predict customers’ life events (e.g. pregnancy) and target offers. Discuss the ethical, legal and cultural issues.</p>`,
+        a:`<p>A strong answer is balanced and structured:</p>
+        <ul><li><b>Benefits</b>: relevant offers, less waste, business efficiency.</li>
+        <li><b>Privacy</b>: customers may not realise what can be inferred; sensitive data (health) revealed — e.g. to family members who see the offers.</li>
+        <li><b>Legal</b>: data protection law (UK GDPR / Data Protection Act 2018) — consent, purpose limitation, special-category data, right to access/erasure; Computer Misuse Act if data is hacked.</li>
+        <li><b>Bias and accountability</b>: models may be wrong or unfair; who is responsible for decisions made by algorithms?</li>
+        <li><b>Scale</b>: software lets a few people affect millions at once, with little transparency.</li>
+        <li><b>Conclusion</b>: with clear consent, anonymisation and limits on sensitive inferences it can be acceptable.</li></ul>`,
+        tip:'9-mark questions use levels: cover several points in depth, link them to the scenario, and reach a justified conclusion.' }
+    ], // end examples
   });
 })();

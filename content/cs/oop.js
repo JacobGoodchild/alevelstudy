@@ -121,6 +121,23 @@
         <div class="mini"><h3>Favour composition over inheritance</h3><p>Building objects from parts is more flexible than deep inheritance trees; behaviour can change by swapping a part.</p></div>
         <div class="mini"><h3>Program to interfaces, not implementation</h3><p>Code depends on what an object can do (its interface), not how it does it — so implementations can be swapped. (Not tested in practical exams.)</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Inheritance, overriding and polymorphism', marks:5, source:'In the style of AQA 7517/1',
+        q:`<p>A game has a base class <code>Enemy</code> with a protected field <code>health</code> and a virtual method <code>TakeHit()</code> that subtracts 10. Write a C# subclass <code>ArmouredEnemy</code> whose <code>TakeHit()</code> subtracts only 4, and explain how this shows polymorphism.</p>`,
+        a:`<pre class="code"><code>class ArmouredEnemy : Enemy
+{
+    public override void TakeHit()
+    {
+        health = health - 4;
+    }
+}</code></pre>
+        <p><code>ArmouredEnemy</code> <b>inherits</b> everything from <code>Enemy</code> and <b>overrides</b> <code>TakeHit</code>. A list of <code>Enemy</code> objects can hold both kinds; calling <code>e.TakeHit()</code> runs the right version for each object’s actual class at run time — that’s <b>polymorphism</b>.</p>`,
+        tip:'<code>protected</code> lets subclasses use the field while still hiding it from other classes (encapsulation).' },
+      { title:'Association: aggregation vs composition', marks:2, source:'In the style of AQA 7517/1',
+        q:`<p>A <code>Car</code> has an <code>Engine</code> that is destroyed with it, and belongs to a <code>Garage</code> that still exists if the car is scrapped. Name each relationship.</p>`,
+        a:`<p>Car–Engine: <b>composition</b> (the part can’t exist without the whole). Garage–Car: <b>aggregation</b> (the car exists independently).</p>`,
+        tip:'In class diagrams, composition = filled diamond, aggregation = hollow diamond, inheritance = hollow triangle arrow.' }
+    ], // end examples
   });
 })();

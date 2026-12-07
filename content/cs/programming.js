@@ -121,6 +121,27 @@
         <div class="mini"><h3>Meaningful identifier names</h3><ul><li>Code explains itself; easier to maintain and debug.</li><li>Other programmers can follow it.</li></ul></div>
         <div class="mini"><h3>Recursion vs iteration</h3><ul><li>Recursion can be shorter and clearer for naturally recursive problems (trees, divide and conquer).</li><li>But each call uses stack memory and time; too deep → stack overflow.</li></ul></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Trace a recursive subroutine', marks:4, source:'In the style of AQA 7517/1 (Paper 1 tracing questions)',
+        q:`<p>Complete a trace of <code>Mystery(13)</code> and state what the subroutine does.</p><pre class="code"><code>static string Mystery(int n)
+{
+    if (n &lt; 2) return n.ToString();
+    return Mystery(n / 2) + (n % 2).ToString();
+}</code></pre>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>Call</th><th>n / 2</th><th>n % 2</th><th>Returns</th></tr>
+        <tr><td>Mystery(13)</td><td>6</td><td>1</td><td>"110" + "1" = "1101"</td></tr>
+        <tr><td>Mystery(6)</td><td>3</td><td>0</td><td>"11" + "0" = "110"</td></tr>
+        <tr><td>Mystery(3)</td><td>1</td><td>1</td><td>"1" + "1" = "11"</td></tr>
+        <tr><td>Mystery(1)</td><td colspan="2">base case</td><td>"1"</td></tr></table></div>
+        <p>It returns the <b>binary</b> representation of <code>n</code> as a string (13 → "1101").</p>`,
+        tip:'Integer division in C#: <code>13 / 2 = 6</code>. Results are built on the way back <b>out</b> of the recursion.' },
+      { title:'Why use local variables and parameters?', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Explain three advantages of using subroutines with parameters and local variables rather than global variables.</p>`,
+        a:`<ul><li>The subroutine is self-contained, so it can be tested on its own and reused in other programs.</li>
+        <li>Local variables can’t be changed accidentally by other parts of the program (fewer side effects / bugs), and the same names can be reused elsewhere.</li>
+        <li>Memory for local variables is freed when the subroutine ends.</li></ul>`,
+        tip:'Each point should be a distinct reason — “easier to debug” three ways gets one mark.' }
+    ], // end examples
   });
 })();

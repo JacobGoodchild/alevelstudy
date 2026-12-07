@@ -46,6 +46,16 @@
       { term:'Fact-based model', def:'A way of representing data in which each fact captures a single piece of information; facts are timestamped and never changed.', ref:'4.11' },
       { term:'Graph schema', def:'Captures the structure of a dataset using nodes (entities), edges (relationships between them) and properties (information about nodes or edges).', ref:'4.11' },
     ],
-    defsHint:'Spec wording for the three Vs.'
+    defsHint:'Spec wording for the three Vs.',
+    examples:[
+{ title:'Characteristics of Big Data', marks:3, source:'In the style of AQA 7517/2 (2023 Q8)',
+        q:`<p>Describe the three characteristics of Big Data and why it often can’t be stored in a relational database on one server.</p>`,
+        a:`<p><b>Volume</b>: too much to fit on one server. <b>Velocity</b>: data arrives (and must be processed) very quickly, often in real time. <b>Variety</b>: many forms, often unstructured (text, images, video), so it doesn’t fit neatly into rows and columns.</p>`,
+        tip:'Functional programming helps: no side effects and immutable data make it easy to spread processing across many machines.' },
+      { title:'Fact-based model', marks:2, source:'In the style of AQA 7517/2 (2023 Q8)',
+        q:`<p>Represent this as a graph schema: “Delicious Snacks makes chocolate biscuits and cake bars, and has 75 employees.”</p>`,
+        a:`<p>Nodes: <i>Company</i> {name: Delicious Snacks, employees: 75}; <i>Product</i> {name: chocolate biscuits}; <i>Product</i> {name: cake bars}. Edges labelled <b>MAKES</b> from the company to each product.</p>`,
+        tip:'Nodes = entities (with properties), edges = relationships (labelled).' }
+    ], // end examples
   });
 })();

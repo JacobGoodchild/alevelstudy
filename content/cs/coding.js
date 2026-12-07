@@ -39,6 +39,18 @@
       { term:'Majority voting', def:'Each bit is sent (usually) three times and the receiver takes the majority value, so single-bit errors can be corrected.' },
       { term:'Checksum', def:'A value calculated from a block of data and sent with it. The receiver recalculates it; if they don’t match, the data has been corrupted.' },
       { term:'Check digit', def:'An extra digit calculated from the other digits of a number (e.g. ISBN, barcode) and appended to it, to detect data-entry errors.' },
-    ]
+    ],
+    examples:[
+{ title:'Error detection', marks:4, source:'In the style of AQA 7517/2 (2023 Q10)',
+        q:`<p>A system uses even parity with 7-bit ASCII plus a parity bit. (a) Which of these could be valid: 1011 0010, 0110 1011, 1111 1111? (b) Give one limitation of parity. (c) How does majority voting detect and correct errors?</p>`,
+        a:`<p><b>(a)</b> Count the 1s: 4 (valid), 5 (invalid), 8 (valid).</p>
+        <p><b>(b)</b> If an even number of bits flip, the parity is still correct, so the error isn’t detected. It also can’t say which bit is wrong.</p>
+        <p><b>(c)</b> Each bit is sent several times (e.g. 3); the receiver takes the value that appears most often, so a single flipped copy is corrected.</p>`,
+        tip:'Know four methods: parity bits, majority voting, checksums, check digits.' },
+      { title:'ASCII vs Unicode', marks:2, source:'In the style of AQA 7517/2',
+        q:`<p>Explain why Unicode was introduced.</p>`,
+        a:`<p>ASCII (7 bits, 128 characters) can only represent English letters, digits and some symbols. Unicode uses more bits so it can represent characters from all the world’s writing systems (and emoji), with the first 128 codes matching ASCII.</p>`,
+        tip:'Mention the number of characters and compatibility with ASCII.' }
+    ], // end examples
   });
 })();

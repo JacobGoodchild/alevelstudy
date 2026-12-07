@@ -89,6 +89,23 @@
       { term:'Port forwarding', def:'The router sends incoming traffic for a particular port to a particular private device, so a server inside the network can be reached from outside.' },
       { term:'WebSocket', def:'A protocol giving a persistent, full-duplex connection between a web browser and a server over TCP, so both can send data at any time — e.g. chat, live games, live updates.' },
       { term:'Thin / thick client', def:'A thin client relies on the server for most processing and storage (cheap, easy to manage, needs a good network). A thick client does most processing itself (works offline, less server load, but each machine needs more power and maintenance).' },
-    ]
+    ],
+    examples:[
+{ title:'Transport layer and ports', marks:5, source:'In the style of AQA 7517/2 (2023 Q11)',
+        q:`<p>(a) Describe the role of the transport layer when an email is sent from a computer to its email server. [3] (b) What is a well-known port and why must an email server use one? [2]</p>`,
+        a:`<p><b>(a)</b> TCP sets up a connection with the server; splits the data into numbered segments; adds source and destination port numbers (e.g. 25 for SMTP); checks segments arrive and resends any that are lost; puts them back in order at the other end.</p>
+        <p><b>(b)</b> A port number 0–1023 reserved for a standard service. Clients need to know which port to connect to without being told, so the server listens on the agreed one.</p>`,
+        tip:'Know the four layers and what each adds: application, transport (ports), network (IP addresses), link (MAC addresses).' },
+      { title:'Digital signature (6-mark)', marks:6, source:'In the style of AQA 7517/2 (2023 Q11 extended response)',
+        q:`<p>Computer A sends an encrypted, signed message to Computer B. Explain how this is done and how B decrypts it and verifies it came from A. Refer to the keys used.</p>`,
+        a:`<ol><li>A hashes the message to make a digest.</li><li>A encrypts the digest with <b>A’s private key</b> — the digital signature — and attaches it.</li>
+        <li>A encrypts the message (plus signature) with <b>B’s public key</b>.</li><li>B decrypts with <b>B’s private key</b> (only B has it).</li>
+        <li>B decrypts the signature with <b>A’s public key</b> (obtained from A’s digital certificate, issued by a CA) to get the digest.</li><li>B hashes the message itself; if the two digests match, the message came from A and wasn’t altered.</li></ol>`,
+        tip:'Extended responses reward a logical sequence that names the right key at every step.' },
+      { title:'Subnet masks', marks:2, source:'In the style of AQA 7517/2',
+        q:`<p>A device has IP address 192.168.10.77 and subnet mask 255.255.255.192. Find the network identifier.</p>`,
+        a:`<p>Last byte: 77 = 0100 1101; 192 = 1100 0000. AND → 0100 0000 = 64. Network ID 192.168.10.64.</p>`,
+        tip:'Network ID = IP AND mask.' }
+    ], // end examples
   });
 })();

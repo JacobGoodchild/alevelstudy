@@ -69,6 +69,13 @@
       { term:'Start state / halting state', def:'One of the states is called the start state; states that have no outgoing transitions are called halting states.', ref:'4.4.5' },
       { term:'Universal Turing machine', def:'A Turing machine that can simulate any other Turing machine, by reading a description of that machine (and its input) from its tape. It is the basis of the stored-program idea: programs are data.' },
       { term:'Importance of Turing machines', def:'They provide a general/formal model of computation and provide a definition of what is computable.', ref:'4.4.5' },
-    ]
+    ],
+    examples:[
+{ title:'Trace a Turing machine', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A Turing machine starts in state S0 on the leftmost symbol of <code>1011□</code>. Rules: (S0, 0) → (S0, write 1, R); (S0, 1) → (S0, write 0, R); (S0, □) → (S1, write □, R). S1 is the halting state. Give the final tape and say what the machine does.</p>`,
+        a:`<p>It moves right flipping each bit: 1→0, 0→1, 1→0, 1→0, then on the blank moves to S1 and halts. Final tape: <code>0100□</code>.</p>
+        <p>It computes the <b>one’s complement</b> (bitwise NOT) of the binary number.</p>`,
+        tip:'A Turing machine = finite set of states + transition function + infinite tape + read/write head. A Universal Turing Machine can simulate any other — the idea of a stored-program computer.' }
+    ], // end examples
   });
 })();

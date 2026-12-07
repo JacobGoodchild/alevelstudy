@@ -76,6 +76,17 @@
       { term:'Non-computable problem', def:'A problem that cannot be solved algorithmically.', ref:'4.4.4.6' },
       { term:'Function', def:'A mapping from one set of values, the domain, to another set of values drawn from the co-domain, e.g. ℕ → ℕ.', ref:'4.4.4.2' },
       { term:'Big-O notation', def:'Expresses how an algorithm’s time (or space) requirement grows with the size of the input, in the worst case, ignoring constants and lower-order terms.' },
-    ]
+    ],
+    examples:[
+{ title:'Order of growth', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Put these in order from most to least efficient for large $n$: $O(n^2)$, $O(\\log n)$, $O(2^n)$, $O(n)$, $O(n\\log n)$, $O(1)$. Which are intractable?</p>`,
+        a:`<p>$O(1)$, $O(\\log n)$, $O(n)$, $O(n\\log n)$, $O(n^2)$, $O(2^n)$.</p>
+        <p>$O(2^n)$ (exponential) is intractable — no polynomial-time solution; only feasible for small $n$. The others are polynomial (or better), so tractable.</p>`,
+        tip:'Intractable = solvable in theory, but not in polynomial time. Heuristics give “good enough” answers.' },
+      { title:'The Halting problem', marks:2, source:'In the style of AQA 7517/1',
+        q:`<p>Describe the Halting problem and explain its significance.</p>`,
+        a:`<p>The problem of deciding, for <b>any</b> program and its input, whether the program will eventually halt — without running it. It has been proved that no algorithm can solve it, showing that some problems are <b>non-computable</b>: there are limits to what computers can do.</p>`,
+        tip:'“Without running it” and “any program/input” are the key words.' }
+    ], // end examples
   });
 })();

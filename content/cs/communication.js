@@ -57,6 +57,17 @@
       { term:'Client–server network', def:'Most computers are clients, and one or more are servers. The clients request services from the servers, which provide them (e.g. file server, email server).', ref:'4.9.2.2' },
       { term:'Wi-Fi', def:'A wireless local area network based on international standards, used to let devices connect to a network wirelessly. Needs a wireless network adapter in each device and a wireless access point.', ref:'4.9.2.3' },
       { term:'SSID', def:'Service Set Identifier: the name that identifies a wireless network. Disabling its broadcast hides the network from casual users.' },
-    ]
+    ],
+    examples:[
+{ title:'Serial vs parallel; bit rate', marks:4, source:'In the style of AQA 7517/2 (2023 Q10)',
+        q:`<p>(a) Why is serial transmission used over long distances? [2] (b) Explain the difference between baud rate and bit rate. [2]</p>`,
+        a:`<p><b>(a)</b> Parallel wires suffer <b>skew</b> (bits arrive at slightly different times) and <b>crosstalk</b> over long distances; serial needs fewer wires (cheaper) and can be clocked faster reliably.</p>
+        <p><b>(b)</b> Baud rate = signal changes per second. Bit rate = bits per second. If each signal change encodes more than one bit, bit rate > baud rate. Bit rate is directly proportional to bandwidth.</p>`,
+        tip:'Asynchronous transmission uses start and stop bits to synchronise each character.' },
+      { title:'Wi-Fi: CSMA/CA', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Describe how CSMA/CA with RTS/CTS avoids collisions on a wireless network.</p>`,
+        a:`<p>A station listens; if the channel is busy it waits a random back-off time. When idle it sends <b>Request to Send</b>; the access point replies <b>Clear to Send</b> (other stations hear this and wait). The station transmits, and the receiver sends an acknowledgement; no ACK → retransmit.</p>`,
+        tip:'RTS/CTS solves the “hidden node” problem.' }
+    ], // end examples
   });
 })();

@@ -92,6 +92,17 @@
       { term:'reduce / fold', def:'A higher-order function that reduces a list of values to a single value by repeatedly applying a combining function to the list values.', ref:'4.12.2' },
       { term:'Head / tail', def:'The head is the first element of a list; the tail is the list of the remaining elements. A list can be empty: [].', ref:'4.12.3' },
     ],
-    defsHint:'Spec wording.'
+    defsHint:'Spec wording.',
+    examples:[
+{ title:'Map, filter, fold', marks:3, source:'In the style of AQA 7517/2 (2023 Q13)',
+        q:`<p>Given <code>xs = [1, 2, 3, 4, 5]</code>, evaluate (a) <code>map (\\x -> x * x) xs</code>, (b) <code>filter even xs</code>, (c) <code>foldl (+) 0 (map (\\x -> x * x) xs)</code>.</p>`,
+        a:`<p><b>(a)</b> [1, 4, 9, 16, 25]. <b>(b)</b> [2, 4]. <b>(c)</b> 55 (adds the squares, starting from 0).</p>`,
+        tip:'map transforms every element, filter keeps those that pass a test, fold (reduce) combines them into one value.' },
+      { title:'Head, tail and recursion', marks:3, source:'In the style of AQA 7517/2 (2023: trace calls of a recursive function on a list)',
+        q:`<p><code>f [] = 0</code> and <code>f (x:xs) = x + 2 * f xs</code>. Show each call when <code>f [3, 1, 2]</code> is evaluated, and its result.</p>`,
+        a:`<p>f [3,1,2] = 3 + 2·f [1,2]; f [1,2] = 1 + 2·f [2]; f [2] = 2 + 2·f [] ; f [] = 0.</p>
+        <p>Back up: f [2] = 2; f [1,2] = 1 + 4 = 5; f [3,1,2] = 3 + 10 = <b>13</b>.</p>`,
+        tip:'head = first element, tail = the rest of the list. Functions have no side effects, which makes them easy to run in parallel.' }
+    ], // end examples
   });
 })();

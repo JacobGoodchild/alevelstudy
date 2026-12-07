@@ -63,6 +63,18 @@
         <tr><td>Portability</td><td>Processor specific — won’t run on a different CPU</td><td>Portable: recompile for a new platform</td></tr>
         <tr><td>Ease</td><td>Hard to write, read and debug</td><td>Easier to write, read and maintain; built-in structures</td></tr>
         <tr><td>Used for</td><td>Device drivers, embedded systems, time-critical code</td><td>Almost everything else</td></tr></table></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Compiler vs interpreter', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>Compare compilers and interpreters, and say why some languages compile to bytecode.</p>`,
+        a:`<p>A <b>compiler</b> translates the whole source into object code once; the program then runs fast without the compiler, and the source can be kept private. An <b>interpreter</b> translates and runs line by line each time; it’s slower but errors are found as you go and the code runs on any platform with the interpreter.</p>
+        <p><b>Bytecode</b> (e.g. Java, C#) is compiled to an intermediate code run by a virtual machine: portable across platforms and faster than pure interpretation.</p>`,
+        tip:'Give both sides of each comparison.' },
+      { title:'Role of the operating system', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Describe three ways an operating system hides the complexity of the hardware.</p>`,
+        a:`<ul><li><b>Processor scheduling</b>: shares CPU time between processes.</li><li><b>Memory management</b>: allocates and protects memory for each program (e.g. virtual memory).</li>
+        <li><b>I/O device management</b>: drivers give programs one simple interface to many devices.</li></ul>`,
+        tip:'The spec’s key phrase: the OS “hides the complexities of the hardware”.' }
+    ], // end examples
   });
 })();

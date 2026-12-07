@@ -89,6 +89,26 @@
           <tr><td>Speed</td><td>Moderate (moving parts)</td><td>Slow</td><td>Fastest: lower latency, faster transfer</td></tr>
           <tr><td>Capacity / cost</td><td>Large, cheap per GB</td><td>Small, very cheap</td><td>Large, dearer per GB</td></tr>
           <tr><td>Other</td><td>Can be damaged by knocks</td><td>Portable, for distribution</td><td>No moving parts, robust; a page must be erased before rewriting, and erasing works on whole blocks</td></tr></table></div></div></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Bitwise instructions', marks:2, source:'In the style of AQA 7517/2 (2023 Q7)',
+        q:`<p>Using the AQA instruction set, show in binary the result of (a) <code>AND R0, R1, #15</code> when R1 holds 92, (b) <code>ORR R0, R1, #48</code> when R1 holds 5.</p>`,
+        a:`<p><b>(a)</b> 0101 1100 AND 0000 1111 = <b>0000 1100</b> (12) — keeps only the low 4 bits (a mask).</p>
+        <p><b>(b)</b> 0000 0101 OR 0011 0000 = <b>0011 0101</b> (53) — sets bits 4 and 5. (Adding 48 to a digit 0–9 like this gives its ASCII code.)</p>`,
+        tip:'AND clears bits (mask), OR sets bits, EOR toggles bits.' },
+      { title:'Write a short program', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>Write AQA assembly to compare the values in memory locations 100 and 101 and store the larger in location 102.</p>`,
+        a:`<pre class="code"><code>    LDR R0, 100
+    LDR R1, 101
+    CMP R0, R1
+    BGT first
+    STR R1, 102
+    B end
+first:
+    STR R0, 102
+end:
+    HALT</code></pre>`,
+        tip:'CMP sets flags; the branch reads them. Don’t forget the unconditional B to skip the other branch.' }
+    ], // end examples
   });
 })();

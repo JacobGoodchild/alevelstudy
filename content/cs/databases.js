@@ -78,6 +78,21 @@
       { term:'Serialisation', def:'Transactions are run so the result is as if they happened one after another, not overlapping.' },
       { term:'Timestamp ordering', def:'Each transaction gets a timestamp; the DBMS uses read and write timestamps on each record to make sure conflicting transactions are applied in timestamp order, rejecting (restarting) ones that would break this.' },
       { term:'Commitment ordering', def:'Transactions are committed in an order chosen so that they don’t conflict, avoiding lost updates and deadlock.' },
-    ]
+    ],
+    examples:[
+{ title:'Normalise to third normal form', marks:5, source:'In the style of AQA 7517/2 (2023 Q5)',
+        q:`<p>A cinema stores <code>Booking(BookingID, CustomerName, CustomerEmail, ShowingID, FilmTitle, ShowDate, Screen)</code>. Each showing is of one film. Write the relations in 3NF, underlining primary keys.</p>`,
+        a:`<p><code>Customer(<u>CustomerID</u>, Name, Email)</code><br><code>Film(<u>FilmID</u>, Title)</code><br><code>Showing(<u>ShowingID</u>, FilmID, ShowDate, Screen)</code><br><code>Booking(<u>BookingID</u>, CustomerID, ShowingID)</code></p>
+        <p>Every non-key attribute now depends on the key, the whole key and nothing but the key: no repeated customer or film details, so no update anomalies.</p>`,
+        tip:'Foreign keys (e.g. FilmID in Showing) link the tables.' },
+      { title:'Write SQL', marks:4, source:'In the style of AQA 7517/2 (2023 Q5)',
+        q:`<p>Using the relations above, write SQL to list the title and screen of every showing on 2027-03-29, in screen order.</p>`,
+        a:`<pre class="code"><code>SELECT Film.Title, Showing.Screen
+FROM Film, Showing
+WHERE Film.FilmID = Showing.FilmID
+  AND Showing.ShowDate = '2027-03-29'
+ORDER BY Showing.Screen;</code></pre>`,
+        tip:'The join condition (matching keys) is a mark on its own. Also know INSERT, UPDATE, DELETE and CREATE TABLE.' }
+    ], // end examples
   });
 })();

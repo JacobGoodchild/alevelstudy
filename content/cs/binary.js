@@ -88,6 +88,19 @@
         <tr><td>Speed</td><td>Faster — simple integer arithmetic</td><td>Slower — must handle exponents (needs normalising)</td></tr>
         <tr><td>Trade-off</td><td colspan="2">For a fixed total, more mantissa bits = more precision; more exponent bits = more range.</td></tr></table></div>
         <p class="note">Why errors happen: a value is stored exactly only if it’s a binary fraction that fits in the bits available. 0.1₁₀ = 0.000110011…₂ recurs forever, so it can never be stored exactly.</p>` }
-    ]
+    ],
+    examples:[
+{ title:'Normalised floating point', marks:5, source:'In the style of AQA 7517/2 (2023 Q6)',
+        q:`<p>Numbers use an 8-bit two’s complement mantissa and a 4-bit two’s complement exponent. (a) Find the denary value of mantissa <code>0.1011000</code>, exponent <code>0011</code>. [2] (b) Write −23.25 in normalised form. [3]</p>`,
+        a:`<p><b>(a)</b> Mantissa $= \\tfrac12 + \\tfrac18 + \\tfrac1{16} = 0.6875$; exponent 3; $0.6875\\times2^3 = 5.5$.</p>
+        <p><b>(b)</b> +23.25 = 10111.01₂ = 0.1011101 × 2⁵. Negate the mantissa (flip and add 1): 0.1011101 → 1.0100011. Exponent 5 = 0101.</p>
+        <p>Mantissa <code>1.0100011</code>, exponent <code>0101</code>. Check: $(-1 + \\tfrac14 + \\tfrac1{64} + \\tfrac1{128})\\times32 = -0.7265625\\times32 = -23.25$ ✓</p>`,
+        tip:'Normalised negatives start <code>1.0</code>, positives <code>0.1</code>. Convert the positive value first, then take the two’s complement of the mantissa.' },
+      { title:'Two’s complement subtraction', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Using 8-bit two’s complement, calculate 35 − 77 by addition, showing your working.</p>`,
+        a:`<p>35 = 0010 0011. 77 = 0100 1101 → flip 1011 0010, add 1 → −77 = 1011 0011.</p>
+        <p>0010 0011 + 1011 0011 = 1101 0110 = −128 + 64 + 16 + 4 + 2 = −42 ✓</p>`,
+        tip:'Ignore any carry out of the 8th bit.' }
+    ], // end examples
   });
 })();
