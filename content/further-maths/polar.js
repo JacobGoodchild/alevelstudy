@@ -59,7 +59,17 @@
         q:`<p>Sketch $r = 2(1 + \\cos\\theta)$ for $0 \\le \\theta < 2\\pi$, and find the exact area it encloses.</p>`,
         a:`<p>Sketch: a cardioid, $r = 4$ at $\\theta = 0$, $r = 2$ at $\\theta = \\pm\\tfrac\\pi2$, and a cusp at the pole when $\\theta = \\pi$.</p>
         <p>$A = \\tfrac12\\displaystyle\\int_0^{2\\pi}4(1 + \\cos\\theta)^2d\\theta = 2\\int_0^{2\\pi}\\left(1 + 2\\cos\\theta + \\tfrac12 + \\tfrac12\\cos2\\theta\\right)d\\theta = 2\\left(\\tfrac32\\cdot2\\pi\\right) = 6\\pi$.</p>`,
-        tip:'Use $\\cos^2\\theta = \\tfrac12(1 + \\cos2\\theta)$. Over a full turn, the $\\cos\\theta$ and $\\cos2\\theta$ terms integrate to zero.' }
+        tip:'Use $\\cos^2\\theta = \\tfrac12(1 + \\cos2\\theta)$. Over a full turn, the $\\cos\\theta$ and $\\cos2\\theta$ terms integrate to zero.' },
+{ title:'Polar to Cartesian', marks:3, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Find the Cartesian equation of the curve $r = 4\\cos\\theta$, and describe the curve.</p>`,
+        a:`<p>Multiply by $r$: $r^2 = 4r\\cos\\theta$. Use $r^2 = x^2 + y^2$ and $x = r\\cos\\theta$: $x^2 + y^2 = 4x$.</p>
+        <p>Complete the square: $(x - 2)^2 + y^2 = 4$. A circle with centre $(2, 0)$ and radius 2, passing through the pole.</p>`,
+        tip:'Multiplying by $r$ is the standard trick: it turns $r\\cos\\theta$ and $r\\sin\\theta$ into $x$ and $y$.' },
+      { title:'Area of one loop of a rose', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>The curve $r = 3\\sin2\\theta$ has four loops. Find the exact area enclosed by the loop for which $0 \\le \\theta \\le \\tfrac\\pi2$.</p>`,
+        a:`<p>$A = \\tfrac12\\displaystyle\\int_0^{\\pi/2} 9\\sin^2 2\\theta\\,d\\theta = \\tfrac94\\int_0^{\\pi/2}(1 - \\cos4\\theta)\\,d\\theta$.</p>
+        <p>$= \\tfrac94\\left[\\theta - \\tfrac14\\sin4\\theta\\right]_0^{\\pi/2} = \\tfrac94\\cdot\\tfrac\\pi2 = \\dfrac{9\\pi}{8}$.</p>`,
+        tip:'Find the limits by solving $r = 0$: here $\\sin2\\theta = 0$ at $\\theta = 0$ and $\\tfrac\\pi2$. Then use the double-angle identity to integrate $\\sin^2$.' }
     ], // end examples
   });
 })();

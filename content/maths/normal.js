@@ -48,7 +48,19 @@
         a:`<p><b>(a)</b> $z = \\dfrac{56 - 50}{4} = 1.5$; $\\text{P}(X > 56) = 1 - \\Phi(1.5) = 0.0668$.</p>
         <p><b>(b)</b> $\\text{P}(X < a) = 0.9 \\Rightarrow a = 50 + 1.2816\\times4 = 55.1\\text{ g}$.</p>
         <p><b>(c)</b> $\\dfrac{60 - 50}{\\sigma} = 1.645 \\Rightarrow \\sigma = 6.08\\text{ g}$.</p>`,
-        tip:'Use the calculator’s Normal functions, but write down the distribution and the probability you’re finding for the method marks.' }
+        tip:'Use the calculator’s Normal functions, but write down the distribution and the probability you’re finding for the method marks.' },
+{ title:'Finding μ and σ from two facts', marks:5, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>The time, $T$ minutes, a bus journey takes is Normally distributed. 10% of journeys take less than 20 minutes and 20% take more than 40 minutes. Find the mean and standard deviation of $T$.</p>`,
+        a:`<p>$\\text{P}(T \\lt 20) = 0.1 \\Rightarrow \\dfrac{20 - \\mu}{\\sigma} = -1.2816$, so $\\mu - 1.2816\\sigma = 20$.</p>
+        <p>$\\text{P}(T \\gt 40) = 0.2 \\Rightarrow \\text{P}(T \\lt 40) = 0.8 \\Rightarrow \\dfrac{40 - \\mu}{\\sigma} = 0.8416$, so $\\mu + 0.8416\\sigma = 40$.</p>
+        <p>Subtract: $2.1232\\sigma = 20 \\Rightarrow \\sigma = 9.42$. Then $\\mu = 20 + 1.2816 \\times 9.42 = 32.1$ minutes.</p>`,
+        tip:'Sketch the bell curve with both shaded tails first. The value below the mean must give a negative $z$; if it doesn’t, your signs are wrong.' },
+      { title:'Within one standard deviation', marks:3, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>$X \\sim \\text{N}(50, 16)$. Find $\\text{P}(46 \\lt X \\lt 54)$ and explain what this tells you about the distribution.</p>`,
+        a:`<p>Careful: $16$ is the <b>variance</b>, so $\\sigma = 4$. The interval is $\\mu \\pm \\sigma$.</p>
+        <p>$\\text{P}(46 \\lt X \\lt 54) = 0.6827$.</p>
+        <p>About two-thirds of values lie within one standard deviation of the mean (about 95% within two).</p>`,
+        tip:'$\\text{N}(\\mu, \\sigma^2)$: the second number is the variance. Square-root it before you standardise.' }
     ], // end examples
   });
 })();

@@ -56,7 +56,24 @@
         <li><b>Bias and accountability</b>: models may be wrong or unfair; who is responsible for decisions made by algorithms?</li>
         <li><b>Scale</b>: software lets a few people affect millions at once, with little transparency.</li>
         <li><b>Conclusion</b>: with clear consent, anonymisation and limits on sensitive inferences it can be acceptable.</li></ul>`,
-        tip:'9-mark questions use levels: cover several points in depth, link them to the scenario, and reach a justified conclusion.' }
+        tip:'9-mark questions use levels: cover several points in depth, link them to the scenario, and reach a justified conclusion.' },
+{ title:'Challenges facing legislators', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>Explain <b>two</b> challenges that legislators face when making laws about digital technology.</p>`,
+        a:`<p>Any two, each with an explanation (2 marks each):</p>
+        <ul><li><b>Pace of change</b>: technology changes faster than laws can be written and passed, so laws are often out of date (e.g. laws written before social media or AI-generated images).</li>
+        <li><b>Crossing borders</b>: data and services cross national borders instantly. A company or offender may be in a country where the law does not apply, so it is hard to enforce.</li>
+        <li><b>Understanding the technology</b>: lawmakers may not fully understand the technology, so laws can be badly targeted or easy to get around.</li>
+        <li><b>Balancing rights</b>: laws must balance competing values, e.g. privacy against security (encryption that protects users also hides criminals), or free speech against harm.</li></ul>`,
+        tip:'"Explain" means point + reason. Give a concrete example for each challenge to secure the second mark.' },
+      { title:'Algorithms embed values', marks:6, source:'In the style of AQA 7517/2',
+        q:`<p>A company uses a machine-learning system, trained on its past hiring decisions, to shortlist job applicants automatically. Discuss the moral and ethical issues this raises, and what software engineers should do about them.</p>`,
+        a:`<p>Points a good answer could make:</p>
+        <ul><li><b>Bias in, bias out</b>: if past decisions favoured some groups, the model learns that pattern and repeats it, so software embeds the values of its training data.</li>
+        <li><b>Scale</b>: one biased system can affect thousands of applicants, far more than one biased person could.</li>
+        <li><b>Transparency and accountability</b>: applicants may not know why they were rejected, and it is unclear who is responsible: the engineers, the company or the data.</li>
+        <li><b>Benefits</b>: faster and more consistent than people, and could reduce some human bias if designed carefully.</li>
+        <li><b>Responsibilities of engineers</b>: test the outputs for bias against different groups, use representative training data, explain decisions, keep a human in the loop for final decisions, and follow equality and data-protection law.</li></ul>`,
+        tip:'Link every point to the hiring scenario. Mention that engineers have power and responsibility; that phrase comes straight from the spec.' }
     ], // end examples
   });
 })();

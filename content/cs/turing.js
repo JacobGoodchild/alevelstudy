@@ -75,7 +75,28 @@
         q:`<p>A Turing machine starts in state S0 on the leftmost symbol of <code>1011□</code>. Rules: (S0, 0) → (S0, write 1, R); (S0, 1) → (S0, write 0, R); (S0, □) → (S1, write □, R). S1 is the halting state. Give the final tape and say what the machine does.</p>`,
         a:`<p>It moves right flipping each bit: 1→0, 0→1, 1→0, 1→0, then on the blank moves to S1 and halts. Final tape: <code>0100□</code>.</p>
         <p>It computes the <b>one’s complement</b> (bitwise NOT) of the binary number.</p>`,
-        tip:'A Turing machine = finite set of states + transition function + infinite tape + read/write head. A Universal Turing Machine can simulate any other — the idea of a stored-program computer.' }
+        tip:'A Turing machine = finite set of states + transition function + infinite tape + read/write head. A Universal Turing Machine can simulate any other — the idea of a stored-program computer.' },
+{ title:'A Turing machine that adds 1', marks:5, source:'In the style of AQA 7517/1',
+        q:`<p>A Turing machine has start state S0 and halting state S1. The head starts on the <b>rightmost</b> digit of the binary number on the tape. Its transition function is:</p>
+        <ul><li>$\\delta(\\text{S0}, 1) = (\\text{S0}, 0, \\leftarrow)$</li><li>$\\delta(\\text{S0}, 0) = (\\text{S1}, 1, \\leftarrow)$</li><li>$\\delta(\\text{S0}, \\square) = (\\text{S1}, 1, \\leftarrow)$</li></ul>
+        <p>(a) The tape holds <code>□1011□</code>. Trace the machine and give the final tape. [3]</p>
+        <p>(b) State what the machine computes. [1]</p>
+        <p>(c) Explain what $\\delta(\\text{S0}, 1) = (\\text{S0}, 0, \\leftarrow)$ means. [1]</p>`,
+        a:`<p><b>(a)</b></p>
+        <div class="tablewrap"><table class="t"><tr><th>State</th><th>Read</th><th>Write</th><th>Move</th><th>Next state</th><th>Tape after</th></tr>
+        <tr><td>S0</td><td>1</td><td>0</td><td>←</td><td>S0</td><td><code>□1010□</code></td></tr>
+        <tr><td>S0</td><td>1</td><td>0</td><td>←</td><td>S0</td><td><code>□1000□</code></td></tr>
+        <tr><td>S0</td><td>0</td><td>1</td><td>←</td><td>S1 (halt)</td><td><code>□1100□</code></td></tr></table></div>
+        <p>Final tape: <code>□1100□</code>.</p>
+        <p><b>(b)</b> It adds 1 to a binary number (11 + 1 = 12). The rule on a blank handles a carry out of the leftmost digit, e.g. 111 → 1000.</p>
+        <p><b>(c)</b> In state S0 reading a 1: write a 0, move the head one square left, and stay in state S0.</p>`,
+        tip:'Read a transition as (current state, symbol read) → (next state, symbol to write, direction). A trace table is the clearest way to show your working.' },
+      { title:'Why Turing machines matter', marks:3, source:'In the style of AQA 7517/1',
+        q:`<p>Explain the importance of Turing machines and the Universal Turing machine to computer science.</p>`,
+        a:`<ul><li>A Turing machine is a formal model of computation. It gives a precise definition of what an algorithm is, and of what can be computed.</li>
+        <li>Anything that is computable can be computed by a Turing machine, so it can be used to show that some problems (such as the Halting problem) cannot be solved by any computer.</li>
+        <li>A Universal Turing machine reads a description of any other Turing machine, plus that machine’s input, from its tape and simulates it. This is the idea of a stored-program computer: the program is just data held in memory.</li></ul>`,
+        tip:'Mention "the program is data" when you discuss the UTM. It links it to the von Neumann stored-program idea.' }
     ], // end examples
   });
 })();

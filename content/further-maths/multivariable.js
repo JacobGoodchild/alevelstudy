@@ -60,7 +60,23 @@
         q:`<p>A surface is $z = x^2 + xy + y^2 - 3x$. Find the coordinates of its stationary point and the equation of the tangent plane at $(1, 1, 0)$.</p>`,
         a:`<p>$\\dfrac{\\partial z}{\\partial x} = 2x + y - 3$, $\\dfrac{\\partial z}{\\partial y} = x + 2y$. Both zero: $x = -2y$, $-4y + y = 3 \\Rightarrow y = -1$, $x = 2$. $z = 4 - 2 + 1 - 6 = -3$. Stationary point $(2, -1, -3)$.</p>
         <p>At $(1, 1)$: $z_x = 0$, $z_y = 3$. Tangent plane: $z - 0 = 0(x - 1) + 3(y - 1)$, i.e. $z = 3y - 3$.</p>`,
-        tip:'Check the point lies on the surface first: $1 + 1 + 1 - 3 = 0$ ✓.' }
+        tip:'Check the point lies on the surface first: $1 + 1 + 1 - 3 = 0$ ✓.' },
+{ title:'Normal line and tangent plane to g(x, y, z) = c', marks:6, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>The surface $S$ has equation $x^2 + 2y^2 + z^2 = 7$.</p>
+        <p>(a) Show that $P(1, 1, 2)$ lies on $S$ and find $\\nabla g$ at $P$, where $g = x^2 + 2y^2 + z^2$. [2]</p>
+        <p>(b) Find the equation of the tangent plane to $S$ at $P$. [2]</p>
+        <p>(c) The normal line to $S$ at $P$ meets the plane $z = 0$ at $Q$. Find $Q$. [2]</p>`,
+        a:`<p><b>(a)</b> $1 + 2 + 4 = 7$ ✓. $\\nabla g = \\begin{pmatrix}2x\\\\4y\\\\2z\\end{pmatrix} = \\begin{pmatrix}2\\\\4\\\\4\\end{pmatrix}$ at $P$. A simpler normal is $\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}$.</p>
+        <p><b>(b)</b> $x + 2y + 2z = d$, and through $P$: $d = 1 + 2 + 4 = 7$. Tangent plane: $x + 2y + 2z = 7$.</p>
+        <p><b>(c)</b> Normal line: $\\mathbf{r} = \\begin{pmatrix}1\\\\1\\\\2\\end{pmatrix} + t\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}$. $z = 2 + 2t = 0 \\Rightarrow t = -1$, so $Q = (0, -1, 0)$.</p>`,
+        tip:'grad $g$ at a point is a normal vector to the surface there. The tangent plane uses it as its normal; the normal line uses it as its direction.' },
+      { title:'Sections and contours', marks:5, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>A surface has equation $z = x^2y - y^2$.</p>
+        <p>(a) Find the equation of the section $x = 2$ and sketch it, stating the greatest value of $z$ on it. [3]</p>
+        <p>(b) Describe the contour $z = 0$. [2]</p>`,
+        a:`<p><b>(a)</b> $x = 2$: $z = 4y - y^2 = 4 - (y - 2)^2$. An upside-down parabola in the $y$–$z$ plane through $y = 0$ and $y = 4$, with greatest value $z = 4$ at $y = 2$.</p>
+        <p><b>(b)</b> $x^2y - y^2 = 0 \\Rightarrow y(x^2 - y) = 0$. The contour is the line $y = 0$ (the $x$-axis) together with the parabola $y = x^2$, both in the plane $z = 0$.</p>`,
+        tip:'A section fixes $x$ or $y$; a contour fixes $z$. Either way you get an ordinary 2-D curve, so sketch it with labelled axes.' }
     ], // end examples
   });
 })();

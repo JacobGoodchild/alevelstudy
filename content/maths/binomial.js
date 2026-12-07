@@ -50,7 +50,25 @@
         a:`<p><b>(a)</b> Probabilities sum to 1: $7p + 3p = 1 \\Rightarrow p = 0.1$. So $\\text{P}(8) = 0.3$.</p>
         <p><b>(b)</b> $Y \\sim \\text{B}(30, 0.3)$: $\\text{P}(Y = 2) = {}^{30}C_2(0.3)^2(0.7)^{28} = 0.0018$.</p>
         <p><b>(c)</b> $np = 30\\times0.3 = 9$.</p>`,
-        tip:'Define the binomial variable clearly — $Y$ = number of 8s in 30 rolls — before using it.' }
+        tip:'Define the binomial variable clearly — $Y$ = number of 8s in 30 rolls — before using it.' },
+{ title:'Germinating seeds', marks:6, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>Each seed of a certain type germinates with probability 0.85, independently of the others. Seeds are sold in packets of 12.</p>
+        <p>(a) State a suitable distribution for $X$, the number of seeds in a packet that germinate. [1]</p>
+        <p>(b) Find $\\text{P}(X \\ge 10)$. [2]</p>
+        <p>(c) A gardener buys 5 packets. Find the probability that at least 4 of the packets have 10 or more seeds that germinate. [3]</p>`,
+        a:`<p><b>(a)</b> $X \\sim \\text{B}(12, 0.85)$.</p>
+        <p><b>(b)</b> $\\text{P}(X \\ge 10) = 1 - \\text{P}(X \\le 9) = 0.7358$ (to 4 d.p.).</p>
+        <p><b>(c)</b> Let $Y$ = number of packets with at least 10 germinating: $Y \\sim \\text{B}(5, 0.7358)$.</p>
+        <p>$\\text{P}(Y \\ge 4) = \\text{P}(Y = 4) + \\text{P}(Y = 5) = 5(0.7358)^4(0.2642) + (0.7358)^5 = 0.3872 + 0.2157 = 0.603$.</p>`,
+        tip:'Part (c) is a binomial inside a binomial: the "success" for each packet is the answer to part (b). Keep 4 d.p. in that value so your final answer is accurate.' },
+      { title:'Mean, variance and a range of values', marks:5, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>$X \\sim \\text{B}(20, 0.25)$.</p>
+        <p>(a) Find the mean and variance of $X$. [2]</p>
+        <p>(b) Find $\\text{P}(3 \\lt X \\lt 8)$. [3]</p>`,
+        a:`<p><b>(a)</b> Mean $= np = 5$. Variance $= np(1 - p) = 20 \\times 0.25 \\times 0.75 = 3.75$.</p>
+        <p><b>(b)</b> "Between 3 and 8, not including either" means $X = 4, 5, 6, 7$.</p>
+        <p>$\\text{P}(3 \\lt X \\lt 8) = \\text{P}(X \\le 7) - \\text{P}(X \\le 3) = 0.8982 - 0.2252 = 0.673$.</p>`,
+        tip:'Write out the whole numbers you want (4, 5, 6, 7) before using the cumulative function. Most lost marks here come from being out by one at an end.' }
     ], // end examples
   });
 })();

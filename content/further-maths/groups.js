@@ -64,7 +64,23 @@
         a:`<p><b>(a)</b> Table: $3\\times3 = 9 \\equiv 1$, $5\\times5 = 25 \\equiv 1$, $7\\times7 = 49 \\equiv 1$, $3\\times5 = 15 \\equiv 7$, $3\\times7 = 21 \\equiv 5$, $5\\times7 = 35 \\equiv 3$.</p>
         <p><b>Closed</b>: every product is in $G$. <b>Identity</b>: 1. <b>Inverses</b>: every element is its own inverse. <b>Associative</b>: multiplication mod $n$ is associative. So $G$ is a group.</p>
         <p><b>(b)</b> Every non-identity element has order 2, so none generates $G$ (order 4): <b>not cyclic</b> (it is isomorphic to the Klein four-group). Subgroups of order 2: $\\{1,3\\}, \\{1,5\\}, \\{1,7\\}$.</p>`,
-        tip:'State all four axioms explicitly. Lagrange: subgroup orders divide the group order.' }
+        tip:'State all four axioms explicitly. Lagrange: subgroup orders divide the group order.' },
+{ title:'A cyclic group and an isomorphism', marks:6, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>$H = \\{1, 2, 4, 8\\}$ under multiplication modulo 15.</p>
+        <p>(a) Show that $H$ is cyclic and state all its generators. [3]</p>
+        <p>(b) Write down an isomorphism between $H$ and $\\{0, 1, 2, 3\\}$ under addition modulo 4. [2]</p>
+        <p>(c) Explain why $H$ is not isomorphic to $\\{1, 3, 5, 7\\}$ under multiplication modulo 8. [1]</p>`,
+        a:`<p><b>(a)</b> Powers of 2 mod 15: $2, 4, 8, 16 \\equiv 1$. So 2 has order 4 and generates all of $H$: $H$ is cyclic. Powers of 8: $8, 64 \\equiv 4, 32 \\equiv 2, 16 \\equiv 1$, so 8 is also a generator. 4 has order 2 ($4^2 = 16 \\equiv 1$) and 1 has order 1. Generators: <b>2 and 8</b>.</p>
+        <p><b>(b)</b> Map $2^k \\mapsto k$: $1 \\mapsto 0$, $2 \\mapsto 1$, $4 \\mapsto 2$, $8 \\mapsto 3$. (Generator goes to generator, identity to identity.)</p>
+        <p><b>(c)</b> $H$ has an element of order 4, but every non-identity element of $\\{1, 3, 5, 7\\}$ mod 8 has order 2. An isomorphism keeps the order of each element, so none can exist.</p>`,
+        tip:'To show two groups are not isomorphic, find a property that must be preserved but isn’t: the number of elements of each order is the quickest.' },
+      { title:'Orders of elements and Lagrange', marks:4, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>$G$ is the group of the six symmetries of an equilateral triangle (three rotations, including the identity, and three reflections), under composition.</p>
+        <p>(a) State the order of each element. [2]</p>
+        <p>(b) Explain why $G$ has no subgroup of order 4, and state the orders of its proper non-trivial subgroups. [2]</p>`,
+        a:`<p><b>(a)</b> Identity: order 1. Rotations through $120^\\circ$ and $240^\\circ$: order 3. Each reflection: order 2.</p>
+        <p><b>(b)</b> By Lagrange’s theorem, the order of a subgroup divides the order of the group, and 4 does not divide 6. The proper non-trivial subgroups have order 2 (the identity with one reflection, three of these) or 3 (the identity with both rotations).</p>`,
+        tip:'"Proper" leaves out $G$ itself; "non-trivial" leaves out $\\{e\\}$. Lagrange only tells you which orders are possible, so still name the actual subgroups.' }
     ], // end examples
   });
 })();
