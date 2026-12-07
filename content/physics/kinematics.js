@@ -68,6 +68,22 @@
     ],
     extras:[
       { title:'Specified practical', html:`<div class="cards2"><div class="mini"><h3>Measuring $g$ by free fall</h3><p>Drop a ball through several heights $h$ (light gates or electromagnet + timer). From $h=\\tfrac12gt^2$, plot $h$ against $t^2$: gradient $=\\tfrac12g$.</p></div></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Projectile from a height', marks:6, source:'In the style of Eduqas Component 1 / 3',
+        q:`<p>A ball is thrown at $18\\text{ m s}^{-1}$ at $20^\\circ$ above the horizontal from $1.5\\text{ m}$ above level ground. Ignore air resistance.</p>
+        <ol type="a"><li>Calculate the maximum height above the ground. [2]</li><li>Calculate the time of flight and the horizontal distance travelled. [4]</li></ol>`,
+        a:`<p>$u_x = 18\\cos20^\\circ = 16.9\\text{ m s}^{-1}$, $u_y = 18\\sin20^\\circ = 6.16\\text{ m s}^{-1}$.</p>
+        <p><b>(a)</b> At the top $v_y = 0$: $0 = u_y^2 - 2gs \\Rightarrow s = \\dfrac{6.16^2}{2(9.81)} = 1.93\\text{ m}$. Max height $= 1.5 + 1.93 = 3.4\\text{ m}$.</p>
+        <p><b>(b)</b> Vertically, taking up as positive, it ends $1.5\\text{ m}$ below its start: $-1.5 = 6.16t - 4.905t^2$. So $4.905t^2 - 6.16t - 1.5 = 0$, giving $t = 1.46\\text{ s}$ (take the positive root).</p>
+        <p>Horizontal distance $= u_xt = 16.9\\times1.46 = 25\\text{ m}$.</p>`,
+        tip:'Horizontal and vertical motion are independent; time is the only thing they share. Pick a sign convention and stick to it — the displacement here is −1.5 m.' },
+      { title:'Reading a velocity–time graph', marks:4, source:'In the style of Eduqas Component 1',
+        q:`<p>A cyclist accelerates uniformly from rest to $8.0\\text{ m s}^{-1}$ in $5.0\\text{ s}$, rides at this speed for $10\\text{ s}$, then brakes uniformly to rest in $4.0\\text{ s}$. Sketch the $v$–$t$ graph and use it to find the total distance and the braking deceleration.</p>`,
+        a:`<p>Graph: straight line up from (0, 0) to (5, 8), flat to (15, 8), straight down to (19, 0).</p>
+        <p>Distance = area under the graph $= \\tfrac12(5)(8) + (10)(8) + \\tfrac12(4)(8) = 20 + 80 + 16 = 116\\text{ m}$.</p>
+        <p>Deceleration = gradient of the last section $= \\dfrac{8.0}{4.0} = 2.0\\text{ m s}^{-2}$.</p>`,
+        tip:'Gradient = acceleration; area = displacement. These two facts answer most graph questions.' }
+    ], // end examples
   });
 })();

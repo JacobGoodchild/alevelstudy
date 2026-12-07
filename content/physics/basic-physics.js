@@ -66,6 +66,23 @@
         <div class="mini"><h3>Unknown mass by moments</h3><p>Balance the unknown against a known mass on a metre rule; measure the distances from the pivot and use the principle of moments.</p></div>
         <div class="mini"><h3>Scalars vs vectors</h3><p>Scalars: speed, distance, time, mass, density, pressure, energy. Vectors: displacement, velocity, acceleration, force, momentum.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Plank against a smooth wall', marks:7, source:'In the style of Eduqas Component 1 (2022 Q1)',
+        q:`<p>A uniform plank of length $4.0\\text{ m}$ and weight $150\\text{ N}$ leans against a smooth vertical wall, making $55^\\circ$ with the rough floor. The wall exerts a horizontal force $H$ on the top of the plank.</p>
+        <ol type="a"><li>By taking moments about the foot of the plank, show that $H$ is about $53\\text{ N}$. [3]</li>
+        <li>Find the size and direction of the total force from the floor. [2]</li>
+        <li>The floor can supply a maximum friction of $70\\text{ N}$. Show that the plank would slip at $45^\\circ$. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Moments about the foot. Weight acts at the middle: perpendicular distance $= 2.0\\cos55^\\circ = 1.147\\text{ m}$. $H$ acts at the top: perpendicular distance $= 4.0\\sin55^\\circ = 3.277\\text{ m}$.</p>
+        <p>Clockwise = anticlockwise: $H\\times3.277 = 150\\times1.147 \\Rightarrow H = 52.5\\text{ N} \\approx 53\\text{ N}$ ✓</p>
+        <p><b>(b)</b> Horizontal: friction $= H = 52.5\\text{ N}$. Vertical: normal reaction $= 150\\text{ N}$. Resultant $= \\sqrt{52.5^2 + 150^2} = 159\\text{ N}$ at $\\tan^{-1}(150/52.5) = 71^\\circ$ to the floor.</p>
+        <p><b>(c)</b> At $45^\\circ$: $H\\times4.0\\sin45^\\circ = 150\\times2.0\\cos45^\\circ \\Rightarrow H = 75\\text{ N}$. Friction would need to be $75\\text{ N} > 70\\text{ N}$, so it slips.</p>`,
+        tip:'Take moments about the point with the most unknown forces (the foot) — they then have zero moment. Use perpendicular distances.' },
+      { title:'Resolving a force', marks:3, source:'In the style of Eduqas Component 1',
+        q:`<p>A sledge is pulled along level snow by a rope at $30^\\circ$ above the horizontal with a tension of $80\\text{ N}$. It moves at constant velocity. Calculate the friction force and the horizontal and vertical components of the tension.</p>`,
+        a:`<p>Horizontal component $= 80\\cos30^\\circ = 69\\text{ N}$. Vertical component $= 80\\sin30^\\circ = 40\\text{ N}$ (upwards, reducing the normal reaction).</p>
+        <p>Constant velocity → resultant force zero (Newton’s 1st law), so friction $= 69\\text{ N}$.</p>`,
+        tip:'“Constant velocity” or “equilibrium” in the question means: forces balance in every direction.' }
+    ], // end examples
   });
 })();

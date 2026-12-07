@@ -54,6 +54,21 @@
       { term:'Energy', ref:'1.4 (d)', def:'The energy of a body or system is the amount of work it can do.', unit:'J' },
       { term:'Power, $P$', ref:'1.4 (e)', def:'The work done per second, or energy transferred per second.', unit:'W [= J s⁻¹]' },
       { term:'Efficiency', ref:'2.1 (d)', def:'% efficiency = 100 × useful work (or energy) out ÷ work (or energy) put in.', unit:'none' },
-    ]
+    ],
+    examples:[
+{ title:'Pump efficiency', marks:6, source:'In the style of Eduqas Component 1 (2023 Q5)',
+        q:`<p>An electric pump lifts water through a height of $6.0\\text{ m}$ at a rate of $0.10\\text{ kg s}^{-1}$. The water leaves the pipe at $3.0\\text{ m s}^{-1}$. The pump runs on $12\\text{ V}$ and draws $0.80\\text{ A}$.</p>
+        <ol type="a"><li>Calculate the rate of gain of gravitational potential energy. [2]</li>
+        <li>A student claims a large share of the power goes into the water’s kinetic energy. Evaluate this claim. [2]</li><li>Calculate the efficiency of the pump. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Per second: $mgh = 0.10\\times9.81\\times6.0 = 5.9\\text{ W}$.</p>
+        <p><b>(b)</b> KE per second $= \\tfrac12mv^2 = \\tfrac12(0.10)(3.0)^2 = 0.45\\text{ W}$. That is only about 7% of the useful output ($0.45$ out of $6.3\\text{ W}$), so the claim is wrong: most goes into potential energy.</p>
+        <p><b>(c)</b> Input $= VI = 12\\times0.80 = 9.6\\text{ W}$. Useful output $= 5.9 + 0.45 = 6.3\\text{ W}$. Efficiency $= \\dfrac{6.3}{9.6} = 66\\%$.</p>`,
+        tip:'“Evaluate” needs a number and a judgement. With a mass flow rate, every energy formula becomes a power: just use the mass per second.' },
+      { title:'Work done by a force at an angle', marks:3, source:'In the style of Eduqas Component 1',
+        q:`<p>A box is dragged $12\\text{ m}$ across a floor by a rope at $25^\\circ$ to the horizontal, with a tension of $50\\text{ N}$, in $8.0\\text{ s}$. Calculate the work done by the tension and the average power.</p>`,
+        a:`<p>$W = Fx\\cos\\theta = 50\\times12\\times\\cos25^\\circ = 544\\text{ J} \\approx 540\\text{ J}$.</p>
+        <p>$P = \\dfrac{W}{t} = \\dfrac{544}{8.0} = 68\\text{ W}$.</p>`,
+        tip:'Only the component of force <b>along</b> the motion does work.' }
+    ], // end examples
   });
 })();

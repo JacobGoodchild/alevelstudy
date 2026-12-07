@@ -59,6 +59,28 @@
         <div class="mini"><h3>Explosions</h3><p>Start with zero momentum, so afterwards $m_1v_1 = -m_2v_2$: the pieces fly apart with equal and opposite momentum.</p></div>
         <div class="mini"><h3>Specified practical</h3><p>Newton’s 2nd law: vary the force on a trolley (keeping the total mass constant by moving masses from trolley to hanger), measure $a$ with light gates; plot $a$ against $F$.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Collision between two pucks', marks:7, source:'In the style of Eduqas Component 1 (2022 Q3)',
+        q:`<p>On a frictionless air table, a $0.300\\text{ kg}$ puck moving at $2.0\\text{ m s}^{-1}$ to the right hits a stationary $0.150\\text{ kg}$ puck. Afterwards the $0.300\\text{ kg}$ puck moves at $1.0\\text{ m s}^{-1}$ to the right.</p>
+        <ol type="a"><li>State the principle of conservation of momentum. [2]</li><li>Find the velocity of the $0.150\\text{ kg}$ puck after the collision. [2]</li>
+        <li>Calculate the kinetic energy lost, and say whether the collision is elastic. [2]</li><li>Where has the “lost” energy gone? [1]</li></ol>`,
+        a:`<p><b>(a)</b> The total momentum of a system stays constant, as long as no resultant external force acts on it.</p>
+        <p><b>(b)</b> $0.300(2.0) + 0 = 0.300(1.0) + 0.150v \\Rightarrow v = \\dfrac{0.60 - 0.30}{0.150} = 2.0\\text{ m s}^{-1}$ to the right.</p>
+        <p><b>(c)</b> Before: $\\tfrac12(0.300)(2.0)^2 = 0.60\\text{ J}$. After: $\\tfrac12(0.300)(1.0)^2 + \\tfrac12(0.150)(2.0)^2 = 0.15 + 0.30 = 0.45\\text{ J}$. Lost $0.15\\text{ J}$: <b>inelastic</b>.</p>
+        <p><b>(d)</b> Energy is still conserved overall: the $0.15\\text{ J}$ becomes thermal energy (pucks warm slightly) and sound.</p>`,
+        tip:'Momentum is always conserved (no external force); kinetic energy is conserved only in elastic collisions. The definition needs the “no external force” condition for both marks.' },
+      { title:'Skydiver', marks:5, source:'In the style of Eduqas Component 1 (2023 Q3)',
+        q:`<p>A $70\\text{ kg}$ skydiver’s acceleration $7\\text{ s}$ after jumping is found from a velocity–time graph to be $3.2\\text{ m s}^{-2}$.</p>
+        <ol type="a"><li>Calculate the air resistance at this time. [2]</li><li>Explain, in terms of air molecules, why she reaches a terminal velocity. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $mg - F = ma \\Rightarrow F = 70(9.81) - 70(3.2) = 687 - 224 = 4.6\\times10^{2}\\text{ N}$.</p>
+        <p><b>(b)</b> As she speeds up she hits more air molecules per second, and each collision transfers more momentum (she meets them faster). So the rate of change of momentum of the air — the drag force — increases. Eventually drag equals her weight: resultant force zero, acceleration zero, constant (terminal) velocity.</p>`,
+        tip:'Get the acceleration from the <b>gradient</b> of the $v$–$t$ graph (draw a tangent). Newton’s 2nd law: resultant force $=$ weight $-$ drag.' },
+      { title:'Trolley and hanging mass', marks:3, source:'In the style of Eduqas Component 1 (2022 Q2)',
+        q:`<p>A trolley on a level, friction-compensated runway is pulled by a string over a pulley by a hanging mass $m$. The total mass of trolley plus all the masses is kept constant at $M$ by moving masses from the trolley to the hanger. Explain why $a = \\dfrac{g}{M}m$, and calculate $a$ when $M = 0.80\\text{ kg}$ and $m = 0.050\\text{ kg}$.</p>`,
+        a:`<p>The only unbalanced force on the whole system is the weight of the hanging mass, $mg$. It accelerates the <b>whole</b> mass $M$: $mg = Ma$, so $a = \\dfrac{g}{M}m$. Keeping $M$ constant makes $a \\propto m$ (a straight line through the origin, gradient $g/M$).</p>
+        <p>$a = \\dfrac{9.81\\times0.050}{0.80} = 0.61\\text{ m s}^{-2}$.</p>`,
+        tip:'Treat everything that moves together as one system — then the string tension is an internal force and cancels out.' }
+    ], // end examples
   });
 })();
