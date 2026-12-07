@@ -28,7 +28,7 @@
         <tr><td><code>AND · ORR · EOR Rd, Rn, &lt;operand2&gt;</code> · <code>MVN Rd, &lt;operand2&gt;</code></td><td>Bitwise AND, OR, XOR · bitwise NOT</td></tr>
         <tr><td><code>LSL · LSR Rd, Rn, &lt;operand2&gt;</code></td><td>Logical shift left / right by operand2 places</td></tr>
         <tr><td><code>HALT</code></td><td>Stop</td></tr></table></div>
-        <p class="note">&lt;operand2&gt; is <code>#n</code> (immediate: the number n) or <code>Rm</code> (a register). &lt;memory ref&gt; is a memory address (direct). Shifting left one place doubles an unsigned number; right halves it. ${Atlas.CHECK('Instruction list written from memory of the AQA 7517 Paper 2 table; the exam paper always prints the table.')}</p>` },
+        <p class="note">&lt;operand2&gt; is <code>#n</code> (immediate: the number n) or <code>Rm</code> (a register). &lt;memory ref&gt; is a memory address (direct). Shifting left one place doubles an unsigned number; right halves it. A label is an identifier followed by a colon (<code>loop:</code>). General-purpose registers are R0–R12. Checked against the table printed in AQA 7517/2, June 2023; the exam always prints this table for you.</p>` },
       { kind:'html', html:`<div class="cols2">
         ${C(`
               LDR R0, 100     ; R0 = value at address 100

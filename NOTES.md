@@ -59,4 +59,4 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - physics/photons — EM spectrum wavelength boundaries.
 - physics/practical-skills — definitions not in the Eduqas glossary.
 - physics/energy-environment — two slips in the Eduqas glossary noted in `defsHint`.
-- cs/assembly-io — AQA instruction table written from memory (the exam paper prints it).
+- (cleared) cs/assembly-io — instruction table now checked against AQA 7517/2 June 2023.
