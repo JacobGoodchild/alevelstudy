@@ -67,7 +67,7 @@
         { from:'dm', to:'expand', label:'compare with binomial' },
         { from:'dm', to:'zn', label:'$z^{-n}=e^{-\\text{i}n\\theta}$' },
       ],
-      note:'Only de Moivre and the roots of unity are in the booklet. The rest are methods — know how to produce them rather than memorising every result. All the example identities here were checked numerically.'
+      note:'Only de Moivre and the roots of unity are in the booklet. The rest are methods — know how to produce them rather than memorising every result.'
     },
 
     graphs:[

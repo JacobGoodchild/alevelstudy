@@ -8,7 +8,7 @@
     big:{ cols:3, rowGap:40,
       nodes:[
         { id:'drv', col:1, row:1, cls:'soft', t:'Discrete random variable', x:'table or formula · $\\sum \\text{P}(X = x) = 1$' },
-        { id:'e', col:1, row:2, t:'Expectation', x:'$\\text{E}(X) = \\sum x\\,\\text{P}(X = x)$ · long-run average' },
+        { id:'e', col:1, row:2, t:'Uniform · expected frequency', x:'discrete uniform: every value equally likely · expected frequency $= n \\times$ probability' },
         { id:'bin', col:2, row:1, cls:'core', t:'Binomial $\\text{B}(n, p)$', x:'number of successes in $n$ trials' },
         { id:'cond', col:3, row:1, cls:'soft', t:'Conditions', x:'fixed $n$ · two outcomes · independent · constant $p$' },
         { id:'calc', col:2, row:2, t:'Calculating', x:'formula for one value · calculator for cumulative' },
@@ -21,14 +21,15 @@
       groups:[
         { id:'g1', col:1, row:1, title:'Any discrete r.v.', items:[
           { id:'sum', tex:'\\sum_{\\text{all }x}\\text{P}(X=x)=1', label:'use to find unknown constants', src:'memorise' },
-          { id:'E', tex:'\\text{E}(X)=\\sum x\\,\\text{P}(X=x)', label:'', src:'memorise' } ]},
+          { id:'E', tex:'\\text{expected frequency}=n\\times\\text{P}(X=x)', label:'in $n$ repeats. (H640 doesn’t ask you to work out E$(X)$ or Var$(X)$ for a general table.)', src:'memorise' },
+          { id:'U', tex:'\\text{P}(X=x)=\\tfrac1k,\\ x=1,\\dots,k', label:'discrete uniform, e.g. a fair die ($k = 6$)', src:'memorise' } ]},
         { id:'g2', col:2, row:1, title:'Binomial', items:[
           { id:'B', tex:'\\text{P}(X=r)={}^nC_r\\,p^rq^{n-r},\\ q=1-p', label:'', src:'booklet' },
           { id:'np', tex:'\\text{mean}=np', label:'', src:'booklet' } ]},
         { id:'g3', col:3, row:1, title:'Cumulative', items:[
           { id:'ge', tex:'\\text{P}(X\\ge k)=1-\\text{P}(X\\le k-1)', label:'calculators give $\\text{P}(X \\le k)$', src:'memorise' } ]},
       ],
-      links:[ { from:'E', to:'np', label:'for B$(n,p)$' }, { from:'B', to:'ge', label:'' } ],
+      links:[ { from:'E', to:'np', label:'' }, { from:'B', to:'ge', label:'' } ],
       note:'<b>Example:</b> $X \\sim \\text{B}(10, 0.3)$. $\\text{P}(X = 3) = {}^{10}C_3(0.3)^3(0.7)^7 = 0.2668$. Mean $= 3$.'
     },
     graphs:[

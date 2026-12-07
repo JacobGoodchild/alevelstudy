@@ -10,7 +10,7 @@
         { id:'z', col:2, row:2, cls:'soft', t:'Standardise', x:'$Z = \\dfrac{X - \\mu}{\\sigma}$' },
         { id:'inv', col:3, row:2, t:'Inverse Normal', x:'given a probability, find the value' },
         { id:'pts', col:1, row:3, t:'Shape facts', x:'points of inflection at $\\mu \\pm \\sigma$ · ~95% within 2σ' },
-        { id:'approx', col:3, row:3, t:'Approximating a binomial', x:'$\\mu = np$, $\\sigma^2 = np(1-p)$ · continuity correction' },
+        { id:'approx', col:3, row:3, t:'Approximating a binomial', x:'mean $np$ · Normal parameters given in the question · continuity correction' },
         { id:'mean', col:2, row:3, t:'Sample mean', x:'$\\bar X \\sim \\text{N}(\\mu, \\sigma^2/n)$' },
       ],
       links:[ { from:'N', to:'area', label:'' }, { from:'N', to:'z', label:'', strong:true }, { from:'z', to:'inv', label:'' }, { from:'area', to:'pts', label:'' }, { from:'z', to:'mean', label:'' }, { from:'inv', to:'approx', label:'' } ]
