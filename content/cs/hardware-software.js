@@ -74,7 +74,18 @@
         q:`<p>Describe three ways an operating system hides the complexity of the hardware.</p>`,
         a:`<ul><li><b>Processor scheduling</b>: shares CPU time between processes.</li><li><b>Memory management</b>: allocates and protects memory for each program (e.g. virtual memory).</li>
         <li><b>I/O device management</b>: drivers give programs one simple interface to many devices.</li></ul>`,
-        tip:'The spec’s key phrase: the OS “hides the complexities of the hardware”.' }
+        tip:'The spec’s key phrase: the OS “hides the complexities of the hardware”.' },
+{ title:'Why write in assembly language?', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>Give two reasons why a programmer might write part of a program in assembly language rather than a high-level language, and two disadvantages of doing so.</p>`,
+        a:`<p><b>Reasons</b> (any two):</p>
+        <ul><li>Direct control of the hardware, e.g. specific registers or memory addresses (device drivers, embedded systems).</li>
+        <li>The code can be made faster or smaller, which matters where memory is limited.</li>
+        <li>No high-level compiler may exist for that processor.</li></ul>
+        <p><b>Disadvantages</b> (any two):</p>
+        <ul><li>Harder and slower to write, read, debug and maintain.</li>
+        <li>Machine-specific: it only runs on that processor family (not portable).</li>
+        <li>No high-level structures such as loops, functions and data types to help.</li></ul>`,
+        tip:'"Faster" alone is weak. Say why: no translation overhead, and the programmer controls exactly which instructions run.' }
     ], // end examples
   });
 })();

@@ -100,7 +100,20 @@
       { title:'Test data', marks:3, source:'In the style of AQA 7517/1',
         q:`<p>A program accepts a percentage mark from 0 to 100. Give normal, boundary and erroneous test data.</p>`,
         a:`<p>Normal: 57. Boundary: 0 and 100 (accepted), −1 and 101 (rejected). Erroneous: “abc” or 12.5 if only whole numbers are allowed.</p>`,
-        tip:'Boundary data sits exactly at, and just beyond, the limits.' }
+        tip:'Boundary data sits exactly at, and just beyond, the limits.' },
+{ title:'Decomposition', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A school library wants a program to manage book loans. (a) Show how the problem could be decomposed, using a hierarchy chart or indented list. [2] (b) Give two advantages of decomposing a problem like this. [2]</p>`,
+        a:`<p><b>(a)</b> For example:</p>
+        <ul><li><b>Library system</b><ul>
+          <li>Manage books<ul><li>add book</li><li>remove book</li><li>search catalogue</li></ul></li>
+          <li>Manage loans<ul><li>issue book</li><li>return book</li><li>calculate fine</li></ul></li>
+          <li>Manage members<ul><li>register</li><li>update details</li></ul></li></ul></li></ul>
+        <p><b>(b)</b> Any two:</p>
+        <ul><li>Each sub-problem is small enough to understand, write and test on its own.</li>
+        <li>Different programmers can work on different parts at the same time.</li>
+        <li>Parts can be reused (e.g. "search catalogue" used by several features).</li>
+        <li>Errors are easier to find, because each module has one clear job.</li></ul>`,
+        tip:'Each box in the chart should be one identifiable task. That is the spec’s own definition of decomposition.' }
     ], // end examples
   });
 })();

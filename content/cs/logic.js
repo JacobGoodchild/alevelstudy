@@ -90,7 +90,13 @@
         q:`<p>Draw the truth table for a half adder and state the gates used for each output.</p>`,
         a:`<div class="tablewrap"><table class="t"><tr><th>A</th><th>B</th><th>Sum</th><th>Carry</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td></tr></table></div>
         <p>Sum = A XOR B; Carry = A AND B. A full adder adds a carry-in too (two half adders + an OR gate).</p>`,
-        tip:'A D-type flip-flop stores one bit, changing only on the clock edge.' }
+        tip:'A D-type flip-flop stores one bit, changing only on the clock edge.' },
+{ title:'Full adder and D-type flip-flop', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>(a) A full adder has inputs A, B and carry in $C_{in}$. Give the outputs S and $C_{out}$ when A = 1, B = 1, $C_{in}$ = 1, and explain why a full adder is needed instead of a half adder. [2]</p>
+        <p>(b) Describe what an edge-triggered D-type flip-flop does. [2]</p>`,
+        a:`<p><b>(a)</b> $1 + 1 + 1 = 3 = 11_2$, so S = 1 and $C_{out}$ = 1. A full adder adds the carry from the previous column, so full adders can be chained to add multi-bit numbers.</p>
+        <p><b>(b)</b> It stores one bit (it is a memory unit). On the rising edge of the clock pulse, the output Q takes the value of the D input; at all other times Q stays the same, however D changes.</p>`,
+        tip:'Flip-flops are what registers and memory are built from. Mention "stores one bit" and "changes only on the clock edge".' }
     ], // end examples
   });
 })();

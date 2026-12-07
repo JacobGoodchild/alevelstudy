@@ -50,7 +50,14 @@
       { title:'ASCII vs Unicode', marks:2, source:'In the style of AQA 7517/2',
         q:`<p>Explain why Unicode was introduced.</p>`,
         a:`<p>ASCII (7 bits, 128 characters) can only represent English letters, digits and some symbols. Unicode uses more bits so it can represent characters from all the world’s writing systems (and emoji), with the first 128 codes matching ASCII.</p>`,
-        tip:'Mention the number of characters and compatibility with ASCII.' }
+        tip:'Mention the number of characters and compatibility with ASCII.' },
+{ title:'Parity and majority voting', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>(a) Even parity is used, with the parity bit as the most significant bit. Which of these received bytes contains an error? <code>01101100</code>, <code>11000111</code>. [2]</p>
+        <p>(b) With majority voting, each bit is sent three times. Decode <code>110 001 111 010</code>. [2]</p>`,
+        a:`<p><b>(a)</b> <code>01101100</code> has four 1s (even): accepted. <code>11000111</code> has five 1s (odd): an error has occurred.</p>
+        <p><b>(b)</b> Take the majority in each group: 110 → 1, 001 → 0, 111 → 1, 010 → 0. Data: <code>1010</code>.</p>
+        <p>Parity only detects an odd number of flipped bits; majority voting can also <b>correct</b> a single flipped bit in each group, but triples the amount of data sent.</p>`,
+        tip:'Count the 1s including the parity bit itself. Two flipped bits keep the parity correct, so the error goes unnoticed.' }
     ], // end examples
   });
 })();

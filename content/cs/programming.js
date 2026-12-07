@@ -141,7 +141,26 @@
         a:`<ul><li>The subroutine is self-contained, so it can be tested on its own and reused in other programs.</li>
         <li>Local variables can’t be changed accidentally by other parts of the program (fewer side effects / bugs), and the same names can be reused elsewhere.</li>
         <li>Memory for local variables is freed when the subroutine ends.</li></ul>`,
-        tip:'Each point should be a distinct reason — “easier to debug” three ways gets one mark.' }
+        tip:'Each point should be a distinct reason — “easier to debug” three ways gets one mark.' },
+{ title:'Exception handling', marks:4, source:'In the style of AQA 7517/1 (C#)',
+        q:`<p>Write C# code that asks the user for a whole number and keeps asking until a valid integer is entered, using exception handling.</p>`,
+        a:`<pre class="code"><code>int number = 0;
+bool valid = false;
+while (!valid)
+{
+    Console.Write("Enter a whole number: ");
+    try
+    {
+        number = int.Parse(Console.ReadLine());
+        valid = true;
+    }
+    catch (FormatException)
+    {
+        Console.WriteLine("That is not a whole number. Try again.");
+    }
+}</code></pre>
+        <p>If <code>int.Parse</code> fails, it throws an exception. The program jumps to the <code>catch</code> block instead of crashing, and the loop asks again.</p>`,
+        tip:'The try block holds the code that might fail; the catch block says what to do instead. <code>int.TryParse</code> also works, but the question asks for exception handling.' }
     ], // end examples
   });
 })();

@@ -108,7 +108,12 @@
       { title:'Graph representations', marks:3, source:'In the style of AQA 7517/1',
         q:`<p>Explain when an adjacency list is a better choice than an adjacency matrix.</p>`,
         a:`<p>When the graph is <b>sparse</b> (few edges): a list stores only the edges that exist, saving memory, whereas a matrix always stores $n^2$ entries. A matrix is better when the graph is dense, or when you often need to test quickly whether a particular edge exists.</p>`,
-        tip:'Always link the choice to how many edges there are and what operations you need.' }
+        tip:'Always link the choice to how many edges there are and what operations you need.' },
+{ title:'Breadth-first and depth-first traversal', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A graph is stored as an adjacency list: A: B, C &nbsp;·&nbsp; B: A, D &nbsp;·&nbsp; C: A, D, E &nbsp;·&nbsp; D: B, C &nbsp;·&nbsp; E: C. Starting at A and visiting neighbours in the order listed, give the order nodes are visited in (a) a breadth-first traversal [2] (b) a depth-first traversal. [2]</p>`,
+        a:`<p><b>(a)</b> Breadth-first (uses a <b>queue</b>): visit all of A’s neighbours first, then theirs. <b>A, B, C, D, E</b>.</p>
+        <p><b>(b)</b> Depth-first (uses a <b>stack</b> or recursion): go as deep as possible before backtracking. A → B → D → C → E: <b>A, B, D, C, E</b>.</p>`,
+        tip:'Breadth-first finds the shortest path in an unweighted graph. Depth-first is used for things like navigating a maze.' }
     ], // end examples
   });
 })();

@@ -86,7 +86,14 @@
       { title:'The Halting problem', marks:2, source:'In the style of AQA 7517/1',
         q:`<p>Describe the Halting problem and explain its significance.</p>`,
         a:`<p>The problem of deciding, for <b>any</b> program and its input, whether the program will eventually halt — without running it. It has been proved that no algorithm can solve it, showing that some problems are <b>non-computable</b>: there are limits to what computers can do.</p>`,
-        tip:'“Without running it” and “any program/input” are the key words.' }
+        tip:'“Without running it” and “any program/input” are the key words.' },
+{ title:'Binary search vs linear search', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A sorted list holds 1 000 000 items.</p>
+        <p>(a) What is the greatest number of comparisons needed by a linear search, and by a binary search? [2]</p>
+        <p>(b) State the time complexity of each, and explain why binary search needs a sorted list. [2]</p>`,
+        a:`<p><b>(a)</b> Linear search: up to 1 000 000 comparisons. Binary search halves the list each time: $2^{20} = 1\\,048\\,576 \\ge 1\\,000\\,000$, so at most 20 comparisons.</p>
+        <p><b>(b)</b> Linear $O(n)$; binary $O(\\log n)$. Binary search decides which half to throw away by comparing with the middle item, which only works if items are in order.</p>`,
+        tip:'For binary search, find the smallest power of 2 that is at least $n$: that power is the worst-case number of comparisons.' }
     ], // end examples
   });
 })();

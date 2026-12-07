@@ -108,7 +108,28 @@ first:
     STR R0, 102
 end:
     HALT</code></pre>`,
-        tip:'CMP sets flags; the branch reads them. Don’t forget the unconditional B to skip the other branch.' }
+        tip:'CMP sets flags; the branch reads them. Don’t forget the unconditional B to skip the other branch.' },
+{ title:'Trace an assembly loop', marks:5, source:'In the style of AQA 7517/2 (assembly language)',
+        q:`<p>Memory address 100 holds the value 13. Trace the program, and state what it calculates.</p>
+        <pre class="code"><code>      LDR R0, 100
+      MOV R1, #0
+loop: CMP R0, #3
+      BLT done
+      SUB R0, R0, #3
+      ADD R1, R1, #1
+      B loop
+done: STR R1, 101
+      STR R0, 102
+      HALT</code></pre>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>R0</th><th>R1</th><th>R0 &lt; 3?</th></tr>
+        <tr><td>13</td><td>0</td><td>no</td></tr>
+        <tr><td>10</td><td>1</td><td>no</td></tr>
+        <tr><td>7</td><td>2</td><td>no</td></tr>
+        <tr><td>4</td><td>3</td><td>no</td></tr>
+        <tr><td>1</td><td>4</td><td>yes → done</td></tr></table></div>
+        <p>Address 101 gets 4 and address 102 gets 1.</p>
+        <p>It divides the number at address 100 by 3 using repeated subtraction: the <b>quotient</b> goes to 101 and the <b>remainder</b> to 102 (13 = 4 × 3 + 1).</p>`,
+        tip:'CMP only sets the flags; the branch on the next line decides whether to jump. Write a new row in your trace table every time a register changes.' }
     ], // end examples
   });
 })();

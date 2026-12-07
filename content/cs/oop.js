@@ -137,7 +137,32 @@
       { title:'Association: aggregation vs composition', marks:2, source:'In the style of AQA 7517/1',
         q:`<p>A <code>Car</code> has an <code>Engine</code> that is destroyed with it, and belongs to a <code>Garage</code> that still exists if the car is scrapped. Name each relationship.</p>`,
         a:`<p>Car–Engine: <b>composition</b> (the part can’t exist without the whole). Garage–Car: <b>aggregation</b> (the car exists independently).</p>`,
-        tip:'In class diagrams, composition = filled diamond, aggregation = hollow diamond, inheritance = hollow triangle arrow.' }
+        tip:'In class diagrams, composition = filled diamond, aggregation = hollow diamond, inheritance = hollow triangle arrow.' },
+{ title:'Write an encapsulated class', marks:5, source:'In the style of AQA 7517/1 (C#)',
+        q:`<p>Write a C# class <code>BankAccount</code> with a private balance, a constructor that sets an opening balance, a <code>Deposit</code> method that rejects amounts of 0 or less, and a <code>GetBalance</code> method. Explain why the balance is private.</p>`,
+        a:`<pre class="code"><code>class BankAccount
+{
+    private double balance;
+
+    public BankAccount(double openingBalance)
+    {
+        balance = openingBalance;
+    }
+
+    public bool Deposit(double amount)
+    {
+        if (amount &lt;= 0) return false;
+        balance = balance + amount;
+        return true;
+    }
+
+    public double GetBalance()
+    {
+        return balance;
+    }
+}</code></pre>
+        <p>The balance is private (<b>encapsulation</b>, information hiding), so code outside the class can only change it through the public methods. These check that each change is valid, e.g. no negative deposits.</p>`,
+        tip:'Marks go for: private field, a constructor with the class’s name and no return type, validation in the method, and a public getter.' }
     ], // end examples
   });
 })();

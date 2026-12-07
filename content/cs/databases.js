@@ -93,7 +93,16 @@ FROM Film, Showing
 WHERE Film.FilmID = Showing.FilmID
   AND Showing.ShowDate = '2027-03-29'
 ORDER BY Showing.Screen;</code></pre>`,
-        tip:'The join condition (matching keys) is a mark on its own. Also know INSERT, UPDATE, DELETE and CREATE TABLE.' }
+        tip:'The join condition (matching keys) is a mark on its own. Also know INSERT, UPDATE, DELETE and CREATE TABLE.' },
+{ title:'Concurrent access', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>Two booking clerks use a client–server database at the same time, and both try to sell the last seat on a flight. Explain the problem that could occur, and describe <b>two</b> methods the database could use to prevent it.</p>`,
+        a:`<p><b>Problem</b>: both clerks read the record showing 1 seat free. Both sell it and write back, so one update is lost and the seat is sold twice (a <b>lost update</b>).</p>
+        <p>Methods (any two):</p>
+        <ul><li><b>Record locks</b>: the first clerk’s transaction locks the record; the second must wait until it is released.</li>
+        <li><b>Serialisation</b>: transactions are run so that the outcome is the same as running them one after another.</li>
+        <li><b>Timestamp ordering</b>: each transaction gets a timestamp; a transaction that would overwrite data used by a later one is rejected and restarted.</li>
+        <li><b>Commitment ordering</b>: transactions are ordered by their dependencies so that they commit in a safe order.</li></ul>`,
+        tip:'Describe the problem as a sequence of reads and writes, then explain how each method breaks that sequence.' }
     ], // end examples
   });
 })();

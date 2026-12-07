@@ -100,7 +100,17 @@
         q:`<p>Using 8-bit two’s complement, calculate 35 − 77 by addition, showing your working.</p>`,
         a:`<p>35 = 0010 0011. 77 = 0100 1101 → flip 1011 0010, add 1 → −77 = 1011 0011.</p>
         <p>0010 0011 + 1011 0011 = 1101 0110 = −128 + 64 + 16 + 4 + 2 = −42 ✓</p>`,
-        tip:'Ignore any carry out of the 8th bit.' }
+        tip:'Ignore any carry out of the 8th bit.' },
+{ title:'Fixed point and rounding errors', marks:5, source:'In the style of AQA 7517/2',
+        q:`<p>An unsigned 8-bit fixed point format has 4 bits before the binary point and 4 after.</p>
+        <p>(a) Convert <code>0110.1010</code> to denary. [1]</p>
+        <p>(b) Represent 0.1 as closely as possible in this format, and calculate the absolute and relative errors. [3]</p>
+        <p>(c) State the largest number this format can represent. [1]</p>`,
+        a:`<p><b>(a)</b> $4 + 2 + \\tfrac12 + \\tfrac18 = 6.625$.</p>
+        <p><b>(b)</b> The fraction bits are worth $\\tfrac12, \\tfrac14, \\tfrac18, \\tfrac1{16}$. The nearest value to 0.1 is <code>0000.0010</code> = 0.125 (0.0625 is further away).</p>
+        <p>Absolute error $= 0.125 - 0.1 = 0.025$. Relative error $= \\dfrac{0.025}{0.1} = 0.25$ (25%).</p>
+        <p><b>(c)</b> <code>1111.1111</code> $= 15.9375$.</p>`,
+        tip:'Relative error = absolute error ÷ the value you meant to store. Small numbers suffer the biggest relative errors in fixed point.' }
     ], // end examples
   });
 })();

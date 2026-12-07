@@ -102,7 +102,14 @@
         q:`<p><code>f [] = 0</code> and <code>f (x:xs) = x + 2 * f xs</code>. Show each call when <code>f [3, 1, 2]</code> is evaluated, and its result.</p>`,
         a:`<p>f [3,1,2] = 3 + 2·f [1,2]; f [1,2] = 1 + 2·f [2]; f [2] = 2 + 2·f [] ; f [] = 0.</p>
         <p>Back up: f [2] = 2; f [1,2] = 1 + 4 = 5; f [3,1,2] = 3 + 10 = <b>13</b>.</p>`,
-        tip:'head = first element, tail = the rest of the list. Functions have no side effects, which makes them easy to run in parallel.' }
+        tip:'head = first element, tail = the rest of the list. Functions have no side effects, which makes them easy to run in parallel.' },
+{ title:'Composition and partial application', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p><code>f x = x + 1</code>, <code>g x = 2 * x</code>, and <code>add :: Integer -&gt; Integer -&gt; Integer</code> with <code>add a b = a + b</code>.</p>
+        <p>(a) Evaluate <code>(f . g) 5</code> and <code>(g . f) 5</code>. [2]</p>
+        <p>(b) State the type of <code>add 3</code>, and what it does. [2]</p>`,
+        a:`<p><b>(a)</b> <code>(f . g) 5 = f (g 5) = f 10 = 11</code>. <code>(g . f) 5 = g (f 5) = g 6 = 12</code>. The order matters: the right-hand function is applied first.</p>
+        <p><b>(b)</b> <code>add 3 :: Integer -&gt; Integer</code>. This is <b>partial application</b>: fixing the first argument gives a new function that adds 3 to whatever it is given.</p>`,
+        tip:'Read <code>f . g</code> as "f after g". Every function really takes one argument, so <code>a -&gt; b -&gt; c</code> means <code>a -&gt; (b -&gt; c)</code>.' }
     ], // end examples
   });
 })();

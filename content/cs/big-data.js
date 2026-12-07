@@ -55,7 +55,13 @@
       { title:'Fact-based model', marks:2, source:'In the style of AQA 7517/2 (2023 Q8)',
         q:`<p>Represent this as a graph schema: “Delicious Snacks makes chocolate biscuits and cake bars, and has 75 employees.”</p>`,
         a:`<p>Nodes: <i>Company</i> {name: Delicious Snacks, employees: 75}; <i>Product</i> {name: chocolate biscuits}; <i>Product</i> {name: cake bars}. Edges labelled <b>MAKES</b> from the company to each product.</p>`,
-        tip:'Nodes = entities (with properties), edges = relationships (labelled).' }
+        tip:'Nodes = entities (with properties), edges = relationships (labelled).' },
+{ title:'Why functional programming suits Big Data', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>Explain why functional programming is often used to process Big Data across many machines.</p>`,
+        a:`<ul><li>Big Data is too large for one machine, so processing is split across many processors working in parallel (distributed processing).</li>
+        <li>Functional programs have no side effects: functions don’t change shared state, and data is immutable.</li>
+        <li>So pieces of work can run in any order, or at the same time on different machines, and still give the same result. This makes it easier to write correct parallel code (e.g. using map and reduce, fold).</li></ul>`,
+        tip:'The key words are immutable data, no side effects, and higher-order functions. Link each one to running in parallel.' }
     ], // end examples
   });
 })();

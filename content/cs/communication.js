@@ -67,7 +67,16 @@
       { title:'Wi-Fi: CSMA/CA', marks:3, source:'In the style of AQA 7517/2',
         q:`<p>Describe how CSMA/CA with RTS/CTS avoids collisions on a wireless network.</p>`,
         a:`<p>A station listens; if the channel is busy it waits a random back-off time. When idle it sends <b>Request to Send</b>; the access point replies <b>Clear to Send</b> (other stations hear this and wait). The station transmits, and the receiver sends an acknowledgement; no ACK → retransmit.</p>`,
-        tip:'RTS/CTS solves the “hidden node” problem.' }
+        tip:'RTS/CTS solves the “hidden node” problem.' },
+{ title:'Asynchronous transmission overhead', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>A message of 100 ASCII characters is sent by asynchronous serial transmission. Each character uses 7 data bits, 1 parity bit, 1 start bit and 1 stop bit. The bit rate is 2400 bps.</p>
+        <p>(a) Calculate the time taken to send the message. [2]</p>
+        <p>(b) What percentage of the bits sent are not data? [1]</p>
+        <p>(c) Explain the purpose of the start bit. [1]</p>`,
+        a:`<p><b>(a)</b> 10 bits per character × 100 = 1000 bits. Time $= \\dfrac{1000}{2400} = 0.42\\text{ s}$.</p>
+        <p><b>(b)</b> 3 of every 10 bits are extra: 30%.</p>
+        <p><b>(c)</b> It tells the receiver a character is about to arrive, so it can start its clock and sample the following bits in time with the sender.</p>`,
+        tip:'Asynchronous = no shared clock. The start bit synchronises the receiver for each character; the stop bit gives a gap before the next one.' }
     ], // end examples
   });
 })();

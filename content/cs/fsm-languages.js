@@ -84,7 +84,16 @@
         q:`<p>Given <code>&lt;digit&gt; ::= 0|1|2|3|4|5|6|7|8|9</code> and <code>&lt;integer&gt; ::= &lt;digit&gt; | &lt;digit&gt;&lt;integer&gt;</code>, write a rule for <code>&lt;signed&gt;</code> that allows an optional + or − before an integer. (b) Explain why BNF can describe a language of balanced (nested) brackets but a regular expression cannot.</p>`,
         a:`<p><b>(a)</b> <code>&lt;signed&gt; ::= &lt;integer&gt; | +&lt;integer&gt; | -&lt;integer&gt;</code></p>
         <p><b>(b)</b> BNF rules can be <b>recursive</b> in a way that needs memory (a stack) to match nested brackets; regular expressions describe only regular languages, which an FSM (with no memory beyond its state) can recognise.</p>`,
-        tip:'Recursion in a BNF rule is what lets it describe things of unlimited length or nesting.' }
+        tip:'Recursion in a BNF rule is what lets it describe things of unlimited length or nesting.' },
+{ title:'Design an FSM', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>Design a finite state machine that accepts binary strings containing an <b>even</b> number of 1s (including none). Give its state transition table and say which state is the accepting state.</p>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>Current state</th><th>Input</th><th>Next state</th></tr>
+        <tr><td>S0 (even)</td><td>0</td><td>S0</td></tr>
+        <tr><td>S0 (even)</td><td>1</td><td>S1</td></tr>
+        <tr><td>S1 (odd)</td><td>0</td><td>S1</td></tr>
+        <tr><td>S1 (odd)</td><td>1</td><td>S0</td></tr></table></div>
+        <p>S0 is both the start state and the only accepting state. E.g. 1011: S0 → S1 → S1 → S0 → S1, ends in S1, so rejected (three 1s).</p>`,
+        tip:'Give each state a meaning ("even so far", "odd so far"). Then the transitions almost write themselves.' }
     ], // end examples
   });
 })();

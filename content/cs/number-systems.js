@@ -65,7 +65,13 @@
       { title:'Sets of numbers', marks:2, source:'In the style of AQA 7517/2',
         q:`<p>State the smallest set ($\\mathbb N$, $\\mathbb Z$, $\\mathbb Q$, $\\mathbb R$) each belongs to: −7, 0.75, $\\sqrt2$, 12.</p>`,
         a:`<p>−7 ∈ $\\mathbb Z$; 0.75 ∈ $\\mathbb Q$ (= 3/4); $\\sqrt2$ ∈ $\\mathbb R$ (irrational); 12 ∈ $\\mathbb N$.</p>`,
-        tip:'Natural numbers start at 0 in the AQA spec. Ordinal numbers describe position; real numbers are used for measurement.' }
+        tip:'Natural numbers start at 0 in the AQA spec. Ordinal numbers describe position; real numbers are used for measurement.' },
+{ title:'Hex, binary and binary prefixes', marks:4, source:'In the style of AQA 7517/2',
+        q:`<p>(a) Convert <code>3C</code> (hexadecimal) to binary and to denary. [2]</p>
+        <p>(b) How many bytes are in 2 KiB, and in 2 kB? [2]</p>`,
+        a:`<p><b>(a)</b> 3 = <code>0011</code>, C = <code>1100</code>, so <code>00111100</code>. Denary $3 \\times 16 + 12 = 60$.</p>
+        <p><b>(b)</b> 2 KiB (kibibytes) $= 2 \\times 2^{10} = 2048$ bytes. 2 kB (kilobytes) $= 2 \\times 10^3 = 2000$ bytes.</p>`,
+        tip:'Each hex digit is exactly four bits. Binary prefixes (Ki, Mi, Gi) are powers of $2^{10}$; decimal prefixes (k, M, G) are powers of $10^3$.' }
     ], // end examples
   });
 })();
