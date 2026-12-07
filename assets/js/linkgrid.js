@@ -16,7 +16,7 @@
       <marker id="${id}a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c8790"/></marker>
       <marker id="${id}s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
       </defs><g></g></svg>`;
-    const svg = el.querySelector('svg'), g = svg.querySelector('g');
+    const svg = el.querySelector(':scope > svg.lg-svg'), g = svg.querySelector(':scope > g');
     const strongCol = getComputedStyle(document.body).getPropertyValue('--accent').trim() || '#2f5d62';
     svg.querySelector(`#${id}s path`).setAttribute('fill', strongCol);
 
@@ -35,6 +35,7 @@
         if (lk.fromSide) ca = side(ra, lk.fromSide);
         if (lk.toSide) cb = side(rb, lk.toSide);
         const dx=cb.x-ca.x, dy=cb.y-ca.y;
+        if (Math.hypot(dx,dy)<2 || !ra.w || !rb.w) return;
         // control point for a bend (pixels, perpendicular)
         const len=Math.hypot(dx,dy)||1, bend=lk.bend||0;
         const c={x:(ca.x+cb.x)/2 - dy/len*bend, y:(ca.y+cb.y)/2 + dx/len*bend};

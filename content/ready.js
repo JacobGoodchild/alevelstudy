@@ -2,4 +2,7 @@
 window.ATLAS_VERSION = '1';
 window.ATLAS_READY = [
   'physics/electric-fields',
+  'physics/gravitational-fields',
+  'physics/stars',
+  'physics/orbits',
 ];

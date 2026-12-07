@@ -111,7 +111,7 @@
       return;
     }
     app.innerHTML = head + `<p class="loading">Loading…</p>`;
-    load(s.id+'/'+t.id).then(d=>{ renderTopic(s,t,d,head); }).catch(()=>{
+    load(s.id+'/'+t.id).then(d=>{ renderTopic(s,t,d,head); }).catch((e)=>{ console.error(e);
       app.innerHTML = head + `<div class="section">Couldn’t load this page.</div>`;
     });
   }
