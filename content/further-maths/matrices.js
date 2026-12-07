@@ -64,5 +64,17 @@
       { term:'Line of invariant points', def:'A line in which every point is itself an invariant point.' },
     ],
     defsHint:'Not formal spec definitions — but you need to use these terms precisely.',
+    examples:[
+{ title:'Do these transformations commute?', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q6)',
+        q:`<p>$\\mathbf{M} = \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$, $\\mathbf{N} = \\begin{pmatrix}3&0\\\\0&1\\end{pmatrix}$. (a) Describe each transformation. [2] (b) Determine whether $\\mathbf{MN} = \\mathbf{NM}$, and say what this means geometrically. [4]</p>`,
+        a:`<p><b>(a)</b> $\\mathbf M$: reflection in $y = x$. $\\mathbf N$: stretch parallel to the $x$-axis, scale factor 3.</p>
+        <p><b>(b)</b> $\\mathbf{MN} = \\begin{pmatrix}0&1\\\\3&0\\end{pmatrix}$, $\\mathbf{NM} = \\begin{pmatrix}0&3\\\\1&0\\end{pmatrix}$. Not equal, so they don’t commute: doing the stretch then the reflection gives a different result from the reflection then the stretch.</p>`,
+        tip:'$\\mathbf{MN}$ means “do $\\mathbf N$ first, then $\\mathbf M$”.' },
+      { title:'Three planes', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q14)',
+        q:`<p>Three planes: $x + 2y - z = 1$, $2x - y + 3z = 2$, $3x + y + 2z = k$. (a) Show that they do not meet at a unique point. (b) Find $k$ for which they form a sheaf, and describe the arrangement for other $k$.</p>`,
+        a:`<p><b>(a)</b> $\\det\\begin{pmatrix}1&2&-1\\\\2&-1&3\\\\3&1&2\\end{pmatrix} = 1(-2-3) - 2(4-9) + (-1)(2+3) = -5 + 10 - 5 = 0$. Singular, so no unique point.</p>
+        <p><b>(b)</b> Row 3 = row 1 + row 2 on the left-hand side. Consistent only if $k = 1 + 2 = 3$: then the planes meet in a common line (a <b>sheaf</b>). For $k \\ne 3$: no common point, and no two planes are parallel, so they form a <b>triangular prism</b>.</p>`,
+        tip:'Zero determinant → look for a relationship between the rows, then check whether the right-hand sides obey it.' }
+    ], // end examples
   });
 })();

@@ -52,6 +52,17 @@
       { term:'Skew lines', def:'Lines in 3-D that are not parallel and do not intersect.' },
       { term:'Normal to a plane', def:'A vector perpendicular to every line in the plane.' },
     ],
-    defsHint:'Terms to use accurately.'
+    defsHint:'Terms to use accurately.',
+    examples:[
+{ title:'Angle between a line and a plane', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q2)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the angle between the line with direction $\\mathbf i + 2\\mathbf j + 2\\mathbf k$ and the plane $2x - y + 2z = 7$.</p>`,
+        a:`<p>Normal $\\mathbf n = (2, -1, 2)$. $\\mathbf d\\cdot\\mathbf n = 2 - 2 + 4 = 4$; $|\\mathbf d| = 3$, $|\\mathbf n| = 3$.</p>
+        <p>Angle between line and normal: $\\cos\\phi = \\tfrac49 \\Rightarrow \\phi = 63.6^\\circ$. Angle with the plane $= 90^\\circ - 63.6^\\circ = 26.4^\\circ$ (equivalently $\\sin\\theta = \\tfrac49$).</p>`,
+        tip:'The dot product with the normal gives the angle to the <b>normal</b> — subtract from 90°.' },
+      { title:'Distance from a point to a plane', marks:3, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Find the distance from $(1, 2, 3)$ to the plane $2x - y + 2z = 10$.</p>`,
+        a:`<p>$\\dfrac{|2(1) - 2 + 2(3) - 10|}{\\sqrt{4 + 1 + 4}} = \\dfrac{|-4|}{3} = \\dfrac43$.</p>`,
+        tip:'This formula is in the MEI formula book — but make sure the plane is written as $ax + by + cz = d$ first.' }
+    ], // end examples
   });
 })();

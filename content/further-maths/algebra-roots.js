@@ -42,6 +42,20 @@
         <div class="mini"><h3>Divide by $a$</h3><p>Every relation has $a$ on the bottom — easy to forget when $a \\ne 1$.</p></div>
         <div class="mini"><h3>Complex roots</h3><p>For a real cubic with root $2 + \\text{i}$, $2 - \\text{i}$ is also a root; use $\\sum\\alpha$ or the product to find the third.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Symmetric functions of roots', marks:6, source:'In the style of OCR MEI Further Maths Y420 Core Pure',
+        q:`<p>The cubic $2x^3 - 3x^2 + 5x - 1 = 0$ has roots $\\alpha, \\beta, \\gamma$. (a) Find $\\alpha^2 + \\beta^2 + \\gamma^2$ and explain what it tells you about the roots. [3] (b) Find a cubic with integer coefficients whose roots are $2\\alpha, 2\\beta, 2\\gamma$. [3]</p>`,
+        a:`<p><b>(a)</b> $\\sum\\alpha = \\tfrac32$, $\\sum\\alpha\\beta = \\tfrac52$. $\\sum\\alpha^2 = (\\sum\\alpha)^2 - 2\\sum\\alpha\\beta = \\tfrac94 - 5 = -\\tfrac{11}4$.</p>
+        <p>A sum of squares of real numbers can’t be negative, so the roots are <b>not all real</b> (one real root and a complex-conjugate pair).</p>
+        <p><b>(b)</b> Substitute $x = \\tfrac u2$: $2\\cdot\\tfrac{u^3}8 - 3\\cdot\\tfrac{u^2}4 + \\tfrac{5u}2 - 1 = 0$. Multiply by 4: $u^3 - 3u^2 + 10u - 4 = 0$.</p>`,
+        tip:'Substitution ($x = u/2$) is quicker and safer than finding all three new symmetric functions.' },
+      { title:'Roots in a given pattern', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q10)',
+        q:`<p>The equation $x^3 - 9x^2 + 23x + c = 0$ has roots $\\alpha - d,\\ \\alpha,\\ \\alpha + d$ (an arithmetic progression). Find the roots and $c$.</p>`,
+        a:`<p>Sum: $3\\alpha = 9 \\Rightarrow \\alpha = 3$.</p>
+        <p>Pairs: $(3-d)3 + (3-d)(3+d) + 3(3+d) = 23 \\Rightarrow 9 - 3d + 9 - d^2 + 9 + 3d = 23 \\Rightarrow d^2 = 4$, $d = 2$.</p>
+        <p>Roots 1, 3, 5. Product $= 15 = -c \\Rightarrow c = -15$.</p>`,
+        tip:'For $ax^3 + bx^2 + cx + d$: $\\sum\\alpha = -b/a$, $\\sum\\alpha\\beta = c/a$, $\\alpha\\beta\\gamma = -d/a$. Watch the alternating signs.' }
+    ], // end examples
   });
 })();

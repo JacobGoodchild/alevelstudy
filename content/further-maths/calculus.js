@@ -56,6 +56,22 @@
         <div class="mini"><h3>Irreducible quadratic factor</h3><p>$$\\frac{f(x)}{(x+a)(x^2+b)} = \\frac{A}{x+a} + \\frac{Bx + C}{x^2+b}$$ ($b > 0$). Then $\\dfrac{Bx}{x^2+b}$ integrates to a log and $\\dfrac{C}{x^2+b}$ to an arctan.</p></div>
         <div class="mini"><h3>Volume about the $y$-axis</h3><p>Rearrange to get $x^2$ in terms of $y$, and use $y$-limits.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Volume of revolution', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>The region between $y = \\sqrt x$, the $x$-axis and $x = 4$ is rotated through $2\\pi$ about the $x$-axis. Find the exact volume.</p>`,
+        a:`<p>$V = \\pi\\displaystyle\\int_0^4 y^2\\,dx = \\pi\\int_0^4 x\\,dx = \\pi\\left[\\tfrac{x^2}{2}\\right]_0^4 = 8\\pi$.</p>`,
+        tip:'Rotate about the $y$-axis → $\\pi\\int x^2\\,dy$ instead.' },
+      { title:'Inverse trig integrals', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q15)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the exact values of (a) $\\displaystyle\\int_0^{3/2}\\frac{dx}{\\sqrt{9 - x^2}}$ (b) $\\displaystyle\\int_0^2\\frac{dx}{x^2+4}$.</p>`,
+        a:`<p><b>(a)</b> $\\left[\\arcsin\\tfrac x3\\right]_0^{3/2} = \\arcsin\\tfrac12 = \\dfrac\\pi6$.</p>
+        <p><b>(b)</b> $\\left[\\tfrac12\\arctan\\tfrac x2\\right]_0^2 = \\tfrac12\\cdot\\tfrac\\pi4 = \\dfrac\\pi8$.</p>`,
+        tip:'Both standard forms are in the formula book: $\\int\\frac{1}{\\sqrt{a^2 - x^2}} = \\arcsin\\frac xa$, $\\int\\frac1{a^2 + x^2} = \\frac1a\\arctan\\frac xa$.' },
+      { title:'Maclaurin series', marks:4, source:'In the style of OCR MEI Further Maths Y420 (2023 Q4)',
+        q:`<p>Using standard series, find the series for $e^x\\ln(1 + x)$ up to the term in $x^3$.</p>`,
+        a:`<p>$\\left(1 + x + \\tfrac{x^2}2 + \\dots\\right)\\left(x - \\tfrac{x^2}2 + \\tfrac{x^3}3 - \\dots\\right)$</p>
+        <p>$= x + \\left(-\\tfrac12 + 1\\right)x^2 + \\left(\\tfrac13 - \\tfrac12 + \\tfrac12\\right)x^3 + \\dots = x + \\tfrac12x^2 + \\tfrac13x^3 + \\dots$</p>`,
+        tip:'Collect each power carefully — list every pair of terms whose powers add to 3.' }
+    ], // end examples
   });
 })();

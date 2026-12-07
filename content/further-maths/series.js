@@ -50,6 +50,18 @@
         <div class="mini"><h3>2 · List</h3><p>$r=1$: $1 - \\tfrac13$<br>$r=2$: $\\tfrac12 - \\tfrac14$<br>$r=3$: $\\tfrac13 - \\tfrac15$<br>…<br>$r=n-1$: $\\tfrac1{n-1} - \\tfrac1{n+1}$<br>$r=n$: $\\tfrac1n - \\tfrac1{n+2}$</p></div>
         <div class="mini"><h3>3 · Survivors</h3><p>$1 + \\tfrac12 - \\tfrac1{n+1} - \\tfrac1{n+2}$. Gap of 2 in the denominators ⇒ two survive at each end.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Method of differences', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q3)',
+        q:`<p>(a) Express $\\dfrac{1}{r(r+1)}$ in partial fractions. (b) Hence find $\\displaystyle\\sum_{r=1}^{n}\\frac1{r(r+1)}$, and deduce the sum to infinity.</p>`,
+        a:`<p><b>(a)</b> $\\dfrac1{r(r+1)} = \\dfrac1r - \\dfrac1{r+1}$.</p>
+        <p><b>(b)</b> Write out terms: $\\left(1 - \\tfrac12\\right) + \\left(\\tfrac12 - \\tfrac13\\right) + \\dots + \\left(\\tfrac1n - \\tfrac1{n+1}\\right)$. Everything cancels except $1 - \\dfrac1{n+1} = \\dfrac{n}{n+1}$.</p>
+        <p>As $n \\to \\infty$, $\\dfrac{n}{n+1} \\to 1$: sum to infinity $= 1$.</p>`,
+        tip:'Write at least the first three and last two lines so the cancelling is visible to the examiner.' },
+      { title:'Using standard sums', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Show that $\\displaystyle\\sum_{r=1}^{n}r(r+2) = \\tfrac16n(n+1)(2n+7)$.</p>`,
+        a:`<p>$\\sum r^2 + 2\\sum r = \\tfrac16n(n+1)(2n+1) + n(n+1) = \\tfrac16n(n+1)[(2n+1) + 6] = \\tfrac16n(n+1)(2n+7)$ ✓</p>`,
+        tip:'Factor out $\\tfrac16n(n+1)$ early — it avoids expanding a cubic.' }
+    ], // end examples
   });
 })();

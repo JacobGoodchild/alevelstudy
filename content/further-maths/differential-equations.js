@@ -60,6 +60,20 @@
         <div class="mini"><h3>Predator–prey style</h3><p>$\\dot x = 2x - y$, $\\dot y = x$. Differentiate the first: $\\ddot x = 2\\dot x - \\dot y = 2\\dot x - x$. So $\\ddot x - 2\\dot x + x = 0$: $\\lambda = 1$ repeated, $x = (A+Bt)e^t$. Then $y = 2x - \\dot x$.</p></div>
         <div class="mini"><h3>Modelling language</h3><p>“Rate of change of $P$ is proportional to $P$”: $\\frac{\\text{d}P}{\\text{d}t} = kP$. Velocity $v = \\dot x$, acceleration $a = \\dot v = \\ddot x = v\\frac{\\text{d}v}{\\text{d}x}$.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Integrating factor', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q11)',
+        q:`<p>Solve $\\dfrac{dy}{dx} + \\dfrac{2y}{x} = x$ for $x > 0$, given $y = 1$ when $x = 1$.</p>`,
+        a:`<p>Integrating factor $= e^{\\int 2/x\\,dx} = e^{2\\ln x} = x^2$.</p>
+        <p>$\\dfrac{d}{dx}(x^2y) = x^3 \\Rightarrow x^2y = \\tfrac14x^4 + c$. At $(1, 1)$: $c = \\tfrac34$.</p>
+        <p>$y = \\dfrac{x^2}{4} + \\dfrac{3}{4x^2}$.</p>`,
+        tip:'Check the left side really is $\\frac{d}{dx}(\\text{IF}\\times y)$ before integrating.' },
+      { title:'Second order with a particular integral', marks:7, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Find the general solution of $\\dfrac{d^2y}{dx^2} - 3\\dfrac{dy}{dx} + 2y = 4x$.</p>`,
+        a:`<p>Auxiliary: $m^2 - 3m + 2 = 0 \\Rightarrow m = 1, 2$. CF: $Ae^x + Be^{2x}$.</p>
+        <p>PI: try $y = px + q$: $0 - 3p + 2(px + q) = 4x \\Rightarrow 2p = 4$, $2q - 3p = 0 \\Rightarrow p = 2$, $q = 3$.</p>
+        <p>$y = Ae^x + Be^{2x} + 2x + 3$.</p>`,
+        tip:'GS = CF + PI. Complex auxiliary roots $p \\pm qi$ give $e^{px}(A\\cos qx + B\\sin qx)$ — e.g. $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 13y = 0$ gives $e^{-2x}(A\\cos3x + B\\sin3x)$.' }
+    ], // end examples
   });
 })();

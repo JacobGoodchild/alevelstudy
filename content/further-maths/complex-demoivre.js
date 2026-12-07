@@ -101,6 +101,19 @@
         <div class="mini"><h3>Sum a series like $\\sum\\cos r\\theta$</h3><ul><li>Write $C+\\text{i}S$ as a sum of $e^{\\text{i}r\\theta}$.</li><li>Use the geometric series or binomial formula.</li><li>Make it real: factor out a half-angle, e.g. $1+e^{\\text{i}\\theta}=e^{\\text{i}\\theta/2}\\cdot2\\cos\\frac\\theta2$.</li><li>Take the real part.</li></ul></div>
         <div class="mini"><h3>Why the $n$th roots sum to 0</h3><p>They’re the roots of $z^n - 1 = 0$, which has no $z^{n-1}$ term, so the sum of roots $= 0$. Or: they’re a geometric series $\\frac{1-\\omega^n}{1-\\omega}=0$ since $\\omega^n=1$.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Roots of a complex number', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q5)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Solve $z^3 = 8i$, giving the roots in the form $re^{i\\theta}$ with $-\\pi < \\theta \\le \\pi$, and show them on an Argand diagram.</p>`,
+        a:`<p>$8i = 8e^{i(\\pi/2 + 2k\\pi)}$. So $z = 2e^{i(\\pi/6 + 2k\\pi/3)}$.</p>
+        <p>$k = 0$: $2e^{i\\pi/6}$; $k = 1$: $2e^{i5\\pi/6}$; $k = -1$: $2e^{-i\\pi/2}$ ($= -2i$).</p>
+        <p>Diagram: three points on a circle of radius 2, equally spaced at $\\tfrac{2\\pi}{3}$ — the vertices of an equilateral triangle.</p>`,
+        tip:'Add $2k\\pi$ before dividing. $n$th roots are always equally spaced by $2\\pi/n$.' },
+      { title:'Multiple-angle identity', marks:6, source:'In the style of OCR MEI Further Maths Y420 (2023 Q12)',
+        q:`<p>Use de Moivre’s theorem to show that $\\cos3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$.</p>`,
+        a:`<p>$\\cos3\\theta + i\\sin3\\theta = (\\cos\\theta + i\\sin\\theta)^3$. Write $c = \\cos\\theta$, $s = \\sin\\theta$:</p>
+        <p>$(c + is)^3 = c^3 + 3ic^2s - 3cs^2 - is^3$. Real parts: $\\cos3\\theta = c^3 - 3cs^2 = c^3 - 3c(1 - c^2) = 4c^3 - 3c$ ✓</p>`,
+        tip:'Equate real parts for $\\cos$, imaginary parts for $\\sin$. Use $s^2 = 1 - c^2$ to get everything in cosines.' }
+    ], // end examples
   });
 })();

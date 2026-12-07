@@ -60,6 +60,18 @@
         <tr><td>Derivative of cos / cosh</td><td>$-\\sin x$</td><td>$+\\sinh x$</td></tr>
         <tr><td>Substitution for</td><td>$\\sqrt{a^2 - x^2}$: $x = a\\sin u$</td><td>$\\sqrt{x^2 + a^2}$: $x = a\\sinh u$; $\\sqrt{x^2 - a^2}$: $x = a\\cosh u$</td></tr>
         <tr><td>Periodic?</td><td>yes</td><td>no</td></tr></table></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Hyperbolic equation', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Solve $2\\cosh x + \\sinh x = 3$, giving answers as exact logarithms.</p>`,
+        a:`<p>$2\\cdot\\tfrac{e^x + e^{-x}}2 + \\tfrac{e^x - e^{-x}}2 = 3 \\Rightarrow \\tfrac32e^x + \\tfrac12e^{-x} = 3 \\Rightarrow 3e^{2x} - 6e^x + 1 = 0$.</p>
+        <p>$e^x = \\dfrac{6 \\pm \\sqrt{24}}{6} = 1 \\pm \\dfrac{\\sqrt6}{3}$. Both are positive, so $x = \\ln\\left(1 + \\tfrac{\\sqrt6}3\\right)$ or $x = \\ln\\left(1 - \\tfrac{\\sqrt6}3\\right)$.</p>`,
+        tip:'Swap to exponentials and you get a quadratic in $e^x$. Reject any negative value of $e^x$.' },
+      { title:'Inverse hyperbolic as a logarithm', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Show that $\\text{arsinh}\\,x = \\ln\\left(x + \\sqrt{x^2+1}\\right)$.</p>`,
+        a:`<p>Let $y = \\text{arsinh}\\,x$, so $x = \\sinh y = \\tfrac12(e^y - e^{-y})$. Then $e^{2y} - 2xe^y - 1 = 0$.</p>
+        <p>$e^y = x \\pm \\sqrt{x^2 + 1}$. Since $e^y > 0$ and $x - \\sqrt{x^2+1} < 0$, take the plus sign: $y = \\ln\\left(x + \\sqrt{x^2+1}\\right)$ ✓</p>`,
+        tip:'Justify rejecting the negative root — it’s a mark.' }
+    ], // end examples
   });
 })();

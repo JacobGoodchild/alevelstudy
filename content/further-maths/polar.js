@@ -53,6 +53,13 @@
       { term:'Pole', def:'The fixed point $O$ from which $r$ is measured (the origin).' },
       { term:'Initial line', def:'The half-line from the pole from which $\\theta$ is measured, anticlockwise (the positive $x$-axis).' },
     ],
-    defsHint:'Spec notation.'
+    defsHint:'Spec notation.',
+    examples:[
+{ title:'Area enclosed by a cardioid', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q7)',
+        q:`<p>Sketch $r = 2(1 + \\cos\\theta)$ for $0 \\le \\theta < 2\\pi$, and find the exact area it encloses.</p>`,
+        a:`<p>Sketch: a cardioid, $r = 4$ at $\\theta = 0$, $r = 2$ at $\\theta = \\pm\\tfrac\\pi2$, and a cusp at the pole when $\\theta = \\pi$.</p>
+        <p>$A = \\tfrac12\\displaystyle\\int_0^{2\\pi}4(1 + \\cos\\theta)^2d\\theta = 2\\int_0^{2\\pi}\\left(1 + 2\\cos\\theta + \\tfrac12 + \\tfrac12\\cos2\\theta\\right)d\\theta = 2\\left(\\tfrac32\\cdot2\\pi\\right) = 6\\pi$.</p>`,
+        tip:'Use $\\cos^2\\theta = \\tfrac12(1 + \\cos2\\theta)$. Over a full turn, the $\\cos\\theta$ and $\\cos2\\theta$ terms integrate to zero.' }
+    ], // end examples
   });
 })();

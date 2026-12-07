@@ -118,6 +118,19 @@
         <div class="mini"><h3>Finding the argument</h3><p>Sketch the point first. $\\arctan\\frac{|y|}{|x|}$ gives the angle to the real axis; then adjust for the quadrant. Answers in $(-\\pi, \\pi]$, in radians.</p></div>
         <div class="mini"><h3>Regions</h3><p>Combine loci with inequalities. Say clearly which region you mean and whether its boundary is included (solid = included, dashed = not, is a fine convention).</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Division and modulus–argument form', marks:4, source:'In the style of OCR MEI Further Maths Y420 (2023 Q1)',
+        q:`<p><b>In this question you must show detailed reasoning.</b> (a) Express $w = \\dfrac{3+4i}{1-2i}$ in the form $x + iy$. (b) Write $w$ in modulus–argument form.</p>`,
+        a:`<p><b>(a)</b> Multiply by the conjugate: $\\dfrac{(3+4i)(1+2i)}{(1-2i)(1+2i)} = \\dfrac{3 + 6i + 4i - 8}{5} = \\dfrac{-5 + 10i}{5} = -1 + 2i$.</p>
+        <p><b>(b)</b> $|w| = \\sqrt5$. $w$ is in the 2nd quadrant: $\\arg w = \\pi - \\arctan2 = 2.03$ rad. $w = \\sqrt5(\\cos2.03 + i\\sin2.03)$.</p>`,
+        tip:'Sketch the point on an Argand diagram to get the quadrant right — the calculator’s $\\arctan$ alone gives the wrong angle here.' },
+      { title:'Loci on an Argand diagram', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q13)',
+        q:`<p>Sketch and describe the loci (a) $|z - 2 - i| = 3$, (b) $|z - 2| = |z + 4i|$, (c) $\\arg(z - 1) = \\tfrac\\pi4$.</p>`,
+        a:`<p><b>(a)</b> Circle, centre $2 + i$, radius 3.</p>
+        <p><b>(b)</b> Points equidistant from $2$ and $-4i$: the <b>perpendicular bisector</b> of the line joining $(2, 0)$ and $(0, -4)$. Midpoint $(1, -2)$; gradient of join $= 2$, so bisector gradient $-\\tfrac12$: $y = -\\tfrac12x - \\tfrac32$.</p>
+        <p><b>(c)</b> A <b>half-line</b> from $1$ (not including it) at $45^\\circ$ to the positive real axis.</p>`,
+        tip:'$|z - a|$ = distance from $a$. Note $|z + 4i| = |z - (-4i)|$.' }
+    ], // end examples
   });
 })();

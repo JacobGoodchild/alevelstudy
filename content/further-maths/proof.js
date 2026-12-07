@@ -43,6 +43,20 @@
         <div class="mini"><h3>Show the target</h3><p>Write down what you’re aiming for with $n = k+1$ before you start the algebra, then show you’ve reached it.</p></div>
         <div class="mini"><h3>Say “assume”</h3><p>“Assume true for $n = k$”, not “let $n = k$” — you haven’t proved it for $k$ yet.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Induction: divisibility', marks:5, source:'In the style of OCR MEI Further Maths Y420 (2023 Q8)',
+        q:`<p>Prove by induction that $7^n - 2^n$ is divisible by 5 for all positive integers $n$.</p>`,
+        a:`<p><b>Base:</b> $n = 1$: $7 - 2 = 5$ ✓.</p>
+        <p><b>Assume</b> true for $n = k$: $7^k - 2^k = 5m$ for some integer $m$.</p>
+        <p><b>Step:</b> $7^{k+1} - 2^{k+1} = 7\\cdot7^k - 2\\cdot2^k = 7(7^k - 2^k) + 5\\cdot2^k = 35m + 5\\cdot2^k = 5(7m + 2^k)$, divisible by 5.</p>
+        <p><b>Conclusion:</b> true for $n = 1$, and true for $n = k$ ⇒ true for $n = k + 1$; so by induction it is true for all positive integers $n$.</p>`,
+        tip:'The concluding sentence carries a mark — write it in full every time.' },
+      { title:'Induction: a matrix power', marks:6, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Prove that $\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}^n = \\begin{pmatrix}1&2n\\\\0&1\\end{pmatrix}$ for all positive integers $n$.</p>`,
+        a:`<p>$n = 1$: true. Assume $\\mathbf{M}^k = \\begin{pmatrix}1&2k\\\\0&1\\end{pmatrix}$. Then $\\mathbf{M}^{k+1} = \\mathbf{M}^k\\mathbf{M} = \\begin{pmatrix}1&2k\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix} = \\begin{pmatrix}1&2k+2\\\\0&1\\end{pmatrix} = \\begin{pmatrix}1&2(k+1)\\\\0&1\\end{pmatrix}$.</p>
+        <p>True for $n = 1$, and if true for $k$ then true for $k + 1$; so true for all positive integers $n$.</p>`,
+        tip:'Show the target form $2(k+1)$ explicitly.' }
+    ], // end examples
   });
 })();
