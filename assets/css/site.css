@@ -317,3 +317,4 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .ex[data-mark="got"]{border-left:4px solid var(--good)}
 .ex[data-mark="again"]{border-left:4px solid var(--warn)}
 .tile .meta.mine{margin-top:6px;font-size:12.5px;color:var(--ink3)}
+.badge.got{background:var(--good);color:#fff}

@@ -135,7 +135,7 @@
               <span class="num">${t.ref||''}</span>
               <span class="t">${esc(t.title)}</span>
               <span class="s">${esc(t.short||'')}</span>
-              <span class="badges">${t.as===true?'<span class="badge as">AS</span>':t.as==='part'?'<span class="badge">Part AS</span>':''}${r?'':'<span class="badge soon">soon</span>'}${EXN[s.id+'/'+t.id]?`<span class="badge exq">${EXN[s.id+'/'+t.id]} exam Qs</span>`:''}</span>
+              <span class="badges">${t.as===true?'<span class="badge as">AS</span>':t.as==='part'?'<span class="badge">Part AS</span>':''}${r?'':'<span class="badge soon">soon</span>'}${EXN[s.id+'/'+t.id]?`<span class="badge exq">${EXN[s.id+'/'+t.id]} exam Qs</span>`:''}${(()=>{ const c = Marks.count(s.id+'/'+t.id+'#'); return c.got ? `<span class="badge got" title="Marked “got it”">✓ ${c.got}/${EXN[s.id+'/'+t.id]}</span>` : ''; })()}</span>
             </a>`;}).join('')}</div>
         </section>`).join('')}`;
   }
