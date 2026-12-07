@@ -1,0 +1,62 @@
+/* CS · Paper 2 · 4.9.1–4.9.2 Communication and networking */
+(function(){
+  // asynchronous frame for 'A' = 1000001 sent LSB first with 8 data bits 01000001 -> bits sent: 1,0,0,0,0,0,1,0
+  const bits = [1,1, 0, 1,0,0,0,0,0,1,0, 1, 1,1];   // idle, idle, start, 8 data (LSB first), stop, idle
+  const lvl = t => { const k = Math.floor(t); return bits[Math.max(0, Math.min(bits.length-1, k))] ? 1 : 0; };
+  Atlas.register('cs/communication', {
+    intro:'Data moves between devices either one bit after another down one wire (<b>serial</b>) or several bits at once (<b>parallel</b>). Sender and receiver must agree on timing: a shared clock (<b>synchronous</b>) or start and stop bits around each character (<b>asynchronous</b>). Networks connect many devices in a <b>topology</b>, either as equals (<b>peer-to-peer</b>) or as clients and servers, and increasingly <b>wirelessly</b>.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'sp', col:1, row:1, cls:'core', t:'Serial vs parallel', x:'serial wins over distance: no skew, less crosstalk, cheaper' },
+        { id:'sa', col:2, row:1, cls:'core', t:'Synchronous vs asynchronous', x:'shared clock vs start/stop bits' },
+        { id:'basics', col:3, row:1, cls:'soft', t:'Basics', x:'baud rate · bit rate · bandwidth · latency · protocol' },
+        { id:'top', col:1, row:2, t:'Topology', x:'physical star · logical bus' },
+        { id:'hosts', col:2, row:2, t:'Peer-to-peer vs client–server', x:'equal status vs clients request, servers provide' },
+        { id:'wifi', col:3, row:2, cls:'core', t:'Wi-Fi', x:'wireless LAN to international standards' },
+        { id:'sec', col:2, row:3, t:'Securing Wi-Fi', x:'WPA2 encryption · hide SSID · MAC allow list' },
+        { id:'csma', col:3, row:3, cls:'soft', t:'CSMA/CA', x:'listen, wait, transmit · optional RTS/CTS' },
+      ],
+      links:[ { from:'sp', to:'sa', label:'' }, { from:'sa', to:'basics', label:'' }, { from:'top', to:'hosts', label:'' }, { from:'hosts', to:'wifi', label:'' }, { from:'wifi', to:'sec', label:'' }, { from:'wifi', to:'csma', label:'avoid collisions', strong:true } ]
+    },
+    formulas:{ title:'Rates', hint:'Baud rate vs bit rate', cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Bit rate', items:[
+          { id:'br', tex:'\\text{bit rate} = \\text{baud rate} \\times \\text{bits per signal change}', label:'with 4 voltage levels, each change carries 2 bits', src:'derived' } ]},
+        { id:'g2', col:2, row:1, title:'Bandwidth', items:[
+          { id:'bw', tex:'\\text{bit rate} \\propto \\text{bandwidth}', label:'bit rate is directly proportional to bandwidth', src:'memorise' } ]},
+        { id:'g3', col:3, row:1, title:'Levels', items:[
+          { id:'lv', tex:'\\text{bits per change} = \\log_2(\\text{number of levels})', label:'2 levels → 1 bit · 4 → 2 · 8 → 3', src:'derived' } ]},
+      ],
+      links:[ { from:'lv', to:'br', label:'', arrowOnly:true } ]
+    },
+    graphsTitle:'Signals and networks', graphsHint:'',
+    graphs:[
+      { title:'Asynchronous transmission of one character', wide:true, plot:{ w:640, h:200, x:[0,14], y:[-0.6,1.7], xLabel:'time', yLabel:'',
+          curves:[{ f:lvl, from:0, to:14, n:2800, color:'acc', width:2.4 }],
+          vlines:[2,3,11,12].map(x=>({x, color:'soft'})),
+          labels:[ {x:1,y:1.4,html:'idle (1)',cls:'small'},{x:2.5,y:1.4,html:'start',cls:'small'},{x:7,y:1.4,html:'8 data bits (01000001 = ‘A’, sent least significant bit first)',cls:'small'},{x:11.5,y:1.4,html:'stop',cls:'small'},{x:13,y:1.4,html:'idle',cls:'small'} ],
+          ticks:{ y:[{v:1,label:'1'}] } },
+        cap:'The line rests at 1. The start bit (0) makes a change the receiver can’t miss, so it starts timing; the stop bit (1) returns the line to idle, ready for the next start bit. Sender and receiver only have to agree the bit rate.' },
+      { kind:'html', html:`<div class="cols2"><div class="mini"><h3>Physical star, logical bus</h3><p>Every computer is cabled to a central switch or hub — physically a <b>star</b>. If the central device simply passes every signal to every computer (a bus protocol), the network <b>behaves</b> like a single shared cable: a <b>logical bus</b>. Physical star advantages: a cable fault only affects one computer, easy to add machines, and a switch can send data only to its destination (more secure, fewer collisions). Disadvantage: if the centre fails, everything fails; more cable.</p></div>
+        <div class="mini"><h3>CSMA/CA (Wi-Fi)</h3><ol style="margin:0;padding-left:20px;font-size:14.5px;color:var(--ink2)"><li>Want to send: listen. Is the channel idle?</li><li>If busy: wait a random back-off time, then listen again.</li><li>If idle: transmit the frame.</li><li>Wait for an acknowledgement (ACK). None → assume a collision, back off, retry.</li></ol>
+          <p style="margin-top:8px"><b>With RTS/CTS:</b> before sending, the node sends Request to Send; the access point replies Clear to Send to <b>everyone</b>, so other nodes stay quiet — this solves the “hidden node” problem (two nodes that can both reach the AP but not each other).</p></div></div>` },
+    ],
+    defs:[
+      { term:'Serial transmission', def:'Bits are sent one after another along a single wire/channel.' },
+      { term:'Parallel transmission', def:'Several bits are sent at the same time along several parallel wires.' },
+      { term:'Why serial over parallel', def:'Parallel bits can arrive at slightly different times (skew) and wires interfere (crosstalk), which gets worse with distance and speed. Serial needs fewer wires, so it is cheaper and reliable over long distances and can be clocked faster.' },
+      { term:'Synchronous transmission', def:'Data is sent continuously, with sender and receiver kept in step by a shared clock signal (or timing).' },
+      { term:'Asynchronous transmission', def:'Each character is sent separately, with a start bit before it and a stop bit after it, so no shared clock is needed.' },
+      { term:'Start and stop bits', def:'The start bit tells the receiver that data is arriving and synchronises its timing; the stop bit marks the end and returns the line to the idle state.' },
+      { term:'Baud rate', def:'The number of signal changes per second.' },
+      { term:'Bit rate', def:'The number of bits transmitted per second. It can be higher than the baud rate if more than one bit is encoded in each signal change.' },
+      { term:'Bandwidth', def:'The range of frequencies a transmission medium can carry. Bit rate is directly proportional to bandwidth.' },
+      { term:'Latency', def:'The time delay between something being sent and it being received.' },
+      { term:'Protocol', def:'A set of agreed rules for how data is transmitted and received.' },
+      { term:'Peer-to-peer network', def:'Each computer has equal status and can share resources with the others. Used e.g. for small home networks and file sharing.', ref:'4.9.2.2' },
+      { term:'Client–server network', def:'Most computers are clients, and one or more are servers. The clients request services from the servers, which provide them (e.g. file server, email server).', ref:'4.9.2.2' },
+      { term:'Wi-Fi', def:'A wireless local area network based on international standards, used to let devices connect to a network wirelessly. Needs a wireless network adapter in each device and a wireless access point.', ref:'4.9.2.3' },
+      { term:'SSID', def:'Service Set Identifier: the name that identifies a wireless network. Disabling its broadcast hides the network from casual users.' },
+    ]
+  });
+})();

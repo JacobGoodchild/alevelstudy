@@ -91,4 +91,10 @@ window.ATLAS_READY = [
   'cs/logic',
   'cs/organisation',
   'cs/assembly-io',
+  'cs/consequences',
+  'cs/communication',
+  'cs/internet',
+  'cs/databases',
+  'cs/big-data',
+  'cs/functional',
 ];

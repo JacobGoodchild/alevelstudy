@@ -1,0 +1,50 @@
+/* CS · Paper 2 · 4.8 Consequences of uses of computing */
+(function(){
+  Atlas.register('cs/consequences', {
+    intro:'Computing has changed how information flows through society. It is now easy to <b>monitor behaviour</b>, <b>collect and analyse personal data</b> and <b>publish it</b> worldwide. The people who write the code have real power, and the responsibility that comes with it: software carries its makers’ values, and at global scale one decision can do great good or great harm. Exam answers are discussions: weigh both sides and use examples.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'cap', col:2, row:1, cls:'core', t:'New capabilities', x:'monitor behaviour · amass and analyse personal information · distribute and publish it' },
+        { id:'ind', col:1, row:2, t:'Individual (moral)', x:'what should I do? privacy, honesty, consent' },
+        { id:'soc', col:2, row:2, t:'Social (ethical)', x:'effects on groups: jobs, inequality, digital divide, bias' },
+        { id:'leg', col:3, row:2, t:'Legal', x:'laws struggle to keep up · crosses borders' },
+        { id:'cul', col:1, row:3, t:'Cultural', x:'different values in different places' },
+        { id:'pow', col:2, row:3, cls:'core', t:'Power and responsibility', x:'algorithms embed moral and cultural values · scale' },
+        { id:'law', col:3, row:3, cls:'soft', t:'Challenges for legislators', x:'pace of change · jurisdiction · enforcement · balance' },
+      ],
+      links:[ { from:'cap', to:'ind', label:'' }, { from:'cap', to:'soc', label:'' }, { from:'cap', to:'leg', label:'' }, { from:'ind', to:'cul', label:'' }, { from:'soc', to:'pow', label:'', strong:true }, { from:'leg', to:'law', label:'' } ]
+    },
+    graphsTitle:'Thinking tools', graphsHint:'For the long-answer question',
+    graphs:[
+      { kind:'html', html:`<div class="cols2">
+        <div class="mini"><h3>A structure for any scenario</h3><ol style="margin:0;padding-left:20px;font-size:14.5px;color:var(--ink2)">
+          <li><b>Who</b> is affected? Users, non-users, the company, society, other countries.</li>
+          <li><b>Benefits</b>: convenience, safety, health, cost, access to information.</li>
+          <li><b>Risks</b>: privacy, security, bias, job losses, misuse, dependence.</li>
+          <li><b>Consent</b>: do people know, and did they agree (informed consent)?</li>
+          <li><b>Law</b>: what applies, and which country’s law?</li>
+          <li><b>Safeguards and trade-offs</b>: what would make it acceptable? Then reach a judgement.</li></ol></div>
+        <div class="mini"><h3>Example issues</h3><ul>
+          <li>Street-view mapping: a useful service vs privacy and consent of people photographed.</li>
+          <li>Recommendation algorithms: engagement vs filter bubbles and misinformation.</li>
+          <li>Facial recognition and CCTV: safety vs mass surveillance; error rates differ between groups.</li>
+          <li>AI hiring/credit scoring: efficiency vs biased training data embedding unfairness.</li>
+          <li>Automation: productivity vs job loss.</li>
+          <li>Data breaches: one flaw can expose millions of records.</li></ul></div></div>` },
+      { kind:'html', html:`<div class="mini"><h3>UK laws worth naming</h3><div class="tablewrap"><table class="t">
+        <tr><th>Law</th><th>Covers</th></tr>
+        <tr><td>Data Protection Act 2018 (with UK GDPR)</td><td>How personal data must be collected, stored and used; individuals’ rights over their data.</td></tr>
+        <tr><td>Computer Misuse Act 1990</td><td>Unauthorised access to computers and data, and making or spreading malware.</td></tr>
+        <tr><td>Copyright, Designs and Patents Act 1988</td><td>Copying software, music, films and other creative work without permission.</td></tr>
+        <tr><td>Regulation of Investigatory Powers Act 2000 / Investigatory Powers Act 2016</td><td>When authorities can intercept and monitor communications.</td></tr></table></div>
+        <p class="note">The AQA spec doesn’t name specific laws. It asks you to discuss the <b>challenges</b>: technology moves faster than law-making; the internet crosses borders, so whose law applies? Anonymity and encryption make enforcement hard; laws must balance privacy, security and freedom of speech; and lawmakers may not fully understand the technology.</p></div>` },
+    ],
+    defs:[
+      { term:'Moral (individual) issue', def:'A question of right and wrong for a person’s own choices and behaviour.' },
+      { term:'Ethical (social) issue', def:'A question of right and wrong at the level of society or a profession: how a technology affects groups of people.' },
+      { term:'Legal issue', def:'Whether something is allowed or forbidden by law, and how the law can be applied and enforced.' },
+      { term:'Cultural issue', def:'How a technology interacts with the values, traditions and expectations of different groups and societies.' },
+    ],
+    defsHint:'Standard meanings; the spec itself gives no definitions here.'
+  });
+})();
