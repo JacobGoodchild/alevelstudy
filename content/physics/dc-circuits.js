@@ -58,11 +58,11 @@
     ],
     examples:[
 { title:'Light-controlled switch (potential divider)', marks:7, source:'In the style of Eduqas Component 2 (2023 Q1)',
-        q:`<p>A $6.0\\text{ V}$ battery (negligible internal resistance) is connected in series with a light-dependent resistor (LDR) and a $4.7\\text{ kΩ}$ fixed resistor. A high-resistance voltmeter is connected across the fixed resistor and switches on a garden light. The LDR has a resistance of $100\\text{ kΩ}$ in the dark and $150\\text{ Ω}$ in bright light.</p>
-        <ol type="a"><li>Explain what happens to the voltmeter reading as it gets darker. [3]</li>
-        <li>Calculate the voltmeter reading in the dark and in bright light. [2]</li>
-        <li>The circuit triggers when the voltmeter reads $1.5\\text{ V}$. Calculate the LDR resistance at this point. [2]</li></ol>`,
-        a:`<p><b>(a)</b> As it gets darker, the LDR’s resistance <b>increases</b>. The total resistance rises, so the current falls. The p.d. across the fixed resistor ($IR$) falls, so the voltmeter reading <b>decreases</b> (the LDR takes a bigger share of the 6.0 V).</p>
+        q:`<p>A $6.0\\text{ V}$ battery (negligible internal resistance) is connected in series with a light-dependent resistor (LDR) and a $4.7\\text{ kΩ}$ fixed resistor. A high-resistance switching circuit (which behaves like a voltmeter) is connected across the fixed resistor; it switches on a garden light when this p.d. falls to a set value. The LDR has a resistance of $100\\text{ kΩ}$ in the dark and $150\\text{ Ω}$ in bright light.</p>
+        <ol type="a"><li>Explain what happens to the p.d. across the fixed resistor as it gets darker. [3]</li>
+        <li>Calculate this p.d. in the dark and in bright light. [2]</li>
+        <li>The circuit triggers when this p.d. is $1.5\\text{ V}$. Calculate the LDR resistance at this point. [2]</li></ol>`,
+        a:`<p><b>(a)</b> As it gets darker, the LDR’s resistance <b>increases</b>. The total resistance rises, so the current falls. The p.d. across the fixed resistor ($IR$) <b>decreases</b> (the LDR takes a bigger share of the 6.0 V).</p>
         <p><b>(b)</b> $V_{\\text{out}} = \\dfrac{R_{\\text{fixed}}}{R_{\\text{fixed}} + R_{\\text{LDR}}}\\times6.0$. Dark: $\\dfrac{4.7}{104.7}\\times6.0 = 0.27\\text{ V}$. Bright: $\\dfrac{4.7}{4.85}\\times6.0 = 5.8\\text{ V}$.</p>
         <p><b>(c)</b> Current $= \\dfrac{1.5}{4700} = 3.19\\times10^{-4}\\text{ A}$. The LDR has $6.0 - 1.5 = 4.5\\text{ V}$ across it: $R = \\dfrac{4.5}{3.19\\times10^{-4}} = 14\\text{ kΩ}$.</p>`,
         tip:'For “explain” in circuits, write a chain: resistance → current → p.d. across each part. Ratio method: the p.d.s split in the same ratio as the resistances.' },

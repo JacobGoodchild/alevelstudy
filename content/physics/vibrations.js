@@ -104,7 +104,7 @@
         <li>Explain why the tension in the string at the bottom of the swing is greater than the weight of the bob. [2]</li></ol>`,
         a:`<p><b>(a)</b> $T = 2\\pi\\sqrt{\\dfrac{l}{g}} \\Rightarrow l = \\dfrac{gT^2}{4\\pi^2} = \\dfrac{9.81(1.6)^2}{4\\pi^2} = 0.636\\text{ m}$ ✓</p>
         <p><b>(b)</b> $\\omega = \\dfrac{2\\pi}{T} = 3.93\\text{ rad s}^{-1}$. $v_{\\max} = A\\omega = 0.060\\times3.93 = 0.24\\text{ m s}^{-1}$. $E_k = \\tfrac12mv^2 = \\tfrac12(0.15)(0.236)^2 = 4.2\\times10^{-3}\\text{ J}$.</p>
-        <p><b>(c)</b> At the bottom the bob is moving in a circle, so it needs a resultant force <b>upwards</b> (towards the pivot): $T - mg = \\dfrac{mv^2}{l}$. So $T$ must be bigger than $mg$.</p>`,
+        <p><b>(c)</b> At the bottom the bob is moving in a circle, so it needs a resultant force <b>upwards</b> (towards the pivot): $F_T - mg = \\dfrac{mv^2}{l}$, where $F_T$ is the tension. So $F_T$ must be bigger than $mg$.</p>`,
         tip:'Maximum speed is at the centre of the swing; use $v_{\\max} = A\\omega$ — no need for energy conservation.' },
       { title:'Investigating forced oscillations', marks:6, source:'QER style — Eduqas set this as a 6-mark extended response (2023 C1)',
         q:`<p>Describe how you would investigate forced oscillations of a mass on a spring, and describe what you would expect to find about the amplitude of the oscillations.</p>`,

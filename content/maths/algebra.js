@@ -57,7 +57,7 @@
         tip:'“Show that” needs the conclusion in words: “so $(x - 1)$ is a factor”.' },
       { title:'Binomial expansion with a fractional power', marks:5, source:'In the style of OCR MEI H640',
         q:`<p>(a) Find the first three terms of the expansion of $\\sqrt{4 + x}$ in ascending powers of $x$. [4] (b) State the values of $x$ for which it is valid. [1]</p>`,
-        a:`<p><b>(a)</b> Take out the 4: $\\sqrt{4+x} = 2\\left(1 + \\tfrac{x}{4}\\right)^{1/2}$.</p>
+        a:`<p><b>(a)</b> Take out a factor of 4 from inside the root, giving $4^{1/2} = 2$ outside: $\\sqrt{4+x} = 2\\left(1 + \\tfrac{x}{4}\\right)^{1/2}$.</p>
         <p>$\\left(1 + \\tfrac x4\\right)^{1/2} = 1 + \\tfrac12\\cdot\\tfrac x4 + \\dfrac{\\tfrac12\\left(-\\tfrac12\\right)}{2!}\\left(\\tfrac x4\\right)^2 + \\dots = 1 + \\tfrac x8 - \\tfrac{x^2}{128} + \\dots$</p>
         <p>So $\\sqrt{4+x} = 2 + \\dfrac x4 - \\dfrac{x^2}{64} + \\dots$</p>
         <p><b>(b)</b> Valid for $\\left|\\tfrac x4\\right| < 1$, i.e. $|x| < 4$.</p>`,

@@ -81,9 +81,9 @@
         <p>No: <code>abc</code> (needs at least one d at the end), <code>bcd</code> (must start with a).</p>`,
         tip:'<code>*</code> = zero or more, <code>+</code> = one or more, <code>?</code> = zero or one, <code>|</code> = or.' },
       { title:'BNF', marks:3, source:'In the style of AQA 7517/1',
-        q:`<p>Given <code>&lt;digit&gt; ::= 0|1|2|3|4|5|6|7|8|9</code> and <code>&lt;integer&gt; ::= &lt;digit&gt; | &lt;digit&gt;&lt;integer&gt;</code>, write a rule for <code>&lt;signed&gt;</code> that allows an optional + or − before an integer. Why can BNF describe this but a regular expression cannot describe balanced brackets?</p>`,
-        a:`<p><code>&lt;signed&gt; ::= &lt;integer&gt; | +&lt;integer&gt; | -&lt;integer&gt;</code></p>
-        <p>BNF rules can be <b>recursive</b> in a way that needs memory (a stack) to match nested brackets; regular expressions describe only regular languages, which an FSM (with no memory beyond its state) can recognise.</p>`,
+        q:`<p>Given <code>&lt;digit&gt; ::= 0|1|2|3|4|5|6|7|8|9</code> and <code>&lt;integer&gt; ::= &lt;digit&gt; | &lt;digit&gt;&lt;integer&gt;</code>, write a rule for <code>&lt;signed&gt;</code> that allows an optional + or − before an integer. (b) Explain why BNF can describe a language of balanced (nested) brackets but a regular expression cannot.</p>`,
+        a:`<p><b>(a)</b> <code>&lt;signed&gt; ::= &lt;integer&gt; | +&lt;integer&gt; | -&lt;integer&gt;</code></p>
+        <p><b>(b)</b> BNF rules can be <b>recursive</b> in a way that needs memory (a stack) to match nested brackets; regular expressions describe only regular languages, which an FSM (with no memory beyond its state) can recognise.</p>`,
         tip:'Recursion in a BNF rule is what lets it describe things of unlimited length or nesting.' }
     ], // end examples
   });

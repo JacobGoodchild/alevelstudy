@@ -105,7 +105,7 @@
       { title:'Capacitors in series', marks:4, source:'In the style of Eduqas Component 2',
         q:`<p>A $4.0\\text{ μF}$ and a $6.0\\text{ μF}$ capacitor are connected in series to a $12\\text{ V}$ supply. Calculate the total capacitance, the charge on each capacitor and the p.d. across each.</p>`,
         a:`<p>$\\dfrac1C = \\dfrac14 + \\dfrac16 = \\dfrac5{12} \\Rightarrow C = 2.4\\text{ μF}$.</p>
-        <p>In series every capacitor has the <b>same</b> charge: $Q = CV = 2.4\\times10^{-6}\\times12 = 28.8\\text{ μC}$.</p>
+        <p>In series every capacitor has the <b>same</b> charge: $Q = CV = 2.4\\times10^{-6}\\times12 = 28.8\\text{ μC} \\approx 29\\text{ μC}$.</p>
         <p>$V_4 = \\dfrac{28.8}{4.0} = 7.2\\text{ V}$, $V_6 = \\dfrac{28.8}{6.0} = 4.8\\text{ V}$ (they add to 12 V ✓).</p>`,
         tip:'Capacitors combine the opposite way to resistors. The smaller capacitor gets the bigger p.d.' }
     ], // end examples

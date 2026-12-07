@@ -63,7 +63,7 @@
         <p><b>(b)</b> Flux cut per second: $\\varepsilon = Blv = (4.5\\times10^{-5})(0.80)(3.0) = 1.1\\times10^{-4}\\text{ V}$. $I = \\dfrac{\\varepsilon}{R} = \\dfrac{1.08\\times10^{-4}}{0.20} = 5.4\\times10^{-4}\\text{ A}$.</p>
         <p><b>(c)</b> The induced current in the rod is in a magnetic field, so it feels a force $BIl$. By Lenz’s law this force <b>opposes</b> the motion. To keep a steady speed, an equal and opposite force must push it — the work done becomes electrical energy (then heat).</p>`,
         tip:'Lenz’s law is energy conservation: the induced current always makes life harder for whatever caused it.' },
-      { title:'Faraday’s law for a coil', marks:3, source:'In the style of Eduqas Component 2',
+      { title:'Faraday’s law for a coil', marks:3, source:'In the style of Eduqas Component 3',
         q:`<p>A coil of 200 turns and area $4.0\\times10^{-4}\\text{ m}^2$ sits at right angles to a $0.30\\text{ T}$ field. The field falls steadily to zero in $0.050\\text{ s}$. Calculate the induced e.m.f.</p>`,
         a:`<p>Change in flux linkage: $\\Delta(N\\Phi) = NA\\,\\Delta B = 200\\times4.0\\times10^{-4}\\times0.30 = 0.024\\text{ Wb}$.</p>
         <p>$\\varepsilon = \\dfrac{\\Delta(N\\Phi)}{\\Delta t} = \\dfrac{0.024}{0.050} = 0.48\\text{ V}$.</p>`,

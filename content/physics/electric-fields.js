@@ -160,7 +160,7 @@
         <li>Find the point between them where the resultant electric field is zero. [3]</li></ol>`,
         a:`<p><b>(a)</b> $F = \\dfrac{Q_1Q_2}{4\\pi\\varepsilon_0 r^2} = \\dfrac{(4.0\\times10^{-6})(1.0\\times10^{-6})}{4\\pi(8.85\\times10^{-12})(0.30)^2} = 0.40\\text{ N}$ (repulsive).</p>
         <p><b>(b)</b> At distance $x$ from the bigger charge, the two fields point in opposite directions, so they cancel when they are equal in size:</p>
-        <p>$\\dfrac{4.0}{x^2} = \\dfrac{1.0}{(0.30-x)^2} \;\\Rightarrow\; \\dfrac{2}{x} = \\dfrac{1}{0.30-x} \;\\Rightarrow\; 0.60 - 2x = x \;\\Rightarrow\; x = 0.20\\text{ m}$.</p>
+        <p>$\\dfrac{4.0}{x^2} = \\dfrac{1.0}{(0.30-x)^2} \\;\\Rightarrow\\; \\dfrac{2}{x} = \\dfrac{1}{0.30-x} \\;\\Rightarrow\\; 0.60 - 2x = x \\;\\Rightarrow\\; x = 0.20\\text{ m}$.</p>
         <p>So $0.20\\text{ m}$ from the $4.0\\text{ μC}$ charge (closer to the smaller charge, as you’d expect).</p>`,
         tip:'Take square roots early — it avoids a quadratic. Sense-check: the null point must be nearer the smaller charge.' },
       { title:'Electron between parallel plates', marks:5, source:'In the style of Eduqas Component 2',

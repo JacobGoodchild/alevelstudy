@@ -95,7 +95,7 @@
         q:`<p>A single-glazed window has area $2.0\\text{ m}^2$ and thickness $4.0\\text{ mm}$; glass has thermal conductivity $0.80\\text{ W m}^{-1}\\text{ K}^{-1}$. The inner and outer surfaces of the glass are at $15^\\circ\\text{C}$ and $5^\\circ\\text{C}$.</p>
         <ol type="a"><li>Calculate the rate of heat flow through the glass. [2]</li><li>Explain why double glazing reduces heat loss. [2]</li></ol>`,
         a:`<p><b>(a)</b> $\\dfrac{\\Delta Q}{\\Delta t} = -KA\\dfrac{\\Delta\\theta}{\\Delta x}$; in magnitude $= 0.80\\times2.0\\times\\dfrac{10}{0.0040} = 4.0\\times10^{3}\\text{ W}$.</p>
-        <p><b>(b)</b> The gap holds trapped air (or argon), which has a very low thermal conductivity, and the gap is narrow so convection is small. This greatly lowers the temperature gradient across each pane and the overall rate of conduction.</p>`,
+        <p><b>(b)</b> The gap holds trapped air (or argon), which has a very low thermal conductivity, and the gap is narrow so convection is small. Most of the temperature difference is now across this poorly conducting gap, so the temperature gradient in each pane is small and the overall rate of heat flow is much lower.</p>`,
         tip:'In real windows the surface temperatures are much closer together than room and outside air, because of the still air layers on each side — that is why U-values are used for whole walls/windows.' },
       { title:'U-values', marks:4, source:'In the style of Eduqas Component 3, Option D (2023 Q16)',
         q:`<p>An uninsulated wall has a U-value of $1.5\\text{ W m}^{-2}\\text{ K}^{-1}$ and an area of $12\\text{ m}^2$.</p>

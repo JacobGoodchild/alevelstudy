@@ -84,7 +84,7 @@
         <p><b>(b)</b> Photon energy $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63\\times10^{-34})(3.00\\times10^8)}{200\\times10^{-9}} = 9.95\\times10^{-19}\\text{ J}$ (6.2 eV).</p>
         <p>$E_{k\\max} = E - \\phi = 9.95\\times10^{-19} - 5.1\\times1.60\\times10^{-19} = 1.79\\times10^{-19}\\text{ J}$.</p>
         <p>$v = \\sqrt{\\dfrac{2E_k}{m}} = \\sqrt{\\dfrac{2(1.79\\times10^{-19})}{9.11\\times10^{-31}}} = 6.3\\times10^{5}\\text{ m s}^{-1}$.</p>
-        <p><b>(c)</b> Each visible photon has under about 3 eV — less than 5.1 eV — and one electron absorbs one photon. Brighter light only means more photons, each still too weak.</p>`,
+        <p><b>(c)</b> Each visible photon has at most about 3.1 eV (violet, 400 nm), which is less than 5.1 eV, and one electron absorbs one photon. Brighter light only means more photons, each still too weak.</p>`,
         tip:'Work in joules or in eV, but don’t mix them. “Maximum” because electrons deeper in the metal lose some energy on the way out.' },
       { title:'Measuring the Planck constant with LEDs', marks:6, source:'QER style — Eduqas set this as a 6-mark extended response (2023 C3)',
         q:`<p>Explain how you would use LEDs of different colours to find the Planck constant, including how you would get $h$ from a graph.</p>`,

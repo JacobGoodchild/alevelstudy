@@ -119,7 +119,7 @@
         q:`<p>A planet of mass $1.9\\times10^{27}\\text{ kg}$ orbits a star of mass $1.6\\times10^{30}\\text{ kg}$. Their centres are $7.5\\times10^{10}\\text{ m}$ apart.</p>
         <ol type="a"><li>Show that the centre of mass of the system is about $9\\times10^{7}\\text{ m}$ from the centre of the star. [2]</li>
         <li>Calculate the orbital period of the system. [2]</li>
-        <li>Hence find the largest Doppler shift seen in the $656\\text{ nm}$ hydrogen line from the star. [2]</li></ol>`,
+        <li>Hence find the largest Doppler shift seen in the $656\\text{ nm}$ hydrogen line from the star, assuming the orbit is seen edge-on. [2]</li></ol>`,
         a:`<p><b>(a)</b> $r_{\\text{star}} = \\dfrac{m_{\\text{planet}}}{M + m}d = \\dfrac{1.9\\times10^{27}}{1.6019\\times10^{30}}\\times7.5\\times10^{10} = 8.9\\times10^{7}\\text{ m}$ ✓</p>
         <p><b>(b)</b> $T = 2\\pi\\sqrt{\\dfrac{d^3}{G(M+m)}} = 2\\pi\\sqrt{\\dfrac{(7.5\\times10^{10})^3}{(6.67\\times10^{-11})(1.6019\\times10^{30})}} = 1.25\\times10^{7}\\text{ s}$ (about 145 days).</p>
         <p><b>(c)</b> Star’s speed $v = \\dfrac{2\\pi r_{\\text{star}}}{T} = \\dfrac{2\\pi(8.9\\times10^7)}{1.25\\times10^7} = 45\\text{ m s}^{-1}$.</p>
@@ -138,7 +138,7 @@
         <li>The hydrogen line at $656.3\\text{ nm}$ in the lab is seen in this galaxy’s spectrum. Calculate the wavelength observed. [2]</li>
         <li>Calculate the critical density of the universe and show it is equivalent to about 5 hydrogen atoms per cubic metre. [3]</li></ol>`,
         a:`<p><b>(a)</b> $D = 1.5\\times10^9\\times9.46\\times10^{15} = 1.42\\times10^{25}\\text{ m}$. $v = H_0D = (2.20\\times10^{-18})(1.42\\times10^{25}) = 3.1\\times10^{7}\\text{ m s}^{-1}$.</p>
-        <p><b>(b)</b> $\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c} = \\dfrac{3.12\\times10^7}{3.00\\times10^8} = 0.104$. $\\Delta\\lambda = 68\\text{ nm}$, so $\\lambda = 724\\text{ nm}$ (redshifted).</p>
+        <p><b>(b)</b> $\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c} = \\dfrac{3.12\\times10^7}{3.00\\times10^8} = 0.104$. $\\Delta\\lambda = 68.3\\text{ nm}$, so $\\lambda = 725\\text{ nm}$ (redshifted).</p>
         <p><b>(c)</b> $\\rho_c = \\dfrac{3H_0^2}{8\\pi G} = \\dfrac{3(2.20\\times10^{-18})^2}{8\\pi(6.67\\times10^{-11})} = 8.7\\times10^{-27}\\text{ kg m}^{-3}$. Divide by the mass of a hydrogen atom ($1.67\\times10^{-27}\\text{ kg}$): $5.2$ atoms per m³ ✓</p>`,
         tip:'$v \\ll c$ here so $\\Delta\\lambda/\\lambda = v/c$ is fine. Redshift means the wavelength gets <b>longer</b> — add the shift.' }
     ], // end examples

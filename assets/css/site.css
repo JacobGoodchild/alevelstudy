@@ -187,7 +187,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
   .section{padding:14px 12px;border-radius:12px}
   .topbar{padding:8px 12px}
   .crumbs{font-size:13px}
-  .graphs{grid-template-columns:1fr}
+  .graphs{grid-template-columns:minmax(0,1fr)}
   .defs{grid-template-columns:1fr}
   .lg{--cg:22px;--rg:34px}
   .node{padding:8px 7px}
@@ -263,3 +263,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 }
 @media print{ .tabs,.pagenav,.topbar,.dots{display:none} }
 .ex-q svg.exfig{display:block;margin:10px 0 4px;max-width:100%;height:auto;color:var(--ink2)}
+/* keep wide content inside its card on small screens */
+.graphs>*,.examples>*{min-width:0}
+.ex-q p,.ex-sol p,.ex-sol li,.ex-q li{overflow-x:auto;overflow-y:hidden}
+.ex pre.code{max-width:100%}

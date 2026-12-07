@@ -83,6 +83,7 @@
 { title:'Normalise to third normal form', marks:5, source:'In the style of AQA 7517/2 (2023 Q5)',
         q:`<p>A cinema stores <code>Booking(BookingID, CustomerName, CustomerEmail, ShowingID, FilmTitle, ShowDate, Screen)</code>. Each showing is of one film. Write the relations in 3NF, underlining primary keys.</p>`,
         a:`<p><code>Customer(<u>CustomerID</u>, Name, Email)</code><br><code>Film(<u>FilmID</u>, Title)</code><br><code>Showing(<u>ShowingID</u>, FilmID, ShowDate, Screen)</code><br><code>Booking(<u>BookingID</u>, CustomerID, ShowingID)</code></p>
+        <p>New surrogate keys CustomerID and FilmID are added because the original relation has no identifier for a customer or a film (CustomerEmail could instead be the key of Customer).</p>
         <p>Every non-key attribute now depends on the key, the whole key and nothing but the key: no repeated customer or film details, so no update anomalies.</p>`,
         tip:'Foreign keys (e.g. FilmID in Showing) link the tables.' },
       { title:'Write SQL', marks:4, source:'In the style of AQA 7517/2 (2023 Q5)',

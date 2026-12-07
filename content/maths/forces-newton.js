@@ -51,7 +51,7 @@
         <p>Add: $2g = 5a \\Rightarrow a = 3.92\\text{ m s}^{-2}$. $T = 3a = 11.8\\text{ N}$.</p>`,
         tip:'Write $F = ma$ for each object separately, in its own direction of motion. “Light, inextensible, smooth” mean: same tension throughout and same acceleration for both.' },
       { title:'Sliding down a rough slope', marks:5, source:'In the style of OCR MEI H640',
-        q:`<p>A box slides down a rough slope inclined at $25^\\circ$; the coefficient of friction is 0.3. Find its acceleration.</p>`,
+        q:`<p>A box slides down a rough slope inclined at $25^\\circ$; the coefficient of friction is 0.3. Find its acceleration. Use $g = 9.8\\text{ m s}^{-2}$.</p>`,
         a:`<p>Perpendicular to slope: $R = mg\\cos25^\\circ$. Friction $= \\mu R = 0.3mg\\cos25^\\circ$ (up the slope).</p>
         <p>Down the slope: $mg\\sin25^\\circ - 0.3mg\\cos25^\\circ = ma \\Rightarrow a = 9.8(\\sin25^\\circ - 0.3\\cos25^\\circ) = 1.48\\text{ m s}^{-2}$.</p>`,
         tip:'The mass cancels. Draw the force diagram first: weight, normal reaction, friction opposing motion.' }

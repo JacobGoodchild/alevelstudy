@@ -82,7 +82,7 @@
         tip:'Always round the maximum order <b>down</b>. Lines per cm, not per m — read the question.' },
       { title:'Young’s double slits', marks:4, source:'In the style of Eduqas Component 3',
         q:`<p>A laser shines on two slits $0.50\\text{ mm}$ apart. Bright fringes on a screen $2.40\\text{ m}$ away are $3.0\\text{ mm}$ apart. Calculate the wavelength, and explain why the slits must be coherent sources.</p>`,
-        a:`<p>$\\lambda = \\dfrac{a\\Delta y}{D} = \\dfrac{(0.50\\times10^{-3})(3.0\\times10^{-3})}{2.40} = 6.3\\times10^{-7}\\text{ m}$ (625 nm).</p>
+        a:`<p>$\\lambda = \\dfrac{a\\Delta y}{D} = \\dfrac{(0.50\\times10^{-3})(3.0\\times10^{-3})}{2.40} = 6.3\\times10^{-7}\\text{ m}$ (630 nm).</p>
         <p>Coherent means a constant phase difference. Then the phase difference at each point on the screen stays fixed, so bright (path difference $n\\lambda$) and dark (path difference $(n+\\tfrac12)\\lambda$) fringes stay in place. Without it, the pattern would shift randomly too fast to see.</p>`,
         tip:'Measure across several fringes and divide, to reduce the uncertainty in $\\Delta y$.' },
       { title:'Stationary wave on a string', marks:4, source:'In the style of Eduqas Component 3',
