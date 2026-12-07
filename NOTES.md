@@ -34,6 +34,17 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - Plot gotchas: shade `labelAt` must be `[x, y]`; use `\\lt` not `<` in maths inside HTML; write `{}^1_1` not `\\,^1_1`; label classes `l`/`r`/`t`/`b` anchor left/right/top/bottom; points `r` is in pixels; `params` with `fill` need `fillOpacity:1` for a solid fill.
 - Maths palette: `acc` and `good` are both green — don't use them side by side.
 
+## Worked exam questions (session 2)
+- Each topic has `examples:[{title, marks, source, q, a, tip}], // end examples` — rendered on the "Exam practice" tab; solutions are hidden behind a button.
+- `q`/`a` are template literals (double the backslashes); `tip` is single-quoted, so use ’ not ASCII apostrophes.
+- `source` says what the question is modelled on, e.g. "In the style of Eduqas Component 2 (2023 Q6)". They are written in the style of real papers, not copied.
+- Diagrams inside a question: inline `<svg class="exfig">` using `currentColor`.
+- `content/ready.js` also holds `ATLAS_EXAMPLES` (question counts per topic, shown on home and subject pages) and `ATLAS_VERSION`. Bump the version when content changes, to bust caches.
+- Every page has an `all` tab (`#/subject/topic/all`) that shows every section on one long page.
+- g: OCR MEI uses 9.8, Eduqas uses 9.81.
+- Further Maths mechanics is Y431 **Mechanics Minor**: no oblique impacts, no centre of mass by integration, no hanging laminas, no variable forces.
+- Mobile: check every page at 390 px wide for sideways overflow. Long maths lines scroll inside their own box (`.ex-q p`, `.ex-sol p` have `overflow-x:auto`). `.ggwrap` needs `position:relative` or its absolutely placed children escape the scroll box.
+
 ## Status (end of session 1)
 - All topic pages written: Physics 31, Further Maths (Y420, Y431, Y433, Y435), Maths 21, CS 23.
 - CS section 4.13 (systematic approach) lives in the extras of `cs/abstraction`.
