@@ -37,7 +37,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 ## Worked exam questions (session 2)
 - Each topic has `examples:[{title, marks, source, q, a, tip}], // end examples` — rendered on the "Exam practice" tab; solutions are hidden behind a button.
 - `q`/`a` are template literals (double the backslashes); `tip` is single-quoted, so use ’ not ASCII apostrophes.
-- `source` says what the question is modelled on, e.g. "In the style of Eduqas Component 2 (2023 Q6)". They are written in the style of real papers, not copied. Citations to H640 Paper 1 2023 and Y420 2023 were spot-checked against the real papers (all topics match). Only cite a year and question number when the real question is on that topic.
+- `source` says what the question is modelled on, e.g. "In the style of Eduqas Component 2 (2023 Q6)". They are written in the style of real papers, not copied. All 81 year-and-question citations were checked against the real papers in Dec 2026 (two corrected). Only cite a year and question number when the real question is on that topic.
 - Diagrams inside a question: inline `<svg class="exfig">` using `currentColor`.
 - `content/ready.js` also holds `ATLAS_EXAMPLES` (question counts per topic, shown on home and subject pages). Never edit it by hand: run `tools/build.py`.
 - Practice mode: `#/practice`, `#/practice/<subject>`, `#/practice/<subject>/<group id>` shows one random question at a time. Self-marks (“Got it” / “Not yet”) are saved in localStorage under `atlas.marks` as `{"subject/topic#index": "got"|"again"}`, so reordering a page’s examples shifts its marks.

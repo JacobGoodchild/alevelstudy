@@ -97,7 +97,7 @@
         a:`<p><b>(a)</b> $\\dfrac{\\Delta Q}{\\Delta t} = -KA\\dfrac{\\Delta\\theta}{\\Delta x}$; in magnitude $= 0.80\\times2.0\\times\\dfrac{10}{0.0040} = 4.0\\times10^{3}\\text{ W}$.</p>
         <p><b>(b)</b> The gap holds trapped air (or argon), which has a very low thermal conductivity, and the gap is narrow so convection is small. Most of the temperature difference is now across this poorly conducting gap, so the temperature gradient in each pane is small and the overall rate of heat flow is much lower.</p>`,
         tip:'In real windows the surface temperatures are much closer together than room and outside air, because of the still air layers on each side — that is why U-values are used for whole walls/windows.' },
-      { title:'U-values', marks:4, source:'In the style of Eduqas Component 3, Option D (2023 Q16)',
+      { title:'U-values', marks:4, source:'In the style of Eduqas Component 3, Option D (2023 Q14)',
         q:`<p>An uninsulated wall has a U-value of $1.5\\text{ W m}^{-2}\\text{ K}^{-1}$ and an area of $12\\text{ m}^2$.</p>
         <ol type="a"><li>Explain what the U-value means. [2]</li><li>Calculate the rate of heat loss when it is $20^\\circ\\text{C}$ inside and $5^\\circ\\text{C}$ outside. [2]</li></ol>`,
         a:`<p><b>(a)</b> $1.5\\text{ W}$ of heat flows through each square metre of wall for each kelvin of temperature difference between inside and outside.</p>
