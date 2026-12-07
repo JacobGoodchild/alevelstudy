@@ -51,6 +51,15 @@
           <li><b>Digital certificate</b>: issued by a Certificate Authority, it links a public key to an identity. The CA signs it, so you can trust the public key belongs to who it says.</li></ul></div>
       </div>` },
       { kind:'html', html:`<div class="cols2">
+        <div class="mini"><h3>Application-layer protocols in use</h3><ul>
+          <li><b>FTP</b>: an FTP client connects to an FTP server to upload/download files. <b>Anonymous</b> access: anyone can log in (often as “anonymous”) to public files; <b>non-anonymous</b>: needs a username and password.</li>
+          <li><b>SSH</b>: log in securely (encrypted) to a remote computer and run commands on it — remote management of servers. An SSH client can also open a TCP connection to another port and type application-level commands directly, e.g. <code>GET /index.html</code> for HTTP, <code>HELO</code>/<code>MAIL FROM</code>/<code>RCPT TO</code> for SMTP, <code>USER</code>/<code>PASS</code>/<code>RETR</code> for POP3.</li></ul></div>
+        <div class="mini"><h3>Servers and browsers</h3><ul>
+          <li><b>Email server</b>: receives outgoing mail from your client by <b>SMTP</b> and relays it (SMTP again) to the recipient’s mail server, which stores it in their mailbox. The recipient’s client <b>retrieves</b> it with <b>POP3</b> (downloads it).</li>
+          <li><b>Web server</b>: receives HTTP(S) requests and serves up web pages in text form (HTML, CSS, JavaScript) plus other resources.</li>
+          <li><b>Web browser</b>: requests the page, then each resource it refers to (images, scripts, styles), and <b>renders</b> them into what you see.</li></ul></div>
+      </div>` },
+      { kind:'html', html:`<div class="cols2">
         <div class="mini"><h3>REST and CRUD</h3><div class="tablewrap"><table class="t">
           <tr><th>CRUD</th><th>HTTP method</th><th>SQL</th></tr>
           <tr><td>Create</td><td>POST</td><td>INSERT</td></tr><tr><td>Retrieve</td><td>GET</td><td>SELECT</td></tr>

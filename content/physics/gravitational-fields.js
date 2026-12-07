@@ -120,11 +120,11 @@
       </table></div>` },
       { title:'Field lines and equipotentials around a planet',
         plot:{ w:300, h:260, x:[-3,3], y:[-2.6,2.6], noAxes:true,
-          params:[1.25,1.9,2.55].map(r=>({ fx:t=>r*Math.cos(t), fy:t=>r*Math.sin(t), t:[0,2*Math.PI], color:'soft', dash:true, width:1.3 }))
+          params:[1.0,1.333,2.0].map(r=>({ fx:t=>r*Math.cos(t), fy:t=>r*Math.sin(t), t:[0,2*Math.PI], color:'soft', dash:true, width:1.3 }))
             .concat([{ fx:t=>0.75*Math.cos(t), fy:t=>0.75*Math.sin(t), t:[0,2*Math.PI], color:'neg', fill:'neg', fillOpacity:0.25, width:1.5 }]),
           segs: Array.from({length:8},(_,k)=>{const a=k*Math.PI/4+Math.PI/8; return {x2:0.85*Math.cos(a),y2:0.85*Math.sin(a),x1:2.45*Math.cos(a),y1:2.45*Math.sin(a),arrow:true,color:'neg',width:1.6};}),
           labels:[{x:0,y:0,html:'$M$'},{x:1.55,y:2.35,html:'equipotential (dashed)',cls:'small'},{x:-1.9,y:-2.45,html:'field line (arrow, inwards)',cls:'small'}] },
-        cap:'Field lines point <b>inwards</b> — towards the mass. Equipotentials are spheres, getting further apart as you go out because the field weakens.' },
+        cap:'Field lines point <b>inwards</b> — towards the mass. Equipotentials are spheres. Drawn at equal steps of potential, they get further apart as you go out because the field weakens ($V \\propto -1/r$).' },
     ],
 
     defs: [

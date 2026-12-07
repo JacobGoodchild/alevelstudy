@@ -91,7 +91,7 @@
     ],
     extras:[
       { title:'Resonance in practice and the practicals', html:`<div class="cards2">
-        <div class="mini"><h3>Useful</h3><p>Tuning a radio circuit; microwave cooking (water molecules driven at resonance).</p></div>
+        <div class="mini"><h3>Useful</h3><p>Tuning a radio circuit (an LC circuit resonates at the station’s frequency); musical instruments (the body resonates to amplify the string); MRI scanners (nuclei resonating in a magnetic field).</p></div>
         <div class="mini"><h3>Avoid</h3><p>Bridges and buildings driven by wind or footsteps — add damping.</p></div>
         <div class="mini"><h3>$g$ with a pendulum</h3><p>Time many swings, vary $l$, plot $T^2$ against $l$: gradient $=4\\pi^2/g$.</p></div>
         <div class="mini"><h3>Damping of a spring</h3><p>Mass on a spring with a card to add air resistance; record amplitude after each cycle and see how it decays.</p></div>

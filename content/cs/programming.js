@@ -26,7 +26,8 @@
           { id:'d3', tex:'17.0\\ /\\ 5 = 3.4', label:'one <code>double</code> → real division', src:'memorise', display:false } ]},
         { id:'g2', col:2, row:1, title:'Rounding vs truncation', items:[
           { id:'r1', tex:'\\text{Math.Round}(2.7) = 3', label:'nearest. Careful: C# rounds halves to even by default, so <code>Math.Round(2.5) = 2</code>', src:'memorise', display:false },
-          { id:'r2', tex:'\\text{Math.Truncate}(-2.7) = -2', label:'chop off the fraction (toward zero); <code>(int)</code> cast does the same', src:'memorise', display:false } ]},
+          { id:'r2', tex:'\\text{Math.Truncate}(-2.7) = -2', label:'chop off the fraction (toward zero); <code>(int)</code> cast does the same', src:'memorise', display:false },
+          { id:'r3', tex:'\\text{Math.Pow}(2, 3) = 8', label:'exponentiation (returns a <code>double</code>). Careful: <code>2 ^ 3</code> is XOR in C# and gives 1!', src:'memorise', display:false } ]},
         { id:'g3', col:3, row:1, title:'Boolean', items:[
           { id:'b1', tex:'\\texttt{!}\\ \\ \\texttt{\\&\\&}\\ \\ \\texttt{||}\\ \\ \\texttt{\\^{}}', label:'NOT, AND, OR, XOR in C# (<code>^</code> on bools is XOR)', src:'memorise', display:false },
           { id:'b2', tex:'\\texttt{==}\\ \\ \\texttt{!=}\\ \\ \\texttt{<}\\ \\ \\texttt{<=}', label:'relational: equal, not equal, less than, …', src:'memorise', display:false } ]},

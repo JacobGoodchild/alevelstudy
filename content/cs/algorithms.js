@@ -84,7 +84,7 @@
           <p class="note">mid = (low + high) DIV 2. Three comparisons instead of six for linear search.</p></div>
       </div>` },
       { kind:'html', html:`<div class="cols2">
-        <div class="mini"><h3>Bubble sort: 5 1 4 2 8</h3><ul><li>Pass 1: 1 4 2 5 8 (8 “bubbles” to the end)</li><li>Pass 2: 1 2 4 5 8</li><li>Pass 3: no swaps → stop (with the swap flag improvement)</li></ul></div>
+        <div class="mini"><h3>Bubble sort: 5 1 4 2 8</h3><ul><li>Pass 1: 1 4 2 5 8 (5 moves right until it meets the larger 8; after each pass the largest unsorted item is in its final place)</li><li>Pass 2: 1 2 4 5 8</li><li>Pass 3: no swaps → stop (with the swap flag improvement)</li></ul></div>
         <div class="mini"><h3>Merge sort: 38 27 43 3 9 82 10</h3><ul><li>Split down to single items: [38] [27] [43] [3] [9] [82] [10]</li><li>Merge pairs: [27 38] [3 43] [9 82] [10]</li><li>Merge: [3 27 38 43] [9 10 82]</li><li>Merge: [3 9 10 27 38 43 82]</li></ul></div>
       </div>` },
       { kind:'html', html:`<div class="cols2">

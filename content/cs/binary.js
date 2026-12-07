@@ -42,6 +42,18 @@
           ticks:{ x:[1,2,3,4,5,6,7].map(v=>({v,label:String(v)})) } },
         cap:'Same number of bits, different trade-off. Fixed point: constant precision, small range. Floating point: much bigger range (and tiny values), but precision drops as numbers grow.' },
       { kind:'html', html:`<div class="cols2">
+        <div class="mini"><h3>Unsigned addition (with carries)</h3><pre class="code"><code>  0110 1011   (107)
++ 0011 0110   ( 54)
+  1 1111 11    carries
+= 1010 0001   (161)</code></pre><p class="note">Rules: 0+0 = 0, 0+1 = 1, 1+1 = 0 carry 1, 1+1+1 = 1 carry 1. If a carry comes out of the left bit, the answer doesn’t fit: <b>overflow</b>.</p></div>
+        <div class="mini"><h3>Unsigned multiplication (shift and add)</h3><pre class="code"><code>      1011   (11)
+    ×  101   ( 5)
+      1011   (1011 × 1)
+     0000    (1011 × 0, shifted 1)
++   1011     (1011 × 1, shifted 2)
+=   110111   (55)</code></pre><p class="note">For each 1 in the multiplier, write the other number shifted left that many places, then add. Shifting left one place multiplies by 2.</p></div>
+      </div>` },
+      { kind:'html', html:`<div class="cols2">
         <div class="mini"><h3>Two’s complement</h3><div class="tablewrap"><table class="t">
           <tr><th>Place value</th><td>−128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td></tr>
           <tr><th>+45</th><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>

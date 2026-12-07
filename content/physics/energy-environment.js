@@ -35,7 +35,7 @@
         { id:'g2', col:2, row:1, title:'Power from moving fluids', items:[
           { id:'wind', tex:'P=\\tfrac12A\\rho v^3', label:'power available in the wind', src:'booklet' },
           { id:'hyd', tex:'P=\\frac{m}{t}gh=\\rho\\frac{V}{t}gh', label:'hydro / tidal / pumped storage', src:'derived' },
-          { id:'eff', tex:'\\text{efficiency}=\\frac{\\text{useful output}}{\\text{input}}', label:'', src:'memorise', display:false } ]},
+          { id:'eff', tex:'\\text{efficiency}=\\frac{\\text{useful output}}{\\text{input}}', label:'', src:'booklet', display:false } ]},
         { id:'g3', col:3, row:1, title:'Heat flow', items:[
           { id:'cond', tex:'\\frac{\\Delta Q}{\\Delta t}=-AK\\frac{\\Delta\\theta}{\\Delta x}', label:'$K$ = thermal conductivity (W m⁻¹ K⁻¹)', src:'booklet' },
           { id:'U', tex:'P=UA\\Delta\\theta', label:'$U$ in W m⁻² K⁻¹; low $U$ = good insulator', src:'booklet' },
