@@ -89,4 +89,6 @@ window.ATLAS_READY = [
   'cs/representing-data',
   'cs/hardware-software',
   'cs/logic',
+  'cs/organisation',
+  'cs/assembly-io',
 ];
