@@ -49,7 +49,7 @@
       { title:'$x$, $v$ and $a$ against time ($\\varepsilon = 0$)', wide:true,
         plot:{ w:640, h:260, x:[0,4.2], y:[-2.6,2.6], xLabel:'$t$', yLabel:'',
           curves:[
-            { f:t=>A*Math.cos(W*t), color:'acc', label:'$x=A\\cos\\omega t$', labelAt:4.05, labelY:1.25 },
+            { f:t=>A*Math.cos(W*t), color:'acc', label:'$x=A\\cos\\omega t$', labelAt:3.75, labelY:1.3 },
             { f:t=>-A*W*Math.sin(W*t)*0.75, color:'pos', label:'$v$ (max $A\\omega$)', labelAt:1.62, labelY:2.55 },
             { f:t=>-A*W*W*Math.cos(W*t)*0.22, color:'neg', dash:true, label:'$a$ (max $\\omega^2A$)', labelAt:2.15, labelY:2.45 } ],
           ticks:{ x:[{v:1,label:'$T/2$'},{v:2,label:'$T$'},{v:3,label:'$3T/2$'},{v:4,label:'$2T$'}] } },

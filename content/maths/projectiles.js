@@ -35,7 +35,7 @@
       { title:'Launch at 20 m s⁻¹, different angles', wide:true, plot:{ w:640, h:250, x:[0,44], y:[0,21], xLabel:'$x$ / m', yLabel:'$y$ / m',
           params:[ path(30,'neg'), path(45,'acc'), path(60,'pos'), path(75,'purple') ],
           labels:[{x:20,y:4.6,html:'30°',cls:'small'},{x:20,y:10.9,html:'45°',cls:'small'},{x:17.7,y:16.2,html:'60°',cls:'small'},{x:10.3,y:20.1,html:'75°',cls:'small'}],
-          points:[{x:U*U/g,y:0,label:'max range 40.8 m',dx:0,dy:1.1}] },
+          points:[{x:U*U/g,y:0,label:'max range 40.8 m',dx:-0.5,dy:2.4,cls:'small r'}] },
         cap:'45° goes furthest. Complementary angles (30° and 60°) give the same range. Steeper launches go higher and stay up longer.' },
     ],
     examples:[

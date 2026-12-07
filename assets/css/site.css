@@ -254,7 +254,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 
 /* ---------- small-screen tidy ---------- */
 .fx{overflow-x:auto;overflow-y:hidden}
-.ggwrap{max-width:100%}
+.ggwrap{max-width:100%;position:relative}
 @media (max-width:600px){
   .app{padding:16px 14px 50px}
   .tabs{margin:6px -14px 14px;padding:8px 14px;top:45px}
@@ -267,3 +267,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .graphs>*,.examples>*{min-width:0}
 .ex-q p,.ex-sol p,.ex-sol li,.ex-q li{overflow-x:auto;overflow-y:hidden}
 .ex pre.code{max-width:100%}
+@media (max-width:480px){
+  .plot .pl{white-space:normal;width:max-content;max-width:62%}
+  .lg-label{white-space:normal;max-width:42vw;text-align:center}
+  .node .nt,.node .nx{overflow-wrap:anywhere}
+}
