@@ -71,6 +71,24 @@
         <div class="mini"><h3>Background</h3><p>Measure the count rate with no source present, then subtract it from every reading.</p></div>
         <div class="mini"><h3>Specified practicals</h3><p>Dice analogy: each roll, remove dice showing a six ($\\lambda = 1/6$ per roll) — the numbers left fall exponentially. Gamma intensity with distance: corrected count rate ∝ $1/d^2$.</p></div>
         </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Dating a rock', marks:4, source:'In the style of Eduqas Component 3 (2023 Q7)',
+        q:`<p>Uranium-235 has a half-life of $704$ million years. A rock contains $80.0\\%$ of its original uranium-235. Determine the age of the rock.</p>`,
+        a:`<p>$N = N_0e^{-\\lambda t}$ with $\\lambda = \\dfrac{\\ln2}{T_{1/2}}$.</p>
+        <p>$0.800 = e^{-\\lambda t} \\Rightarrow t = \\dfrac{\\ln(1/0.800)}{\\ln2}\\times704 = \\dfrac{0.2231}{0.6931}\\times704 = 227$ million years.</p>`,
+        tip:'Keep the time in millions of years throughout — no need to convert to seconds when the half-life and answer share units.' },
+      { title:'Activity of a source', marks:5, source:'In the style of Eduqas Component 3',
+        q:`<p>A cobalt-60 source (half-life $5.27$ years) has an activity of $4.0\\times10^{6}\\text{ Bq}$. ($1\\text{ year} = 3.16\\times10^{7}\\text{ s}$.)</p>
+        <ol type="a"><li>Calculate the decay constant in s⁻¹. [2]</li><li>Calculate the number of undecayed nuclei. [1]</li><li>Calculate the activity after 10 years. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $\\lambda = \\dfrac{\\ln2}{5.27\\times3.16\\times10^7} = 4.2\\times10^{-9}\\text{ s}^{-1}$.</p>
+        <p><b>(b)</b> $A = \\lambda N \\Rightarrow N = \\dfrac{4.0\\times10^6}{4.16\\times10^{-9}} = 9.6\\times10^{14}$.</p>
+        <p><b>(c)</b> $A = A_0e^{-\\lambda t} = 4.0\\times10^6\\,e^{-(\\ln 2)(10/5.27)} = 1.1\\times10^{6}\\text{ Bq}$.</p>`,
+        tip:'$A = \\lambda N$ needs $\\lambda$ in s⁻¹ to give becquerels. For “after $t$”, you can use the half-life directly: $(1/2)^{t/T_{1/2}}$.' },
+      { title:'Radon in homes', marks:3, source:'In the style of Eduqas Component 3 (evaluate/risk)',
+        q:`<p>Radon gas is an alpha emitter that seeps into some houses. Explain why radon is more dangerous when breathed in than an alpha source outside the body.</p>`,
+        a:`<p>Alpha particles are strongly ionising but have a very short range (a few cm of air) and are stopped by the dead outer layer of skin — so outside the body they do little harm. Breathed in, the radon decays <b>inside</b> the lungs, right next to living cells; all the ionising energy is deposited there, damaging DNA and raising the risk of cancer.</p>`,
+        tip:'Ionising power and penetration are opposite: alpha is the most dangerous inside, the least dangerous outside.' }
+    ], // end examples
   });
 })();

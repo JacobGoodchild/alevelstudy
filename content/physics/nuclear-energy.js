@@ -47,6 +47,19 @@
       { term:'Unified atomic mass unit, u', ref:'3.8 (b)', def:'Exactly one twelfth of the mass of one atom of carbon-12 (so a carbon-12 atom has mass exactly 12 u). 1 u = $1.66\\times10^{-27}$ kg.' },
       { term:'Binding energy of a nucleus', ref:'3.8 (b)', def:'The energy that has to be supplied to dissociate a nucleus into its constituent nucleons. (It is not energy the nucleus possesses.)', unit:'J or MeV' },
       { term:'Conservation of mass–energy', ref:'3.8 (d)', def:'Energy cannot be lost or gained, only transferred from one form to another. The energy in a body can be measured by multiplying its mass by $c^2$.' },
-    ]
+    ],
+    examples:[
+{ title:'Energy from fusion', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>Deuterium and tritium fuse: $^2_1\\text{H} + {}^3_1\\text{H} \\to {}^4_2\\text{He} + {}^1_0\\text{n}$. Masses: $^2\\text{H}$ $2.014102\\text{ u}$, $^3\\text{H}$ $3.016049\\text{ u}$, $^4\\text{He}$ $4.002603\\text{ u}$, n $1.008665\\text{ u}$. Calculate the energy released in MeV.</p>`,
+        a:`<p>Mass before $= 5.030151\\text{ u}$; after $= 5.011268\\text{ u}$. Mass defect $= 0.018883\\text{ u}$.</p>
+        <p>$1\\text{ u} \\equiv 931\\text{ MeV}$, so energy $= 0.018883\\times931 = 17.6\\text{ MeV}$.</p>`,
+        tip:'Use at least 6 significant figures in the masses — the difference is tiny, so rounding early wipes it out.' },
+      { title:'Binding energy of iron-56', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>The mass of an iron-56 nucleus ($Z = 26$) is $55.920\\,663\\text{ u}$. Proton mass $1.007\\,276\\text{ u}$; neutron mass $1.008\\,665\\text{ u}$. Calculate the binding energy per nucleon, and explain why neither fission nor fusion of iron releases energy.</p>`,
+        a:`<p>Mass of separate nucleons $= 26(1.007276) + 30(1.008665) = 56.449126\\text{ u}$. Mass defect $= 56.449126 - 55.920663 = 0.528463\\text{ u}$.</p>
+        <p>Binding energy $= 0.528463\\times931 = 492\\text{ MeV}$; per nucleon $= 492/56 = 8.79\\text{ MeV}$.</p>
+        <p>Iron is at (very near) the peak of the binding energy per nucleon curve. Energy is released only when the products are <b>more</b> tightly bound per nucleon; splitting iron or fusing it both move <b>down</b> the curve, so they need energy instead.</p>`,
+        tip:'Binding energy is the energy needed to pull the nucleus apart — it is not energy stored “in” the nucleus.' }
+    ], // end examples
   });
 })();

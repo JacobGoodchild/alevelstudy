@@ -54,6 +54,23 @@
         <div class="mini"><h3>Specific heat capacity of a solid</h3><p>Electric heater in a metal block: energy $=VIt$; measure the temperature rise; $c = \\frac{VIt}{m\\Delta\\theta}$. Insulate to cut heat losses.</p></div>
         <div class="mini"><h3>Absolute zero from the gas laws</h3><p>Fixed volume of air heated in a water bath; plot $p$ against $\\theta$; extrapolate to $p = 0$.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Specific heat capacity of water', marks:5, source:'In the style of Eduqas Component 1 (2023 Q2)',
+        q:`<p>A $20\\text{ W}$ heater warms $0.25\\text{ kg}$ of water for $5.0\\text{ minutes}$, and the temperature rises by $5.7\\text{ K}$.</p>
+        <ol type="a"><li>Calculate the specific heat capacity of water from these results. [2]</li>
+        <li>Before starting, the student cooled the apparatus below room temperature by the same amount it would end above it. Explain why this is good practice. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $Q = Pt = 20\\times300 = 6000\\text{ J}$. $c = \\dfrac{Q}{m\\Delta\\theta} = \\dfrac{6000}{0.25\\times5.7} = 4.2\\times10^{3}\\text{ J kg}^{-1}\\text{ K}^{-1}$.</p>
+        <p><b>(b)</b> While the water is colder than the room it <b>gains</b> heat from the surroundings; while warmer it <b>loses</b> heat. Starting the same amount below as it finishes above roughly cancels these, so the result is more accurate.</p>`,
+        tip:'Convert minutes to seconds. Heat losses mean the measured $c$ is usually too <b>high</b> (some energy didn’t warm the water).' },
+      { title:'A p–V cycle and the first law', marks:6, source:'In the style of Eduqas Component 1 (2023 Q4)',
+        q:`<p>An ideal gas is taken round a cycle. A → B is isothermal: the gas expands from $1.0\\times10^{-3}\\text{ m}^3$ at $2.0\\times10^{5}\\text{ Pa}$ to $3.0\\times10^{-3}\\text{ m}^3$.</p>
+        <ol type="a"><li>Calculate the pressure at B. [1]</li><li>The work done by the gas from A → B is $220\\text{ J}$. State the heat flow into the gas during A → B, with a reason. [2]</li>
+        <li>Over the whole cycle the net work done <b>by</b> the gas is $90\\text{ J}$. Find the net heat flow over the cycle. [3]</li></ol>`,
+        a:`<p><b>(a)</b> Isothermal: $pV$ constant. $p_B = \\dfrac{2.0\\times10^5\\times1.0\\times10^{-3}}{3.0\\times10^{-3}} = 6.7\\times10^{4}\\text{ Pa}$.</p>
+        <p><b>(b)</b> Same temperature → no change in internal energy, $\\Delta U = 0$. First law $\\Delta U = Q - W$, so $Q = W = 220\\text{ J}$ <b>into</b> the gas.</p>
+        <p><b>(c)</b> Back to the start → $\\Delta U = 0$ for the whole cycle. $Q = W = +90\\text{ J}$: a net $90\\text{ J}$ of heat flows <b>into</b> the gas (the area enclosed by the loop).</p>`,
+        tip:'Eduqas uses $\\Delta U = Q - W$ with $W$ = work done <b>by</b> the gas. Round a full cycle, $\\Delta U = 0$ always.' }
+    ], // end examples
   });
 })();

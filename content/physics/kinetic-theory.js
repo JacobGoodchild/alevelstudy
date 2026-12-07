@@ -57,6 +57,23 @@
         <li>Collisions (with each other and the walls) are elastic.</li>
         <li>No forces between molecules except during collisions; collisions take negligible time.</li></ul></div>
         <div class="mini"><h3>Why there’s pressure</h3><p>Each molecule bouncing off a wall changes momentum by $2mc$. Lots of these per second is a force on the wall; force per area is pressure.</p></div></div>` }
-    ]
+    ],
+    examples:[
+{ title:'Root mean square speed', marks:5, source:'In the style of Eduqas Component 1 (2023 Q7)',
+        q:`<p>(a) Three gas molecules have speeds of $394$, $453$ and $527\\text{ m s}^{-1}$. Calculate their r.m.s. speed. [2]</p>
+        <p>(b) Calculate the r.m.s. speed of nitrogen molecules ($M = 0.028\\text{ kg mol}^{-1}$) at $300\\text{ K}$. [3]</p>`,
+        a:`<p><b>(a)</b> Square, mean, root: $c_{\\text{rms}} = \\sqrt{\\dfrac{394^2 + 453^2 + 527^2}{3}} = \\sqrt{\\dfrac{638\\,174}{3}} = 461\\text{ m s}^{-1}$.</p>
+        <p><b>(b)</b> $\\tfrac12m\\overline{c^2} = \\tfrac32kT$, or per mole: $c_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}} = \\sqrt{\\dfrac{3(8.31)(300)}{0.028}} = 517\\text{ m s}^{-1}$.</p>`,
+        tip:'The r.m.s. is not the mean (that would be 458). Use molar mass in kg, not g.' },
+      { title:'Why a gas exerts a pressure', marks:3, source:'In the style of Eduqas Component 1 (2023 Q7a)',
+        q:`<p>Explain, using the kinetic theory and the idea of momentum, why a gas exerts a pressure on the walls of its container.</p>`,
+        a:`<p>Molecules move randomly and collide with the walls. In each collision a molecule’s momentum changes (it bounces back), so the wall exerts a force on it — and by Newton’s 3rd law it exerts an equal force on the wall. Huge numbers of collisions per second give a steady average force; pressure is this force divided by the wall’s area.</p>`,
+        tip:'Three marks = three links: change of momentum → force (Newton 2/3) → pressure = force/area.' },
+      { title:'Ideal gas', marks:3, source:'In the style of Eduqas Component 1',
+        q:`<p>A $0.020\\text{ m}^3$ cylinder holds an ideal monatomic gas at $1.0\\times10^{5}\\text{ Pa}$ and $290\\text{ K}$. Calculate the number of moles and the internal energy of the gas.</p>`,
+        a:`<p>$n = \\dfrac{pV}{RT} = \\dfrac{(1.0\\times10^5)(0.020)}{(8.31)(290)} = 0.83\\text{ mol}$.</p>
+        <p>For an ideal monatomic gas all the internal energy is kinetic: $U = \\tfrac32nRT = \\tfrac32pV = \\tfrac32(1.0\\times10^5)(0.020) = 3.0\\times10^{3}\\text{ J}$.</p>`,
+        tip:'Temperatures in kelvin, always. $U = \\tfrac32pV$ is a quick route when you’re given $p$ and $V$.' }
+    ], // end examples
   });
 })();

@@ -50,6 +50,20 @@
       { term:'Hadron', ref:'3.7 (f)', def:'Particles consisting of quarks or antiquarks bound together. Only hadrons (and quarks/antiquarks themselves) can ‘feel’ the strong force.' },
       { term:'Baryon', ref:'3.7 (f)', def:'A hadron consisting of 3 quarks or 3 antiquarks. The best known baryons are the nucleons (protons and neutrons).' },
       { term:'Meson', ref:'3.7 (f)', def:'A hadron consisting of a quark–antiquark pair.' },
-    ]
+    ],
+    examples:[
+{ title:'Using conservation laws', marks:4, source:'In the style of Eduqas Component 3 (2023 Q8)',
+        q:`<p>In beta-minus decay, $\\text{n} \\to \\text{p} + \\text{e}^- + X$. Use conservation of charge, baryon number and lepton number to identify $X$, and state which interaction is responsible.</p>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th></th><th>n</th><th>→ p</th><th>+ e⁻</th><th>+ X</th></tr>
+        <tr><td>Charge</td><td>0</td><td>+1</td><td>−1</td><td>0</td></tr><tr><td>Baryon number</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+        <tr><td>Lepton number</td><td>0</td><td>0</td><td>+1</td><td>−1</td></tr></table></div>
+        <p>$X$ has no charge, no baryon number, and lepton number $-1$: it is an <b>electron antineutrino</b>, $\\bar\\nu_e$. The <b>weak</b> interaction is responsible — a quark changes flavour (d → u, so udd → uud).</p>`,
+        tip:'Lay it out as a table: it’s quick, clear and shows every conservation law for the method marks.' },
+      { title:'A particle that decays into two photons', marks:3, source:'In the style of Eduqas Component 3 (2023 Q8)',
+        q:`<p>A stationary neutral particle $X$ decays into two gamma photons, each of energy $67.5\\text{ MeV}$. Calculate its mass in kg, and explain why two photons are produced, not one.</p>`,
+        a:`<p>Total energy $= 135\\text{ MeV} = 135\\times10^6\\times1.60\\times10^{-19} = 2.16\\times10^{-11}\\text{ J}$. $m = \\dfrac{E}{c^2} = \\dfrac{2.16\\times10^{-11}}{(3.00\\times10^8)^2} = 2.4\\times10^{-28}\\text{ kg}$ (it’s a neutral pion, $\\pi^0$).</p>
+        <p>It starts at rest with zero momentum. A single photon always carries momentum, so momentum is only conserved if two photons go off in opposite directions.</p>`,
+        tip:'MeV → J: multiply by $1.60\\times10^{-13}$.' }
+    ], // end examples
   });
 })();

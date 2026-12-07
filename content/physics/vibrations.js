@@ -96,6 +96,25 @@
         <div class="mini"><h3>$g$ with a pendulum</h3><p>Time many swings, vary $l$, plot $T^2$ against $l$: gradient $=4\\pi^2/g$.</p></div>
         <div class="mini"><h3>Damping of a spring</h3><p>Mass on a spring with a card to add air resistance; record amplitude after each cycle and see how it decays.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Simple pendulum energy', marks:7, source:'In the style of Eduqas Component 1 (2023 Q6)',
+        q:`<p>A simple pendulum with a $0.15\\text{ kg}$ bob has a period of $1.6\\text{ s}$ and swings with an amplitude of $6.0\\text{ cm}$.</p>
+        <ol type="a"><li>Show that its length is about $0.64\\text{ m}$. [2]</li><li>Calculate the bob’s maximum speed and maximum kinetic energy. [3]</li>
+        <li>Explain why the tension in the string at the bottom of the swing is greater than the weight of the bob. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $T = 2\\pi\\sqrt{\\dfrac{l}{g}} \\Rightarrow l = \\dfrac{gT^2}{4\\pi^2} = \\dfrac{9.81(1.6)^2}{4\\pi^2} = 0.636\\text{ m}$ ✓</p>
+        <p><b>(b)</b> $\\omega = \\dfrac{2\\pi}{T} = 3.93\\text{ rad s}^{-1}$. $v_{\\max} = A\\omega = 0.060\\times3.93 = 0.24\\text{ m s}^{-1}$. $E_k = \\tfrac12mv^2 = \\tfrac12(0.15)(0.236)^2 = 4.2\\times10^{-3}\\text{ J}$.</p>
+        <p><b>(c)</b> At the bottom the bob is moving in a circle, so it needs a resultant force <b>upwards</b> (towards the pivot): $T - mg = \\dfrac{mv^2}{l}$. So $T$ must be bigger than $mg$.</p>`,
+        tip:'Maximum speed is at the centre of the swing; use $v_{\\max} = A\\omega$ — no need for energy conservation.' },
+      { title:'Investigating forced oscillations', marks:6, source:'QER style — Eduqas set this as a 6-mark extended response (2023 C1)',
+        q:`<p>Describe how you would investigate forced oscillations of a mass on a spring, and describe what you would expect to find about the amplitude of the oscillations.</p>`,
+        a:`<p><b>Method.</b> Hang the mass on a spring from a vibration generator driven by a signal generator. Find the natural frequency first by timing 10 free oscillations. Then set the driving frequency, wait for steady oscillations, and measure the amplitude with a ruler behind the mass (or a motion sensor). Repeat over a range of frequencies, taking smaller steps near the natural frequency. Repeat with damping (e.g. a card attached to the mass).</p>
+        <p><b>Results.</b> The mass oscillates at the <b>driving</b> frequency. Amplitude is small at low and high frequency, and largest when the driving frequency equals the natural frequency — <b>resonance</b>. With more damping the peak is lower and broader, and shifts slightly to a lower frequency.</p>`,
+        tip:'QER marks need both parts: a workable method (what you vary, what you measure, how) and what you expect (resonance peak, effect of damping). Sketching the amplitude–frequency curve helps.' },
+      { title:'Mass on a spring', marks:3, source:'In the style of Eduqas Component 1',
+        q:`<p>A $0.25\\text{ kg}$ mass hangs on a spring of stiffness $40\\text{ N m}^{-1}$. Calculate its period of oscillation. State what happens to the period if the amplitude is doubled.</p>`,
+        a:`<p>$T = 2\\pi\\sqrt{\\dfrac{m}{k}} = 2\\pi\\sqrt{\\dfrac{0.25}{40}} = 0.50\\text{ s}$.</p><p>Doubling the amplitude makes no difference: SHM is <b>isochronous</b> (the period doesn’t depend on amplitude).</p>`,
+        tip:'Period depends only on $m$ and $k$ (spring) or $l$ and $g$ (pendulum) — never on amplitude.' }
+    ], // end examples
   });
 })();
