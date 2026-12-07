@@ -87,4 +87,6 @@ window.ATLAS_READY = [
   'cs/binary',
   'cs/coding',
   'cs/representing-data',
+  'cs/hardware-software',
+  'cs/logic',
 ];
