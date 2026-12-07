@@ -1,0 +1,5 @@
+/* Topics with finished pages (subject/topic). Add a key here when a page is written. */
+window.ATLAS_VERSION = '1';
+window.ATLAS_READY = [
+  'physics/electric-fields',
+];
