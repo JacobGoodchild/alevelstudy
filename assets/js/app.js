@@ -124,7 +124,7 @@
       <h1>${s.name}</h1>
       <p class="lede">${s.blurb}</p>
       ${(()=>{ const total = allTopics(s).reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
-        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
+        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><a class="btn" href="#/${s.id}/memorise">${s.id==='cs'?'Rules to memorise':'Formulas to memorise'}</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
       <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content ${allTopics(s).every(t=>isReady(s,t))?'':'<span class="badge soon">soon</span> page not written yet'}</div>
       ${s.groups.map(g=>`
         <section class="paper">
@@ -357,6 +357,37 @@
     next();
   }
 
+  // ---------- one sheet of everything to memorise (not in the booklet) ----------
+  function memorise(s){
+    document.body.dataset.subject = s.id;
+    setCrumbs([{t:s.name, href:'#/'+s.id}, {t:'To memorise'}]);
+    document.title = 'To memorise · '+s.name+' · A-level Atlas';
+    const isCS = s.id==='cs';
+    app.innerHTML = `<div class="kicker">${s.code}</div><h1>${isCS?'Rules and facts to memorise':'Formulas to memorise'}</h1>
+      <p class="lede">${isCS?'Every rule, number and fact from the topic pages that you need to know by heart, on one sheet.'
+        :'Every formula from the topic pages that is <b>not</b> given in the exam’s formula booklet, on one sheet. Cover the right-hand side and test yourself.'} Use your browser’s print option for a paper copy.</p>
+      <div class="memo-tools"><label><input type="checkbox" id="mhide"> Hide the formulas (self-test: say each one, then tap to reveal)</label></div>
+      <div id="memo"><p class="note">Loading every topic…</p></div>`;
+    const ts = allTopics(s).filter(t=>isReady(s,t));
+    Promise.all(ts.map(t=>load(s.id+'/'+t.id).catch(()=>null))).then(ds=>{
+      let n = 0;
+      const html = s.groups.map(g=>{
+        const rows = g.topics.map(t=>{ const d = ds[ts.findIndex(x=>x.id===t.id)]; if (!d || !d.formulas) return '';
+          const items = d.formulas.groups.flatMap(G=>G.items).filter(it=>it.src==='memorise');
+          if (!items.length) return ''; n += items.length;
+          return `<div class="memo-topic"><h3><a href="#/${s.id}/${t.id}/formulas">${esc(t.title)}</a></h3>${items.map(it=>`
+            <div class="memo-row"><div class="memo-l">${it.label||''}</div><div class="memo-x${it.label?'':' bare'}" tabindex="0">${tex(it.tex)}</div></div>`).join('')}</div>`; }).join('');
+        return rows ? `<section class="paper"><div class="paper-head"><h2>${g.name}</h2><span class="sub">${g.sub||''}</span></div><div class="memo-grid">${rows}</div></section>` : '';
+      }).join('');
+      const m = document.getElementById('memo'); if (!m) return;
+      m.innerHTML = `<p class="pstats">${n} items across ${ts.length} topics.</p>` + html;
+      Atlas.math(m);
+      const box = document.getElementById('mhide');
+      box.onchange = ()=>{ m.classList.toggle('hide', box.checked); m.querySelectorAll('.memo-x.shown').forEach(x=>x.classList.remove('shown')); };
+      m.addEventListener('click', e=>{ const x = e.target.closest('.memo-x'); if (x && m.classList.contains('hide')) x.classList.toggle('shown'); });
+    });
+  }
+
   // ---------- router ----------
   function route(){
     const parts = location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
@@ -366,6 +397,7 @@
     const s = subj(parts[0]);
     if (!s) return home();
     if (parts.length===1) return subject(s);
+    if (parts[1]==='memorise') return memorise(s);
     const t = allTopics(s).find(x=>x.id===parts[1]);
     if (!t) return subject(s);
     topic(s,t,parts[2]);

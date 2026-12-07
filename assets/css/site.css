@@ -318,3 +318,20 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .ex[data-mark="again"]{border-left:4px solid var(--warn)}
 .tile .meta.mine{margin-top:6px;font-size:12.5px;color:var(--ink3)}
 .badge.got{background:var(--good);color:#fff}
+/* ---------- to-memorise sheet ---------- */
+.memo-tools{font-size:14px;color:var(--ink2);margin:0 0 14px}
+.memo-tools input{margin-right:6px;vertical-align:-2px}
+.memo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+.memo-topic{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);min-width:0}
+.memo-topic h3{margin:0 0 6px;font-size:15px}
+.memo-topic h3 a{color:var(--accent);text-decoration:none}
+.memo-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.memo-row:first-of-type{border-top:0}
+.memo-l{font-size:13.5px;color:var(--ink2)}
+.memo-x{overflow-x:auto;overflow-y:hidden;border-radius:6px;padding:2px 4px}
+#memo.hide .memo-x:not(.bare){cursor:pointer;background:var(--soft)}
+#memo.hide .memo-x:not(.bare)>*{visibility:hidden}
+#memo.hide .memo-x.shown{background:transparent}
+#memo.hide .memo-x.shown>*{visibility:visible}
+@media (max-width:520px){.memo-row{grid-template-columns:minmax(0,1fr)}.memo-row .memo-l{order:0}}
+@media print{.memo-tools,.subj-practice{display:none}.memo-topic{box-shadow:none;break-inside:avoid}}
