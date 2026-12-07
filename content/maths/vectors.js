@@ -46,7 +46,14 @@
         q:`<p>$A$ is $(1, 2, -1)$ and $B$ is $(4, -1, 5)$. (a) Find $|\\overrightarrow{AB}|$ exactly. [2] (b) $P$ lies on $AB$ with $AP : PB = 1 : 2$. Find the coordinates of $P$. [2]</p>`,
         a:`<p><b>(a)</b> $\\overrightarrow{AB} = (3, -3, 6)$; $|\\overrightarrow{AB}| = \\sqrt{9+9+36} = \\sqrt{54} = 3\\sqrt6$.</p>
         <p><b>(b)</b> $\\overrightarrow{OP} = \\overrightarrow{OA} + \\tfrac13\\overrightarrow{AB} = (1,2,-1) + (1,-1,2) = (2, 1, 1)$.</p>`,
-        tip:'Ratio 1 : 2 means $P$ is $\\tfrac13$ of the way from $A$.' }
+        tip:'Ratio 1 : 2 means $P$ is $\\tfrac13$ of the way from $A$.' },
+{ title:'Completing a parallelogram', marks:4, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>$A$, $B$ and $C$ have position vectors $\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}$, $\\begin{pmatrix}4\\\\0\\\\5\\end{pmatrix}$ and $\\begin{pmatrix}6\\\\-1\\\\2\\end{pmatrix}$.</p>
+        <p>(a) Find the position vector of $D$ such that $ABCD$ is a parallelogram. [2]</p>
+        <p>(b) Show that $ABCD$ is not a rhombus. [2]</p>`,
+        a:`<p><b>(a)</b> In parallelogram $ABCD$, $\\overrightarrow{AD} = \\overrightarrow{BC} = \\begin{pmatrix}2\\\\-1\\\\-3\\end{pmatrix}$, so $\\mathbf{d} = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix} + \\begin{pmatrix}2\\\\-1\\\\-3\\end{pmatrix} = \\begin{pmatrix}3\\\\1\\\\0\\end{pmatrix}$.</p>
+        <p><b>(b)</b> $|\\overrightarrow{AB}| = \\left|\\begin{pmatrix}3\\\\-2\\\\2\\end{pmatrix}\\right| = \\sqrt{17}$ and $|\\overrightarrow{BC}| = \\sqrt{4 + 1 + 9} = \\sqrt{14}$. Adjacent sides are different lengths, so it is not a rhombus.</p>`,
+        tip:'Go round the shape in letter order: in $ABCD$, $\\overrightarrow{AD}$ is parallel and equal to $\\overrightarrow{BC}$, not $\\overrightarrow{CB}$.' }
     ], // end examples
   });
 })();

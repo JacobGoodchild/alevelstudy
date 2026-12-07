@@ -54,7 +54,16 @@
         q:`<p>A box slides down a rough slope inclined at $25^\\circ$; the coefficient of friction is 0.3. Find its acceleration. Use $g = 9.8\\text{ m s}^{-2}$.</p>`,
         a:`<p>Perpendicular to slope: $R = mg\\cos25^\\circ$. Friction $= \\mu R = 0.3mg\\cos25^\\circ$ (up the slope).</p>
         <p>Down the slope: $mg\\sin25^\\circ - 0.3mg\\cos25^\\circ = ma \\Rightarrow a = 9.8(\\sin25^\\circ - 0.3\\cos25^\\circ) = 1.48\\text{ m s}^{-2}$.</p>`,
-        tip:'The mass cancels. Draw the force diagram first: weight, normal reaction, friction opposing motion.' }
+        tip:'The mass cancels. Draw the force diagram first: weight, normal reaction, friction opposing motion.' },
+{ title:'Person in a lift', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>A lift of mass 500 kg carries a person of mass 70 kg. The lift is pulled up by a cable and accelerates upwards at 0.8 m s$^{-2}$. Take $g = 9.8$ m s$^{-2}$.</p>
+        <p>(a) Find the tension in the cable. [2]</p>
+        <p>(b) Find the force the floor of the lift exerts on the person. [2]</p>
+        <p>(c) State the force the person exerts on the floor, and which of Newton’s laws you used. [1]</p>`,
+        a:`<p><b>(a)</b> Whole system (570 kg), up positive: $T - 570g = 570 \\times 0.8 \\Rightarrow T = 570 \\times 10.6 = 6042 \\approx 6040\\text{ N}$.</p>
+        <p><b>(b)</b> Person alone: $R - 70g = 70 \\times 0.8 \\Rightarrow R = 70 \\times 10.6 = 742\\text{ N}$.</p>
+        <p><b>(c)</b> 742 N downwards, by Newton’s third law.</p>`,
+        tip:'Choose your system on purpose: the whole lift for the cable tension, the person alone for the reaction. Draw a force diagram for each.' }
     ], // end examples
   });
 })();

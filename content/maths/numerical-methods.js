@@ -51,7 +51,16 @@
         a:`<p>$h = 0.25$. $y$ values: $1,\\ 1.0645,\\ 1.2840,\\ 1.7551,\\ 2.7183$.</p>
         <p>$\\approx \\tfrac12(0.25)\\{(1 + 2.7183) + 2(1.0645 + 1.2840 + 1.7551)\\} = 1.491$.</p>
         <p><b>Over</b>-estimate: the curve is convex (bends upwards) on $[0, 1]$, so each trapezium’s top lies above the curve.</p>`,
-        tip:'More strips → better estimate. The true value is about 1.463.' }
+        tip:'More strips → better estimate. The true value is about 1.463.' },
+{ title:'Fixed-point iteration', marks:6, source:'In the style of OCR MEI H640 Paper 3',
+        q:`<p>The equation $x^3 - 3x - 5 = 0$ has one real root, $\\alpha$.</p>
+        <p>(a) Show that $\\alpha$ lies between 2 and 3. [2]</p>
+        <p>(b) Use the iteration $x_{n+1} = \\sqrt[3]{3x_n + 5}$ with $x_0 = 2$ to find $\\alpha$ correct to 3 decimal places. [3]</p>
+        <p>(c) Show that your answer is correct to 3 d.p. [1]</p>`,
+        a:`<p><b>(a)</b> $f(2) = 8 - 6 - 5 = -1 \\lt 0$, $f(3) = 27 - 9 - 5 = 13 \\gt 0$. There is a sign change and $f$ is continuous, so there is a root between 2 and 3.</p>
+        <p><b>(b)</b> $x_1 = 2.2240$, $x_2 = 2.2684$, $x_3 = 2.2770$, $x_4 = 2.2786$, $x_5 = 2.2789$, $x_6 = 2.2790$. So $\\alpha \\approx 2.279$.</p>
+        <p><b>(c)</b> $f(2.2785) = -0.0065 \\lt 0$ and $f(2.2795) = +0.0061 \\gt 0$. The sign change shows $2.2785 \\lt \\alpha \\lt 2.2795$, so $\\alpha = 2.279$ to 3 d.p.</p>`,
+        tip:'To prove an answer to 3 d.p., test the two bounds either side ($\\pm 0.0005$) for a sign change. Agreeing iterates alone isn’t proof.' }
     ], // end examples
   });
 })();

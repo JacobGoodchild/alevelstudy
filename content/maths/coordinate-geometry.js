@@ -53,7 +53,17 @@
         q:`<p><b>In this question you must show detailed reasoning.</b> Find the coordinates of the points where the line $y = 2x - 4$ meets the curve $y = x^2 - 3x + 2$.</p>`,
         a:`<p>$x^2 - 3x + 2 = 2x - 4 \\Rightarrow x^2 - 5x + 6 = 0 \\Rightarrow (x-2)(x-3) = 0$.</p>
         <p>$x = 2$: $y = 0$. $x = 3$: $y = 2$. Points $(2, 0)$ and $(3, 2)$.</p>`,
-        tip:'“Detailed reasoning” means a calculator answer alone scores nothing — show the equation, its factorisation (or formula), and both $y$ values.' }
+        tip:'“Detailed reasoning” means a calculator answer alone scores nothing — show the equation, its factorisation (or formula), and both $y$ values.' },
+{ title:'Perpendicular bisector and an area', marks:6, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>$A$ is $(1, 2)$ and $B$ is $(7, 6)$.</p>
+        <p>(a) Find the equation of the perpendicular bisector of $AB$. [3]</p>
+        <p>(b) The perpendicular bisector meets the $x$-axis at $C$. Find the exact area of triangle $ABC$. [3]</p>`,
+        a:`<p><b>(a)</b> Midpoint $M = (4, 4)$. Gradient of $AB = \\dfrac{6 - 2}{7 - 1} = \\dfrac23$, so the perpendicular gradient is $-\\dfrac32$.</p>
+        <p>$y - 4 = -\\tfrac32(x - 4) \\Rightarrow y = -\\tfrac32x + 10$ (or $3x + 2y = 20$).</p>
+        <p><b>(b)</b> $y = 0 \\Rightarrow x = \\tfrac{20}{3}$, so $C = \\left(\\tfrac{20}3, 0\\right)$. $CM$ is perpendicular to $AB$, so it is the height of the triangle.</p>
+        <p>$AB = \\sqrt{6^2 + 4^2} = \\sqrt{52}$, $CM = \\sqrt{\\left(\\tfrac83\\right)^2 + 4^2} = \\dfrac{\\sqrt{208}}{3}$.</p>
+        <p>Area $= \\tfrac12 \\times \\sqrt{52} \\times \\dfrac{\\sqrt{208}}{3} = \\tfrac12 \\times \\dfrac{104}{3} = \\dfrac{52}{3}$.</p>`,
+        tip:'The perpendicular bisector passes through the midpoint at right angles, so $CM$ is the height of the triangle for free.' }
     ], // end examples
   });
 })();

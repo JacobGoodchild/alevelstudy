@@ -53,7 +53,13 @@
         a:`<p>Wall reaction $S$ (horizontal); ground: normal $R = W$, friction $F = S$.</p>
         <p>Moments about the foot: $S(5\\sin60^\\circ) = W(2.5\\cos60^\\circ) \\Rightarrow S = \\dfrac{W}{2\\tan60^\\circ} = 0.289W$.</p>
         <p>Need $F \\le \\mu R$: $0.289W \\le \\mu W \\Rightarrow \\mu \\ge 0.289$.</p>`,
-        tip:'Least $\\mu$ ⇔ limiting equilibrium, $F = \\mu R$.' }
+        tip:'Least $\\mu$ ⇔ limiting equilibrium, $F = \\mu R$.' },
+{ title:'On the point of tipping', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>A non-uniform rod $AB$ is 3 m long with mass 12 kg. It rests horizontally on two supports: $C$ is 0.5 m from $A$, and $D$ is 1 m from $B$. When a particle of mass 5 kg is placed at $B$, the rod is on the point of tipping about $D$. Find the distance of the rod’s centre of mass from $A$.</p>`,
+        a:`<p>On the point of tipping about $D$, the rod is about to lift off $C$, so the reaction at $C$ is <b>zero</b>.</p>
+        <p>$D$ is 2 m from $A$. Let the centre of mass be $x$ m from $A$ (between $C$ and $D$).</p>
+        <p>Moments about $D$: $12g(2 - x) = 5g \\times 1 \\Rightarrow 2 - x = \\tfrac{5}{12} \\Rightarrow x = \\tfrac{19}{12} \\approx 1.58\\text{ m}$.</p>`,
+        tip:'"On the point of tipping" always means one reaction is zero. Decide which support it lifts off, then take moments about the other.' }
     ], // end examples
   });
 })();

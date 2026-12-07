@@ -52,7 +52,15 @@
         a:`<p><b>(a)</b> $\\dfrac{24}{1 - r} = 32 \\Rightarrow 1 - r = 0.75 \\Rightarrow r = 0.25$.</p>
         <p><b>(b)</b> $S_\\infty - S_n = \\dfrac{ar^n}{1-r} = 32(0.25)^n < 0.01 \\Rightarrow 0.25^n < 0.0003125$.</p>
         <p>$n > \\dfrac{\\ln 0.0003125}{\\ln 0.25} = 5.82$ (the inequality flips because $\\ln 0.25 < 0$). So $n = 6$.</p>`,
-        tip:'Dividing by the log of a number less than 1 reverses the inequality — a classic trap.' }
+        tip:'Dividing by the log of a number less than 1 reverses the inequality — a classic trap.' },
+{ title:'Binomial expansion with a negative power', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>(a) Find the first four terms of the expansion of $(1 + 2x)^{-\\frac12}$ in ascending powers of $x$, and state the values of $x$ for which it is valid. [4]</p>
+        <p>(b) Use $x = 0.1$ to estimate $\\dfrac{1}{\\sqrt{1.2}}$. [1]</p>`,
+        a:`<p><b>(a)</b> With $n = -\\tfrac12$ and $2x$ in place of $x$:</p>
+        <p>$1 + \\left(-\\tfrac12\\right)(2x) + \\dfrac{\\left(-\\tfrac12\\right)\\left(-\\tfrac32\\right)}{2!}(2x)^2 + \\dfrac{\\left(-\\tfrac12\\right)\\left(-\\tfrac32\\right)\\left(-\\tfrac52\\right)}{3!}(2x)^3$</p>
+        <p>$= 1 - x + \\tfrac32x^2 - \\tfrac52x^3$. Valid for $|2x| \\lt 1$, i.e. $|x| \\lt \\tfrac12$.</p>
+        <p><b>(b)</b> $1 - 0.1 + 0.015 - 0.0025 = 0.9125$ (the true value is 0.91287...).</p>`,
+        tip:'Put brackets round $(2x)$ every time: forgetting to raise the 2 to the power is the classic slip.' }
     ], // end examples
   });
 })();

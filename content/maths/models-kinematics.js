@@ -57,7 +57,13 @@
         a:`<p><b>(a)</b> $3(t-1)(t-3) = 0 \\Rightarrow t = 1, 3\\text{ s}$.</p>
         <p><b>(b)</b> $s = \\int v\\,dt = t^3 - 6t^2 + 9t$ (taking $s = 0$ at $t = 0$). $s(1) = 4$, $s(3) = 0$.</p>
         <p>Displacement after 3 s $= 0$. It goes 4 m forward (to $t = 1$) then 4 m back: total distance $= 8\\text{ m}$.</p>`,
-        tip:'Distance ≠ displacement when the particle turns round — find where $v = 0$ and split the interval there.' }
+        tip:'Distance ≠ displacement when the particle turns round — find where $v = 0$ and split the interval there.' },
+{ title:'Train journey from a speed–time graph', marks:4, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>A train starts from rest and accelerates uniformly to 20 m s$^{-1}$ in 40 s. It travels at 20 m s$^{-1}$ for $T$ seconds, then decelerates uniformly to rest in 30 s. The whole journey is 3 km. Sketch the speed–time graph and find $T$.</p>`,
+        a:`<p>The graph is a trapezium: a rising line from $(0, 0)$ to $(40, 20)$, flat to $(40 + T, 20)$, then down to $(70 + T, 0)$.</p>
+        <p>Distance = area: $\\tfrac12(40)(20) + 20T + \\tfrac12(30)(20) = 3000$.</p>
+        <p>$400 + 20T + 300 = 3000 \\Rightarrow T = 115\\text{ s}$.</p>`,
+        tip:'Convert 3 km to 3000 m first. Splitting the trapezium into two triangles and a rectangle makes the working easy to follow.' }
     ], // end examples
   });
 })();

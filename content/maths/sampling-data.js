@@ -65,7 +65,16 @@
         q:`<p>For 20 observations, $\\sum x = 356$ and $\\sum x^2 = 6620$. (a) Find the mean and the sample standard deviation. (b) Is a value of 27 an outlier, using the “2 standard deviations from the mean” rule?</p>`,
         a:`<p><b>(a)</b> $\\bar x = 17.8$. $S_{xx} = 6620 - \\dfrac{356^2}{20} = 283.2$. $s = \\sqrt{\\dfrac{283.2}{19}} = 3.86$.</p>
         <p><b>(b)</b> $\\bar x + 2s = 17.8 + 7.72 = 25.5$. $27 > 25.5$, so yes, it is an outlier.</p>`,
-        tip:'MEI uses $s$ with divisor $n - 1$. Don’t automatically remove an outlier — decide if it’s an error or genuine.' }
+        tip:'MEI uses $s$ with divisor $n - 1$. Don’t automatically remove an outlier — decide if it’s an error or genuine.' },
+{ title:'Reading a histogram', marks:5, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>A histogram shows the times, $t$ minutes, taken by some students to finish a puzzle. The frequency densities are: $0 \\le t \\lt 10$: 1.2; $10 \\le t \\lt 15$: 3.6; $15 \\le t \\lt 20$: 4.0; $20 \\le t \\lt 30$: 1.5.</p>
+        <p>(a) Find the number of students. [2]</p>
+        <p>(b) Estimate how many took between 12 and 25 minutes. [2]</p>
+        <p>(c) Estimate the mean time. [1]</p>`,
+        a:`<p><b>(a)</b> Frequency = frequency density × class width: $12 + 18 + 20 + 15 = 65$ students.</p>
+        <p><b>(b)</b> $3.6 \\times 3 + 20 + 1.5 \\times 5 = 10.8 + 20 + 7.5 = 38.3 \\approx 38$ students (assuming times are spread evenly within each class).</p>
+        <p><b>(c)</b> Using midpoints: $\\dfrac{5(12) + 12.5(18) + 17.5(20) + 25(15)}{65} = \\dfrac{1010}{65} = 15.5$ minutes.</p>`,
+        tip:'In a histogram, area (not height) shows frequency. For part of a class, take the matching fraction of its area.' }
     ], // end examples
   });
 })();

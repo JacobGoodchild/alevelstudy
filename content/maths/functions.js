@@ -52,7 +52,15 @@
         q:`<p>$\\text{f}(x) = x^2 - 4$ and $\\text{g}(x) = 2x + 1$. Find $\\text{fg}(x)$ and solve $\\text{fg}(x) = 5$.</p>`,
         a:`<p>$\\text{fg}(x) = \\text{f}(2x+1) = (2x+1)^2 - 4$.</p>
         <p>$(2x+1)^2 - 4 = 5 \\Rightarrow (2x+1)^2 = 9 \\Rightarrow 2x + 1 = \\pm3 \\Rightarrow x = 1$ or $x = -2$.</p>`,
-        tip:'$\\text{fg}(x)$ means “do g first, then f”.' }
+        tip:'$\\text{fg}(x)$ means “do g first, then f”.' },
+{ title:'Where a graph meets its inverse', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>$f(x) = x^2 - 2$ for $x \\ge 0$.</p>
+        <p>(a) Find $f^{-1}(x)$ and state its domain. [2]</p>
+        <p>(b) Find the coordinates of the point where $y = f(x)$ and $y = f^{-1}(x)$ meet. [3]</p>`,
+        a:`<p><b>(a)</b> $y = x^2 - 2 \\Rightarrow x = \\sqrt{y + 2}$ (positive root, since $x \\ge 0$). So $f^{-1}(x) = \\sqrt{x + 2}$, domain $x \\ge -2$ (the range of $f$).</p>
+        <p><b>(b)</b> $f$ is increasing, so the graphs meet on the line $y = x$: $x^2 - 2 = x \\Rightarrow x^2 - x - 2 = 0 \\Rightarrow (x - 2)(x + 1) = 0$.</p>
+        <p>$x = -1$ is outside the domain $x \\ge 0$, so the point is $(2, 2)$.</p>`,
+        tip:'The domain of $f^{-1}$ is the range of $f$. Always check your solutions against the domain you were given.' }
     ], // end examples
   });
 })();

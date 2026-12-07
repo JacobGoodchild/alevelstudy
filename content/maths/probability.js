@@ -55,7 +55,17 @@
         a:`<p><b>(a)</b> $\\tfrac58\\times\\tfrac47 = \\tfrac{20}{56} = \\tfrac5{14}$.</p>
         <p><b>(b)</b> RB + BR $= \\tfrac58\\cdot\\tfrac37 + \\tfrac38\\cdot\\tfrac57 = \\tfrac{30}{56} = \\tfrac{15}{28}$.</p>
         <p><b>(c)</b> $\\text{P}(\\text{BR}) \\div \\text{P}(\\text{different}) = \\tfrac{15}{56}\\div\\tfrac{30}{56} = \\tfrac12$.</p>`,
-        tip:'A tree diagram keeps the second-pick probabilities right.' }
+        tip:'A tree diagram keeps the second-pick probabilities right.' },
+{ title:'Venn diagram and the addition rule', marks:5, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>$\\text{P}(A) = 0.4$, $\\text{P}(B) = 0.35$ and $\\text{P}(A \\cup B) = 0.6$.</p>
+        <p>(a) Find $\\text{P}(A \\cap B)$ and draw a Venn diagram. [2]</p>
+        <p>(b) Determine whether $A$ and $B$ are independent. [2]</p>
+        <p>(c) Find $\\text{P}(A \\mid B)$. [1]</p>`,
+        a:`<p><b>(a)</b> $\\text{P}(A \\cup B) = \\text{P}(A) + \\text{P}(B) - \\text{P}(A \\cap B) \\Rightarrow \\text{P}(A \\cap B) = 0.4 + 0.35 - 0.6 = 0.15$.</p>
+        <p>Venn regions: $A$ only 0.25, both 0.15, $B$ only 0.2, outside 0.4 (these total 1).</p>
+        <p><b>(b)</b> $\\text{P}(A)\\text{P}(B) = 0.4 \\times 0.35 = 0.14 \\ne 0.15$, so they are <b>not</b> independent.</p>
+        <p><b>(c)</b> $\\text{P}(A \\mid B) = \\dfrac{0.15}{0.35} = \\dfrac37$.</p>`,
+        tip:'Fill in the middle of a Venn diagram first, then work outwards. Check that the four regions add up to 1.' }
     ], // end examples
   });
 })();

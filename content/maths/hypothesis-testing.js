@@ -63,7 +63,14 @@
         a:`<p>$H_0: \\mu = 500$, $H_1: \\mu \\ne 500$ ($\\mu$ = mean mass of all bags). Two-tailed.</p>
         <p>Under $H_0$, $\\bar X \\sim \\text{N}\\left(500, \\dfrac{12^2}{25}\\right)$. $z = \\dfrac{495.5 - 500}{12/5} = -1.875$.</p>
         <p>Critical values $\\pm1.960$. $|-1.875| < 1.960$ (or: $p$-value $= 0.061 > 0.05$), so do not reject $H_0$. Insufficient evidence that the mean has changed.</p>`,
-        tip:'Two-tailed → 2.5% in each tail. The standard deviation of the sample mean is $\\sigma/\\sqrt n$.' }
+        tip:'Two-tailed → 2.5% in each tail. The standard deviation of the sample mean is $\\sigma/\\sqrt n$.' },
+{ title:'Test for correlation', marks:5, source:'In the style of OCR MEI H640 Paper 2',
+        q:`<p>For a random sample of 12 days, the product moment correlation coefficient between daily rainfall and the number of visitors to a park is $r = -0.62$. Test at the 5% level whether there is negative correlation in the population. The critical value for $n = 12$, 5% one-tailed, is 0.4973.</p>`,
+        a:`<p>$\\text{H}_0: \\rho = 0$, $\\text{H}_1: \\rho \\lt 0$, where $\\rho$ is the population correlation coefficient between rainfall and visitors.</p>
+        <p>One-tailed test at 5%: critical value $-0.4973$.</p>
+        <p>$-0.62 \\lt -0.4973$, so the result is significant: reject $\\text{H}_0$.</p>
+        <p>There is sufficient evidence at the 5% level to suggest negative correlation between rainfall and the number of visitors.</p>`,
+        tip:'Define $\\rho$ in context. For a negative test, compare with the negative critical value, and keep the conclusion non-assertive ("evidence to suggest").' }
     ], // end examples
   });
 })();

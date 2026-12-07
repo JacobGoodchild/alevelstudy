@@ -54,7 +54,15 @@
         q:`<p>Solve $|2x - 3| = x + 1$.</p>`,
         a:`<p>Either $2x - 3 = x + 1 \\Rightarrow x = 4$, or $2x - 3 = -(x + 1) \\Rightarrow 3x = 2 \\Rightarrow x = \\tfrac23$.</p>
         <p>Check both make $x + 1 \\ge 0$: yes. So $x = 4$ or $x = \\tfrac23$.</p>`,
-        tip:'Sketch $y = |2x - 3|$ (a V with vertex at $x = 1.5$) and the line — you can see there are two crossings, and spot any false roots.' }
+        tip:'Sketch $y = |2x - 3|$ (a V with vertex at $x = 1.5$) and the line — you can see there are two crossings, and spot any false roots.' },
+{ title:'Sketching a cubic and its transformations', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>$f(x) = (x + 1)(x - 2)^2$.</p>
+        <p>(a) Sketch $y = f(x)$, showing where it meets the axes. [3]</p>
+        <p>(b) Write down the roots of $f(x - 3) = 0$ and of $f(2x) = 0$. [2]</p>`,
+        a:`<p><b>(a)</b> Positive $x^3$ coefficient, so it rises from bottom left to top right. It <b>crosses</b> the $x$-axis at $x = -1$ and <b>touches</b> it at $x = 2$ (repeated root). $y$-intercept: $f(0) = (1)(4) = 4$, so $(0, 4)$.</p>
+        <p><b>(b)</b> $f(x - 3)$ is a translation 3 to the right: roots $x = 2$ and $x = 5$.</p>
+        <p>$f(2x)$ is a stretch with scale factor $\\tfrac12$ parallel to the $x$-axis: roots $x = -\\tfrac12$ and $x = 1$.</p>`,
+        tip:'A squared factor means the curve touches the axis there instead of crossing it. Mark the $y$-intercept: it is an easy mark.' }
     ], // end examples
   });
 })();

@@ -50,7 +50,14 @@
         q:`<p>A particle is projected from the origin with speed $U$ at angle $\\theta$. Show that its path is $y = x\\tan\\theta - \\dfrac{gx^2}{2U^2\\cos^2\\theta}$.</p>`,
         a:`<p>$x = U\\cos\\theta\\,t \\Rightarrow t = \\dfrac{x}{U\\cos\\theta}$. $y = U\\sin\\theta\\,t - \\tfrac12gt^2$.</p>
         <p>Substitute: $y = U\\sin\\theta\\cdot\\dfrac{x}{U\\cos\\theta} - \\tfrac12g\\dfrac{x^2}{U^2\\cos^2\\theta} = x\\tan\\theta - \\dfrac{gx^2}{2U^2\\cos^2\\theta}$ ✓</p>`,
-        tip:'Eliminate $t$ between the horizontal and vertical equations.' }
+        tip:'Eliminate $t$ between the horizontal and vertical equations.' },
+{ title:'Clearing a wall', marks:5, source:'In the style of OCR MEI H640 Paper 1',
+        q:`<p>A ball is kicked from ground level at 20 m s$^{-1}$ at $35^\\circ$ above the horizontal, towards a wall 3 m high and 25 m away. Take $g = 9.8$ m s$^{-2}$. Does the ball clear the wall? State one assumption you have made.</p>`,
+        a:`<p>Horizontally (constant speed): $25 = 20\\cos35^\\circ \\, t \\Rightarrow t = \\dfrac{25}{16.38} = 1.526\\text{ s}$.</p>
+        <p>Vertically: $y = 20\\sin35^\\circ \\, t - 4.9t^2 = 11.47(1.526) - 4.9(1.526)^2 = 17.51 - 11.41 = 6.1\\text{ m}$.</p>
+        <p>$6.1 \\gt 3$, so the ball clears the wall (by about 3.1 m).</p>
+        <p>Assumption: no air resistance (or: the ball is a particle; the ground is horizontal).</p>`,
+        tip:'Use the horizontal motion to find the time, then the vertical motion to find the height at that time.' }
     ], // end examples
   });
 })();
