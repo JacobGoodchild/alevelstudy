@@ -42,6 +42,7 @@
   const subj = id => SUBJECTS.find(s=>s.id===id);
   const allTopics = s => s.groups.flatMap(g=>g.topics.map(t=>Object.assign({group:g}, t)));
   const isReady = (s,t) => READY.has(s.id+'/'+t.id);
+  const EXN = window.ATLAS_EXAMPLES || {};
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
   function load(key){
@@ -68,15 +69,26 @@
     document.title = 'A-level Atlas';
     app.innerHTML = `
       <h1>A-level Atlas</h1>
-      <p class="lede">One page per topic, showing the whole thing at once: how the ideas connect, how the formulas lead into each other, the key graphs, and the definitions that get examined.</p>
+      <p class="lede">Every topic on your four specs, each split into short tabs: the big picture, the formulas (and which are in the booklet), graphs drawn from the real equations, the definitions examiners want, and exam-style questions with full worked solutions.</p>
+      <div class="search"><input id="q" type="search" placeholder="Find a topic — e.g. capacitors, binomial, Dijkstra" autocomplete="off" aria-label="Find a topic"><div id="qres" class="qres"></div></div>
       <div class="subject-tiles">${SUBJECTS.map(s=>{
         const ts = allTopics(s), done = ts.filter(t=>isReady(s,t)).length;
         return `<a class="tile" href="#/${s.id}" style="--c:${s.color}"><span class="bar"></span>
           <h2>${s.name}</h2><div class="code">${s.code}</div>
           <p style="margin:10px 0 0;font-size:14px;color:var(--ink2)">${s.blurb}</p>
-          <div class="meta"><span>${ts.length} topics</span><span>·</span><span>${done} ready</span></div>
+          <div class="meta"><span>${ts.length} topics</span><span>·</span><span>${ts.reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0)} worked exam questions</span></div>
           <div class="progress"><span style="width:${(done/ts.length*100).toFixed(0)}%"></span></div></a>`;
       }).join('')}</div>`;
+    const q = document.getElementById('q'), out = document.getElementById('qres');
+    const idx = []; SUBJECTS.forEach(s=>allTopics(s).forEach(t=>idx.push({s,t,hay:(t.title+' '+(t.short||'')+' '+s.name).toLowerCase()})));
+    q.addEventListener('input', ()=>{
+      const v = q.value.trim().toLowerCase();
+      if (!v){ out.innerHTML=''; return; }
+      const words = v.split(/\s+/);
+      const hits = idx.filter(x=>words.every(w=>x.hay.includes(w))).slice(0,12);
+      out.innerHTML = hits.length ? hits.map(x=>`<a href="#/${x.s.id}/${x.t.id}" style="--c:${x.s.color}"><span class="qs">${x.s.name}</span><b>${esc(x.t.title)}</b><span class="qx">${esc(x.t.short||'')}</span></a>`).join('') : '<div class="qnone">No topic matches that — try a shorter word.</div>';
+    });
+    q.addEventListener('keydown', e=>{ if(e.key==='Enter'){ const a=out.querySelector('a'); if(a) location.hash=a.getAttribute('href'); } });
   }
 
   // ---------- subject ----------
@@ -88,7 +100,7 @@
       <div class="kicker">${s.code}</div>
       <h1>${s.name}</h1>
       <p class="lede">${s.blurb}</p>
-      <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content <span class="badge soon">soon</span> page not written yet</div>
+      <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content ${allTopics(s).every(t=>isReady(s,t))?'':'<span class="badge soon">soon</span> page not written yet'}</div>
       ${s.groups.map(g=>`
         <section class="paper">
           <div class="paper-head"><h2>${g.name}</h2><span class="sub">${g.sub||''}</span></div>
@@ -98,7 +110,7 @@
               <span class="num">${t.ref||''}</span>
               <span class="t">${esc(t.title)}</span>
               <span class="s">${esc(t.short||'')}</span>
-              <span class="badges">${t.as===true?'<span class="badge as">AS</span>':t.as==='part'?'<span class="badge">Part AS</span>':''}${r?'':'<span class="badge soon">soon</span>'}</span>
+              <span class="badges">${t.as===true?'<span class="badge as">AS</span>':t.as==='part'?'<span class="badge">Part AS</span>':''}${r?'':'<span class="badge soon">soon</span>'}${EXN[s.id+'/'+t.id]?`<span class="badge exq">${EXN[s.id+'/'+t.id]} exam Qs</span>`:''}</span>
             </a>`;}).join('')}</div>
         </section>`).join('')}`;
   }

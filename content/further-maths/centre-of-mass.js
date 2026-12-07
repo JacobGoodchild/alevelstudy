@@ -52,17 +52,15 @@
     ],
     defsHint:'Terms you need to use correctly.',
     examples:[
-{ title:'Lamina with a piece removed', marks:7, source:'In the style of OCR MEI Further Maths Y431',
-        q:`<p>A uniform rectangle OABC has O at the origin, A at $(6, 0)$ and C at $(0, 4)$. The square with corners $(4, 2)$, $(6, 2)$, $(6, 4)$, $(4, 4)$ is removed. (a) Find the centre of mass of the remaining lamina. [4] (b) The lamina is hung freely from O. Find the angle between OA and the vertical. [3]</p>`,
-        a:`<p><b>(a)</b> Rectangle: area 24, centre $(3, 2)$. Square: area 4, centre $(5, 3)$. Remainder: area 20.</p>
-        <p>$20\\bar x = 24(3) - 4(5) = 52 \\Rightarrow \\bar x = 2.6$; $20\\bar y = 24(2) - 4(3) = 36 \\Rightarrow \\bar y = 1.8$. G = $(2.6, 1.8)$.</p>
-        <p><b>(b)</b> Hanging from O, G is directly below O. Angle between OA and OG $= \\arctan\\dfrac{1.8}{2.6} = 34.7^\\circ$ — this is the angle between OA and the vertical.</p>`,
-        tip:'Removed parts count as negative mass. In a hanging question, draw the line from the pivot to G — it is vertical.' },
-      { title:'Centre of mass by integration', marks:5, source:'In the style of OCR MEI Further Maths Y431',
-        q:`<p>Find the centre of mass of the uniform lamina bounded by $y = x^2$, the $x$-axis and $x = 2$.</p>`,
-        a:`<p>Area $= \\int_0^2x^2dx = \\tfrac83$. $\\bar x = \\dfrac{\\int_0^2x\\cdot x^2dx}{8/3} = \\dfrac{4}{8/3} = 1.5$.</p>
-        <p>$\\bar y = \\dfrac{\\int_0^2\\tfrac12y^2dx}{8/3} = \\dfrac{\\tfrac12\\int_0^2x^4dx}{8/3} = \\dfrac{3.2}{8/3} = 1.2$. G = $(1.5, 1.2)$.</p>`,
-        tip:'For $\\bar y$, each vertical strip has its centre at height $y/2$ — hence the $\\tfrac12y^2$.' }
+{ title:'Lamina with a piece removed', marks:4, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A uniform rectangle OABC has O at the origin, A at $(6, 0)$ and C at $(0, 4)$. The square with corners $(4, 2)$, $(6, 2)$, $(6, 4)$, $(4, 4)$ is removed. (a) Find the centre of mass of the remaining lamina.</p>`,
+        a:`<p>Rectangle: area 24, centre $(3, 2)$. Square: area 4, centre $(5, 3)$. Remainder: area 20.</p>
+        <p>$20\\bar x = 24(3) - 4(5) = 52 \\Rightarrow \\bar x = 2.6$; $20\\bar y = 24(2) - 4(3) = 36 \\Rightarrow \\bar y = 1.8$. G = $(2.6, 1.8)$.</p>`,
+        tip:'Removed parts count as negative mass: subtract their moments.' },
+      { title:'Centre of mass of particles', marks:3, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>Particles of mass 2 kg, 3 kg and 5 kg are at $(0, 0)$, $(4, 0)$ and $(2, 3)$. Find their centre of mass.</p>`,
+        a:`<p>Total mass 10 kg. $10\\bar x = 2(0) + 3(4) + 5(2) = 22 \\Rightarrow \\bar x = 2.2$. $10\\bar y = 0 + 0 + 5(3) = 15 \\Rightarrow \\bar y = 1.5$. Centre of mass $(2.2, 1.5)$.</p>`,
+        tip:'$\\bar x = \\dfrac{\\sum m_ix_i}{\\sum m_i}$, and the same for $y$.' },
     ], // end examples
   });
 })();
