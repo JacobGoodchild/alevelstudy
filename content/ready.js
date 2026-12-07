@@ -65,4 +65,8 @@ window.ATLAS_READY = [
   'maths/integration',
   'maths/numerical-methods',
   'maths/vectors',
+  'maths/models-kinematics',
+  'maths/projectiles',
+  'maths/forces-newton',
+  'maths/moments',
 ];
