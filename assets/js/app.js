@@ -45,6 +45,26 @@
   const EXN = window.ATLAS_EXAMPLES || {};
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
+  // Self-marking ("Got it" / "Not yet"), kept in this browser only. Ids look like "physics/kinematics#2".
+  const Marks = {
+    all(){ try { return JSON.parse(localStorage.getItem('atlas.marks')||'{}'); } catch(e){ return {}; } },
+    set(id, v){ const m = Marks.all(); if (v) m[id] = v; else delete m[id]; try { localStorage.setItem('atlas.marks', JSON.stringify(m)); } catch(e){} },
+    count(prefix){ const m = Marks.all(); let got=0, again=0; for (const k in m){ if (!prefix || k.startsWith(prefix)) { if (m[k]==='got') got++; else if (m[k]==='again') again++; } } return {got, again}; },
+  };
+  const markBar = id => { const v = Marks.all()[id]||'';
+    return `<div class="selfmark" data-id="${id}"><span>How did you do?</span>
+      <button type="button" data-v="got" aria-pressed="${v==='got'}">✓ Got it</button>
+      <button type="button" data-v="again" aria-pressed="${v==='again'}">↻ Not yet</button></div>`; };
+  document.addEventListener('click', e=>{
+    const b = e.target.closest('.selfmark button'); if (!b) return;
+    const bar = b.closest('.selfmark'), id = bar.dataset.id, v = b.dataset.v;
+    const now = Marks.all()[id] === v ? '' : v;           // clicking the pressed button again clears it
+    Marks.set(id, now);
+    bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', String(x.dataset.v===now)));
+    const ex = bar.closest('.ex'); if (ex) ex.dataset.mark = now;
+    if (Atlas._onMark) Atlas._onMark(id, now);
+  });
+
   function load(key){
     if (store[key]) return Promise.resolve(store[key]);
     if (loading[key]) return loading[key];
@@ -70,14 +90,17 @@
     app.innerHTML = `
       <h1>A-level Atlas</h1>
       <p class="lede">Every topic on your four specs, each split into short tabs: the big picture, the formulas (and which are in the booklet), graphs drawn from the real equations, the definitions examiners want, and exam-style questions with full worked solutions.</p>
+      <div class="practice-cta"><div><b>Quick practice</b><span>A random exam question, a worked solution, and a quick self-mark.</span></div>
+        <div class="pbtns">${SUBJECTS.map(s=>`<a class="btn" href="#/practice/${s.id}" style="--c:${s.color}">${s.name}</a>`).join('')}<a class="btn primary" href="#/practice">Mix of everything</a></div></div>
       <div class="search"><input id="q" type="search" placeholder="Find a topic — e.g. capacitors, binomial, Dijkstra" autocomplete="off" aria-label="Find a topic"><div id="qres" class="qres"></div></div>
       <div class="subject-tiles">${SUBJECTS.map(s=>{
-        const ts = allTopics(s), done = ts.filter(t=>isReady(s,t)).length;
+        const ts = allTopics(s), nq = ts.reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
         return `<a class="tile" href="#/${s.id}" style="--c:${s.color}"><span class="bar"></span>
           <h2>${s.name}</h2><div class="code">${s.code}</div>
           <p style="margin:10px 0 0;font-size:14px;color:var(--ink2)">${s.blurb}</p>
-          <div class="meta"><span>${ts.length} topics</span><span>·</span><span>${ts.reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0)} worked exam questions</span></div>
-          <div class="progress"><span style="width:${(done/ts.length*100).toFixed(0)}%"></span></div></a>`;
+          <div class="meta"><span>${ts.length} topics · ${nq} exam questions</span></div>
+          <div class="progress" title="Questions you’ve marked “got it”"><span style="width:${nq?(c.got/nq*100).toFixed(1):0}%"></span></div>
+          <div class="meta mine">${c.got||c.again ? `${c.got} of ${nq} marked “got it”` : 'Not started yet: try Quick practice'}</div></a>`;
       }).join('')}</div>`;
     const q = document.getElementById('q'), out = document.getElementById('qres');
     const idx = []; SUBJECTS.forEach(s=>allTopics(s).forEach(t=>idx.push({s,t,hay:(t.title+' '+(t.short||'')+' '+s.name).toLowerCase()})));
@@ -100,6 +123,8 @@
       <div class="kicker">${s.code}</div>
       <h1>${s.name}</h1>
       <p class="lede">${s.blurb}</p>
+      ${(()=>{ const total = allTopics(s).reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
+        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
       <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content ${allTopics(s).every(t=>isReady(s,t))?'':'<span class="badge soon">soon</span> page not written yet'}</div>
       ${s.groups.map(g=>`
         <section class="paper">
@@ -179,7 +204,7 @@
         return sec(d.graphsTitle||'Graphs and visuals', (d.graphsHint!=null?d.graphsHint:'Drawn from the real equations'), `<div id="m-graphs"></div>`); },
       defs: () => sec(d.defsTitle||'Definitions', d.defsHint||'Learn these word for word-ish', `<div class="defs">${d.defs.map(x=>`
         <div class="def"><div class="dt"><span>${x.term}</span>${x.ref?`<span class="ref">${x.ref}</span>`:''}</div><div class="dd">${x.def}</div>${x.unit?`<div class="unit">Unit: ${x.unit}</div>`:''}</div>`).join('')}</div>`),
-      examples: () => sec('Exam practice', d.examplesHint||'Try it first, then open the worked solution', renderExamples(d.examples)),
+      examples: () => sec('Exam practice', d.examplesHint||'Try it first, then open the worked solution', renderExamples(d.examples, s.id+'/'+t.id)),
       more: () => (d.extras||[]).map(x=>sec(x.title, x.hint||'', x.html)).join(''),
     };
     const bar = `<nav class="tabs" role="tablist">${tabs.map((x,i)=>`<a role="tab" class="tab ${i===cur&&!all?'on':''}" href="${base}/${x.id}">${x.name}${x.count?` <span class="n">${x.count}</span>`:''}</a>`).join('')}<a class="tab all ${all?'on':''}" href="${base}/all" title="Everything on one long page">One page</a></nav>`;
@@ -208,13 +233,14 @@
       defs: 'The wording examiners look for', examples: 'Exam-style questions with full worked solutions', more: 'Comparisons, uses and extra detail' })[id] || '';
   }
 
-  function renderExamples(list){
+  function renderExamples(list, key){
+    const m = Marks.all();
     return `<div class="examples">${list.map((ex,i)=>`
-      <article class="ex">
+      <article class="ex" data-mark="${key?(m[key+'#'+i]||''):''}">
         <div class="ex-head"><span class="ex-num">Q${i+1}</span><h3>${ex.title||''}</h3>${ex.marks?`<span class="marks">${ex.marks} marks</span>`:''}</div>
         ${ex.source?`<div class="ex-src">${ex.source}</div>`:''}
         <div class="ex-q">${ex.q}</div>
-        <details class="ex-a"><summary>Show worked solution</summary><div class="ex-sol">${ex.a}</div>${ex.tip?`<div class="ex-tip"><b>Examiner tip</b> ${ex.tip}</div>`:''}</details>
+        <details class="ex-a"><summary>Show worked solution</summary><div class="ex-sol">${ex.a}</div>${ex.tip?`<div class="ex-tip"><b>Examiner tip</b> ${ex.tip}</div>`:''}${key?markBar(key+'#'+i):''}</details>
       </article>`).join('')}</div>`;
   }
 
@@ -290,11 +316,53 @@
     [[0,0],[0,1],[1,0],[1,1]].forEach(([r,c])=> Plot.render(document.getElementById(id+r+c), g.cells[r][c].plot));
   }
 
+  // ---------- practice: one random exam question at a time ----------
+  const session = { tried:0, got:0, last:null };
+  function practice(sid, gid){
+    const s = sid ? subj(sid) : null;
+    const g = s && gid ? s.groups.find(x=>x.id===gid) : null;
+    document.body.dataset.subject = s ? s.id : '';
+    setCrumbs(s ? [{t:'Practice', href:'#/practice'}, {t:s.name+(g?' · '+g.name:'')}] : [{t:'Practice'}]);
+    document.title = 'Practice · A-level Atlas';
+    const pool = [];
+    (s ? [s] : SUBJECTS).forEach(S=> S.groups.forEach(G=>{ if (g && G!==g) return;
+      G.topics.forEach(t=>{ const k = S.id+'/'+t.id; for (let i=0;i<(EXN[k]||0);i++) pool.push({S, t, k, i}); }); }));
+    const chips = `<div class="chips">${[{id:'',name:'All subjects'}].concat(SUBJECTS).map(x=>`<a class="chip ${(s?s.id:'')===x.id?'on':''}" href="#/practice${x.id?'/'+x.id:''}" ${x.color?`style="--c:${x.color}"`:''}>${x.name}</a>`).join('')}</div>`
+      + (s ? `<div class="chips small">${[{id:'',name:'Every paper'}].concat(s.groups).map(x=>`<a class="chip ${(g?g.id:'')===x.id?'on':''}" href="#/practice/${s.id}${x.id?'/'+x.id:''}">${x.name}</a>`).join('')}</div>` : '');
+    const stats = () => { const c = Marks.count(s ? s.id+'/' : '');
+      return `This session: <b>${session.tried}</b> tried, <b>${session.got}</b> got it · Overall in this browser: <b>${c.got}</b> of ${pool.length} marked “got it”${c.again?`, <b>${c.again}</b> to try again`:''}`; };
+    app.innerHTML = `<div class="kicker">Practice</div><h1>Random exam questions</h1>
+      <p class="lede">One question at a time from ${s?s.name:'all four subjects'}. Try it on paper, open the worked solution, then mark yourself honestly. Questions you haven’t tried, or marked “not yet”, come up more often.</p>
+      ${chips}<div class="pstats" id="pstats">${stats()}</div><div id="pq"></div>`;
+    const pq = document.getElementById('pq');
+    if (!pool.length){ pq.innerHTML = '<p class="note">No questions here yet.</p>'; return; }
+    Atlas._onMark = (id, v) => { if (v){ session.tried++; if (v==='got') session.got++; } const el = document.getElementById('pstats'); if (el) el.innerHTML = stats(); };
+    const next = () => {
+      const m = Marks.all();
+      const w = pool.map(x=>{ const v = m[x.k+'#'+x.i]; const base = v==='got' ? 1 : v==='again' ? 5 : 4; return (x.k+'#'+x.i)===session.last ? 0 : base; });
+      let r = Math.random()*w.reduce((a,b)=>a+b,0), pick = pool[0];
+      for (let j=0;j<pool.length;j++){ r -= w[j]; if (r<=0){ pick = pool[j]; break; } }
+      session.last = pick.k+'#'+pick.i;
+      pq.innerHTML = '<p class="note">Loading…</p>';
+      load(pick.k).then(d=>{
+        const ex = d.examples[pick.i]; if (!ex) return next();
+        pq.innerHTML = `<div class="pfrom" style="--c:${pick.S.color}"><span class="qs">${pick.S.name}</span> <a href="#/${pick.S.id}/${pick.t.id}">${esc(pick.t.title)}</a></div>`
+          + renderExamples([ex], null).replace('<span class="ex-num">Q1</span>','')
+             .replace('</details>', markBar(pick.k+'#'+pick.i)+'</details>')
+          + `<div class="pnext"><a class="btn" href="#/${pick.S.id}/${pick.t.id}/examples">All questions on this topic</a><button type="button" class="btn primary" id="pnext">Next question →</button></div>`;
+        Atlas.math(pq);
+        document.getElementById('pnext').onclick = ()=>{ next(); window.scrollTo({top:0, behavior:'smooth'}); };
+      }).catch(()=>{ pq.innerHTML = '<p class="note">Couldn’t load that question. <button type="button" class="btn" id="pnext">Try another</button></p>'; document.getElementById('pnext').onclick = next; });
+    };
+    next();
+  }
+
   // ---------- router ----------
   function route(){
     const parts = location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
-    Atlas._nav = null; Atlas._tabNav = null;
+    Atlas._nav = null; Atlas._tabNav = null; Atlas._onMark = null;
     if (!parts.length) return home();
+    if (parts[0]==='practice') return practice(parts[1], parts[2]);
     const s = subj(parts[0]);
     if (!s) return home();
     if (parts.length===1) return subject(s);

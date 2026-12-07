@@ -265,7 +265,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .ex-q svg.exfig{display:block;margin:10px 0 4px;max-width:100%;height:auto;color:var(--ink2)}
 /* keep wide content inside its card on small screens */
 .graphs>*,.examples>*{min-width:0}
-.ex-q p,.ex-sol p,.ex-sol li,.ex-q li{overflow-x:auto;overflow-y:hidden}
+.ex-q p,.ex-sol p,.ex-q ol,.ex-q ul,.ex-sol ol,.ex-sol ul{overflow-x:auto;overflow-y:hidden}
 .ex pre.code{max-width:100%}
 @media (max-width:480px){
   .plot .pl{white-space:normal;width:max-content;max-width:62%}
@@ -283,3 +283,37 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 .qres .qx{grid-column:2;font-size:13px;color:var(--ink3)}
 .qnone{font-size:14px;color:var(--ink3);padding:6px 4px}
 .badge.exq{background:var(--accent-soft);color:var(--accent)}
+
+/* ---------- buttons, practice mode, self-marking ---------- */
+.btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;
+  color:var(--c,var(--accent));background:var(--card);border:1px solid var(--line2);border-radius:10px;padding:8px 14px;transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--c,var(--accent))}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn:focus-visible,.chip:focus-visible,.selfmark button:focus-visible{outline:3px solid var(--accent-soft);outline-offset:1px}
+.practice-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:14px 16px;margin:0 0 16px;box-shadow:var(--shadow);max-width:960px}
+.practice-cta b{display:block;font-size:16px}
+.practice-cta span{font-size:14px;color:var(--ink2)}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px}
+.subj-practice{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 18px;font-size:14px;color:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.chip{font-size:14px;text-decoration:none;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:5px 12px}
+.chip:hover{border-color:var(--line2);color:var(--ink)}
+.chip.on{background:var(--c,var(--accent));border-color:var(--c,var(--accent));color:#fff}
+.chips.small .chip{font-size:13px;padding:3px 10px}
+.chips.small .chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.pstats{font-size:14px;color:var(--ink2);margin:6px 0 14px}
+.pfrom{font-size:14px;margin:0 0 8px;color:var(--ink2)}
+.pfrom .qs{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.pfrom a{color:var(--ink);font-weight:600}
+.pnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin:16px 0 0}
+#pq .ex-num:empty{display:none}
+.selfmark{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.selfmark span{margin-right:4px}
+.selfmark button{font:inherit;font-size:14px;cursor:pointer;background:var(--card);color:var(--ink2);border:1px solid var(--line2);border-radius:20px;padding:4px 12px}
+.selfmark button[data-v="got"][aria-pressed="true"]{background:var(--good);border-color:var(--good);color:#fff}
+.selfmark button[data-v="again"][aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:#fff}
+.ex[data-mark="got"]{border-left:4px solid var(--good)}
+.ex[data-mark="again"]{border-left:4px solid var(--warn)}
+.tile .meta.mine{margin-top:6px;font-size:12.5px;color:var(--ink3)}
