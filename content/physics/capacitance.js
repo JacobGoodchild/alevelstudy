@@ -83,6 +83,31 @@
         <div class="mini"><h3>Charging and discharging</h3><p>Record $V$ (or $I$) at regular times. Plot $\\ln V$ against $t$; gradient $=-1/RC$. Or read off the time to fall to 37%.</p></div>
         <div class="mini"><h3>Energy stored</h3><p>Charge to several different p.d.s and find the energy released each time it discharges. Plot $U$ against $V^2$: a straight line with gradient $\\frac12 C$. ${Atlas.CHECK('Check the exact method your school used for this practical')}</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Discharging a capacitor', marks:8, source:'In the style of Eduqas Component 2',
+        q:`<p>A $470\\text{ μF}$ capacitor is charged to $12.0\\text{ V}$ and then discharged through a $22\\text{ kΩ}$ resistor.</p>
+        <ol type="a"><li>Calculate the time constant. [1]</li><li>Calculate the p.d. across the capacitor after $15\\text{ s}$. [2]</li>
+        <li>Calculate how long it takes for the p.d. to fall to $3.0\\text{ V}$. [3]</li><li>Calculate the fraction of the original energy left at that moment. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $\\tau = CR = (470\\times10^{-6})(22\\times10^{3}) = 10.3\\text{ s}$.</p>
+        <p><b>(b)</b> $V = V_0e^{-t/CR} = 12.0\\,e^{-15/10.34} = 2.8\\text{ V}$.</p>
+        <p><b>(c)</b> $3.0 = 12.0\\,e^{-t/10.34} \\Rightarrow \\ln\\tfrac14 = -\\dfrac{t}{10.34} \\Rightarrow t = 10.34\\ln4 = 14.3\\text{ s}$.</p>
+        <p><b>(d)</b> $U = \\tfrac12CV^2 \\propto V^2$. The p.d. is a quarter of the start, so the energy is $\\left(\\tfrac14\\right)^2 = \\tfrac1{16}$ of the original (2.1 mJ out of 34 mJ).</p>`,
+        tip:'Take logs to get the time out of the exponent. For energy, use the ratio trick: $U \\propto V^2$ saves a lot of calculator work.' },
+      { title:'Pulling the plates apart', marks:6, source:'In the style of Eduqas Component 2 — “determine whether the student is correct”',
+        q:`<p>An air-filled parallel-plate capacitor has square plates of side $20\\text{ cm}$, $0.50\\text{ mm}$ apart. It is charged to $200\\text{ V}$ and then disconnected from the supply.</p>
+        <ol type="a"><li>Calculate its capacitance and the charge stored. [3]</li>
+        <li>The plates are then pulled apart to $1.0\\text{ mm}$. A student says the stored energy stays the same because the charge has nowhere to go. Determine whether the student is correct. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $C = \\dfrac{\\varepsilon_0A}{d} = \\dfrac{(8.85\\times10^{-12})(0.20)^2}{0.50\\times10^{-3}} = 7.1\\times10^{-10}\\text{ F}$ (710 pF).</p>
+        <p>$Q = CV = (7.08\\times10^{-10})(200) = 1.4\\times10^{-7}\\text{ C}$.</p>
+        <p><b>(b)</b> The charge stays the same (it is isolated) — that part is right. But doubling $d$ <b>halves</b> $C$. Using $U = \\dfrac{Q^2}{2C}$ with $Q$ fixed, halving $C$ <b>doubles</b> $U$ (from $1.4\\times10^{-5}\\text{ J}$ to $2.8\\times10^{-5}\\text{ J}$; the p.d. doubles to 400 V). The student is wrong: the extra energy comes from the work done pulling the oppositely charged plates apart.</p>`,
+        tip:'Decide first what stays constant: isolated → $Q$ fixed; still connected → $V$ fixed. Then pick the energy formula that uses the constant quantity.' },
+      { title:'Capacitors in series', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>A $4.0\\text{ μF}$ and a $6.0\\text{ μF}$ capacitor are connected in series to a $12\\text{ V}$ supply. Calculate the total capacitance, the charge on each capacitor and the p.d. across each.</p>`,
+        a:`<p>$\\dfrac1C = \\dfrac14 + \\dfrac16 = \\dfrac5{12} \\Rightarrow C = 2.4\\text{ μF}$.</p>
+        <p>In series every capacitor has the <b>same</b> charge: $Q = CV = 2.4\\times10^{-6}\\times12 = 28.8\\text{ μC}$.</p>
+        <p>$V_4 = \\dfrac{28.8}{4.0} = 7.2\\text{ V}$, $V_6 = \\dfrac{28.8}{6.0} = 4.8\\text{ V}$ (they add to 12 V ✓).</p>`,
+        tip:'Capacitors combine the opposite way to resistors. The smaller capacitor gets the bigger p.d.' }
+    ], // end examples
   });
 })();

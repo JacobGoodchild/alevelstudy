@@ -142,6 +142,33 @@
         <div class="mini"><h3>Energy to move a satellite</h3><p>Use $W=m\\Delta V_g$ with $V_g=-GM/r$ at each radius. Use $mg\\Delta h$ only for small heights near the surface.</p></div>
         <div class="mini"><h3>Why sphere = point</h3><p>Outside a spherical body, the field is the same as if all the mass were at its centre — so use $r$ measured from the <b>centre</b>, not the surface.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Launching from the Moon', marks:7, source:'In the style of Eduqas Component 2 (the 2023 paper used a Mars sample-return rocket)',
+        q:`<p>A small rocket is launched vertically from the surface of the Moon to meet a spacecraft orbiting $100\\text{ km}$ above the surface. Mass of Moon $= 7.35\\times10^{22}\\text{ kg}$; radius of Moon $= 1.74\\times10^{6}\\text{ m}$. There is no atmosphere.</p>
+        <ol type="a"><li>Calculate the minimum launch speed needed to reach a height of $100\\text{ km}$. [4]</li>
+        <li>Show that the speed of the orbiting spacecraft is about $1.6\\text{ km s}^{-1}$. [2]</li>
+        <li>A student says the rocket would need about $2.4\\text{ km s}^{-1}$ to reach the spacecraft. Explain why the student is wrong, and what the $2.4\\text{ km s}^{-1}$ is. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Energy: the kinetic energy lost equals the gain in potential energy. Per kilogram:</p>
+        <p>$\\tfrac12 v^2 = GM\\left(\\dfrac1R - \\dfrac1{R+h}\\right) = (6.67\\times10^{-11})(7.35\\times10^{22})\\left(\\dfrac1{1.74\\times10^6} - \\dfrac1{1.84\\times10^6}\\right)$</p>
+        <p>$\\tfrac12 v^2 = 1.53\\times10^5\\text{ J kg}^{-1} \\Rightarrow v = 5.5\\times10^2\\text{ m s}^{-1}$.</p>
+        <p><b>(b)</b> Gravity provides the centripetal force: $\\dfrac{GMm}{r^2} = \\dfrac{mv^2}{r}$, so $v = \\sqrt{\\dfrac{GM}{r}} = \\sqrt{\\dfrac{(6.67\\times10^{-11})(7.35\\times10^{22})}{1.84\\times10^6}} = 1.63\\times10^3\\text{ m s}^{-1}$ ✓</p>
+        <p><b>(c)</b> $2.4\\text{ km s}^{-1}$ is the <b>escape velocity</b>, $\\sqrt{2GM/R}$ — enough to reach infinity. To climb only $100\\text{ km}$ needs far less ($0.55\\text{ km s}^{-1}$), although the rocket then needs a sideways push to reach orbital speed.</p>`,
+        tip:'Never use $mgh$ over big heights — $g$ changes. Use the change in $-GM/r$. And keep the radius of the orbit ($R + h$) separate from the height ($h$).' },
+      { title:'Where gravity cancels', marks:3, source:'In the style of Eduqas Component 2',
+        q:`<p>The Earth (mass $5.97\\times10^{24}\\text{ kg}$) and the Moon (mass $7.35\\times10^{22}\\text{ kg}$) are $3.84\\times10^{8}\\text{ m}$ apart. Find how far from the centre of the Earth the resultant gravitational field strength is zero.</p>`,
+        a:`<p>At distance $x$ from the Earth the two fields are equal and opposite: $\\dfrac{GM_E}{x^2} = \\dfrac{GM_M}{(d-x)^2}$.</p>
+        <p>Square-root both sides: $\\dfrac{d-x}{x} = \\sqrt{\\dfrac{M_M}{M_E}}$, or $\\dfrac{x}{d-x} = \\sqrt{\\dfrac{5.97\\times10^{24}}{7.35\\times10^{22}}} = 9.01$.</p>
+        <p>$x = \\dfrac{9.01}{10.01}d = 0.900 \\times 3.84\\times10^8 = 3.46\\times10^{8}\\text{ m}$.</p>`,
+        tip:'The potential is <b>not</b> zero here — gravitational potentials are all negative and simply add. Zero field means a maximum on the combined potential curve (zero gradient).' },
+      { title:'Comparing gravitational and electric fields', marks:6, source:'QER style — Eduqas set this as a 6-mark extended response (2024)',
+        q:`<p>Describe the similarities and differences between gravitational fields and electric fields. Consider the force between particles, the field strength, and the potential.</p>`,
+        a:`<p>A full answer covers all three areas, with both similarities and differences.</p><div class="tablewrap"><table class="t">
+        <tr><th></th><th>Similar</th><th>Different</th></tr>
+        <tr><td>Force</td><td>Both inverse-square laws: $F \\propto \\dfrac{1}{r^2}$ for point masses/charges. Both act at a distance, along the line joining the centres.</td><td>Gravity is <b>always attractive</b>; electric forces attract <b>or repel</b>. Gravity is far weaker ($G$ is tiny compared with $1/4\\pi\\varepsilon_0$).</td></tr>
+        <tr><td>Field strength</td><td>Force per unit (mass/charge); a vector; radial field $\\propto 1/r^2$; field lines radial for a point source.</td><td>$g$ points <b>towards</b> every mass; $E$ points away from $+$ and towards $-$.</td></tr>
+        <tr><td>Potential</td><td>Work done per unit (mass/charge) bringing it from infinity; a scalar; $\\propto 1/r$; zero at infinity; field $= -$gradient of potential.</td><td>Gravitational potential is <b>always negative</b>; electric potential is positive near $+Q$ and negative near $-Q$.</td></tr></table></div>`,
+        tip:'QER marks go for a balanced, organised answer: hit all three bullet areas with at least one similarity and one difference each, using the right words (vector, scalar, inverse square).' }
+    ], // end examples
   });
 })();

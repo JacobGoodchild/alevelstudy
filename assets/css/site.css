@@ -262,3 +262,4 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
   .pn{padding:10px 12px;font-size:14px}
 }
 @media print{ .tabs,.pagenav,.topbar,.dots{display:none} }
+.ex-q svg.exfig{display:block;margin:10px 0 4px;max-width:100%;height:auto;color:var(--ink2)}

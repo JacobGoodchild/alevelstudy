@@ -55,6 +55,31 @@
         <div class="mini"><h3>Cells in series</h3><p>The emfs add (watch direction) and so do the internal resistances.</p></div>
         <div class="mini"><h3>Lost volts</h3><p>$Ir$ is the p.d. across the internal resistance. More current drawn → more lost volts → lower terminal p.d.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Light-controlled switch (potential divider)', marks:7, source:'In the style of Eduqas Component 2 (2023 Q1)',
+        q:`<p>A $6.0\\text{ V}$ battery (negligible internal resistance) is connected in series with a light-dependent resistor (LDR) and a $4.7\\text{ kΩ}$ fixed resistor. A high-resistance voltmeter is connected across the fixed resistor and switches on a garden light. The LDR has a resistance of $100\\text{ kΩ}$ in the dark and $150\\text{ Ω}$ in bright light.</p>
+        <ol type="a"><li>Explain what happens to the voltmeter reading as it gets darker. [3]</li>
+        <li>Calculate the voltmeter reading in the dark and in bright light. [2]</li>
+        <li>The circuit triggers when the voltmeter reads $1.5\\text{ V}$. Calculate the LDR resistance at this point. [2]</li></ol>`,
+        a:`<p><b>(a)</b> As it gets darker, the LDR’s resistance <b>increases</b>. The total resistance rises, so the current falls. The p.d. across the fixed resistor ($IR$) falls, so the voltmeter reading <b>decreases</b> (the LDR takes a bigger share of the 6.0 V).</p>
+        <p><b>(b)</b> $V_{\\text{out}} = \\dfrac{R_{\\text{fixed}}}{R_{\\text{fixed}} + R_{\\text{LDR}}}\\times6.0$. Dark: $\\dfrac{4.7}{104.7}\\times6.0 = 0.27\\text{ V}$. Bright: $\\dfrac{4.7}{4.85}\\times6.0 = 5.8\\text{ V}$.</p>
+        <p><b>(c)</b> Current $= \\dfrac{1.5}{4700} = 3.19\\times10^{-4}\\text{ A}$. The LDR has $6.0 - 1.5 = 4.5\\text{ V}$ across it: $R = \\dfrac{4.5}{3.19\\times10^{-4}} = 14\\text{ kΩ}$.</p>`,
+        tip:'For “explain” in circuits, write a chain: resistance → current → p.d. across each part. Ratio method: the p.d.s split in the same ratio as the resistances.' },
+      { title:'Internal resistance of cells', marks:4, source:'In the style of Eduqas Component 2 (2024 Q1)',
+        q:`<p>Four identical cells, each of e.m.f. $1.5\\text{ V}$, are connected in series to a lamp. The p.d. across the lamp is $5.2\\text{ V}$ and the current is $0.40\\text{ A}$.</p>
+        <ol type="a"><li>Show that the internal resistance of each cell is about $0.5\\text{ Ω}$. [3]</li><li>State what happens to the energy “lost” in the cells. [1]</li></ol>`,
+        a:`<p><b>(a)</b> Total e.m.f. $= 4\\times1.5 = 6.0\\text{ V}$. Lost volts $= 6.0 - 5.2 = 0.8\\text{ V}$.</p>
+        <p>Total internal resistance $r = \\dfrac{0.8}{0.40} = 2.0\\text{ Ω}$, so each cell has $\\dfrac{2.0}{4} = 0.5\\text{ Ω}$ ✓</p>
+        <p><b>(b)</b> It heats the cells (dissipated as thermal energy inside them).</p>`,
+        tip:'$E = V + Ir$: the “lost volts” $Ir$ are the gap between e.m.f. and terminal p.d. In series, e.m.f.s and internal resistances both add.' },
+      { title:'How many resistors in parallel?', marks:5, source:'In the style of Eduqas Component 2 (2024 Q2)',
+        q:`<p>A $12\\text{ V}$ supply of negligible internal resistance is connected to a $4.0\\text{ Ω}$ resistor in series with a group of identical $24\\text{ Ω}$ resistors in parallel. The current from the supply is $2.0\\text{ A}$.</p>
+        <ol type="a"><li>Calculate the number of $24\\text{ Ω}$ resistors in the parallel group. [3]</li>
+        <li>A student says that however many resistors are added in parallel, the current can never exceed $3.0\\text{ A}$. Discuss whether this is correct. [2]</li></ol>`,
+        a:`<p><b>(a)</b> Total resistance $= \\dfrac{12}{2.0} = 6.0\\text{ Ω}$, so the parallel group is $6.0 - 4.0 = 2.0\\text{ Ω}$. $N$ identical resistors in parallel: $\\dfrac{24}{N} = 2.0 \\Rightarrow N = 12$.</p>
+        <p><b>(b)</b> Correct. Adding more parallel resistors makes the group’s resistance tend to zero, but the $4.0\\text{ Ω}$ series resistor is always there. The current tends to $\\dfrac{12}{4.0} = 3.0\\text{ A}$ but never quite reaches it.</p>`,
+        tip:'$N$ identical resistors $R$ in parallel give $R/N$ — quicker than adding reciprocals.' }
+    ], // end examples
   });
 })();

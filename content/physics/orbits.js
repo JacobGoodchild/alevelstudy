@@ -98,6 +98,40 @@
         <div class="mini"><h3>Centre of mass</h3><p>$M_1 r_1 = M_2 r_2$ and $r_1 + r_2 = d$. The heavier body sits closer to the centre of mass and moves more slowly.</p></div>
         <div class="mini"><h3>Mass from an orbit</h3><p>Measure $T$ and $r$ of something orbiting it, then $M=\\dfrac{4\\pi^2r^3}{GT^2}$. The orbiting body’s own mass cancels out.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Moons of Jupiter and Kepler’s third law', marks:5, source:'In the style of Eduqas Component 2 (2024 used Io and Ganymede)',
+        q:`<p>Data for two moons of Jupiter:</p><div class="tablewrap"><table class="t"><tr><th>Moon</th><th>Period $T$ / s</th><th>Orbit radius $r$ / m</th></tr>
+        <tr><td>Europa</td><td>$3.068\\times10^{5}$</td><td>$6.711\\times10^{8}$</td></tr><tr><td>Callisto</td><td>$1.442\\times10^{6}$</td><td>$1.883\\times10^{9}$</td></tr></table></div>
+        <ol type="a"><li>Show that the data are consistent with Kepler’s third law. [2]</li><li>Determine the mass of Jupiter. [3]</li></ol>`,
+        a:`<p><b>(a)</b> Kepler 3: $T^2 \\propto r^3$, so $T^2/r^3$ should be the same for both.</p>
+        <p>Europa: $\\dfrac{(3.068\\times10^5)^2}{(6.711\\times10^8)^3} = 3.114\\times10^{-16}\\text{ s}^2\\text{ m}^{-3}$. Callisto: $\\dfrac{(1.442\\times10^6)^2}{(1.883\\times10^9)^3} = 3.114\\times10^{-16}$. Equal ✓</p>
+        <p><b>(b)</b> $T^2 = \\dfrac{4\\pi^2}{GM}r^3 \\Rightarrow M = \\dfrac{4\\pi^2}{G}\\cdot\\dfrac{r^3}{T^2} = \\dfrac{4\\pi^2}{(6.67\\times10^{-11})(3.114\\times10^{-16})} = 1.90\\times10^{27}\\text{ kg}$.</p>`,
+        tip:'“Show consistent” needs a number for <b>both</b> moons and a sentence saying they agree. Kepler’s third law in the booklet form $T^2 = \\frac{4\\pi^2}{GM}r^3$ gives the central mass straight away.' },
+      { title:'Geostationary orbit', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>A geostationary satellite orbits once every 24 hours. Mass of Earth $= 5.97\\times10^{24}\\text{ kg}$; radius $= 6.37\\times10^{6}\\text{ m}$.</p>
+        <ol type="a"><li>Calculate its height above the surface. [3]</li><li>State one other condition for an orbit to be geostationary. [1]</li></ol>`,
+        a:`<p><b>(a)</b> $r^3 = \\dfrac{GMT^2}{4\\pi^2} = \\dfrac{(6.67\\times10^{-11})(5.97\\times10^{24})(86\\,400)^2}{4\\pi^2}$, so $r = 4.22\\times10^{7}\\text{ m}$.</p>
+        <p>Height $= r - R = 4.22\\times10^7 - 0.637\\times10^7 = 3.59\\times10^{7}\\text{ m}$ (about 36 000 km).</p>
+        <p><b>(b)</b> It must orbit above the <b>equator</b>, moving in the <b>same direction</b> as the Earth rotates (west to east).</p>`,
+        tip:'Convert 24 h to 86 400 s. The question asks for height, so subtract the Earth’s radius at the end — a classic lost mark.' },
+      { title:'Finding an exoplanet by the wobble of its star', marks:6, source:'In the style of Eduqas Component 2 (2024 Q8)',
+        q:`<p>A planet of mass $1.9\\times10^{27}\\text{ kg}$ orbits a star of mass $1.6\\times10^{30}\\text{ kg}$. Their centres are $7.5\\times10^{10}\\text{ m}$ apart.</p>
+        <ol type="a"><li>Show that the centre of mass of the system is about $9\\times10^{7}\\text{ m}$ from the centre of the star. [2]</li>
+        <li>Calculate the orbital period of the system. [2]</li>
+        <li>Hence find the largest Doppler shift seen in the $656\\text{ nm}$ hydrogen line from the star. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $r_{\\text{star}} = \\dfrac{m_{\\text{planet}}}{M + m}d = \\dfrac{1.9\\times10^{27}}{1.6019\\times10^{30}}\\times7.5\\times10^{10} = 8.9\\times10^{7}\\text{ m}$ ✓</p>
+        <p><b>(b)</b> $T = 2\\pi\\sqrt{\\dfrac{d^3}{G(M+m)}} = 2\\pi\\sqrt{\\dfrac{(7.5\\times10^{10})^3}{(6.67\\times10^{-11})(1.6019\\times10^{30})}} = 1.25\\times10^{7}\\text{ s}$ (about 145 days).</p>
+        <p><b>(c)</b> Star’s speed $v = \\dfrac{2\\pi r_{\\text{star}}}{T} = \\dfrac{2\\pi(8.9\\times10^7)}{1.25\\times10^7} = 45\\text{ m s}^{-1}$.</p>
+        <p>$\\Delta\\lambda = \\dfrac{v}{c}\\lambda = \\dfrac{45}{3.00\\times10^8}\\times656\\times10^{-9} = 9.8\\times10^{-14}\\text{ m} \\approx 0.10\\text{ pm}$.</p>`,
+        tip:'Both bodies orbit the centre of mass with the same period. Use the <b>separation</b> $d$ in the period formula, but the star’s own orbit radius for its speed.' },
+      { title:'Galaxy rotation and dark matter', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>The visible mass of a galaxy is $3\\times10^{41}\\text{ kg}$, mostly near its centre.</p>
+        <ol type="a"><li>Calculate the expected orbital speed of a star $5\\times10^{20}\\text{ m}$ from the centre. [2]</li>
+        <li>Measured speeds stay roughly constant at large distances instead of falling. Explain what this suggests. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $v = \\sqrt{\\dfrac{GM}{r}} = \\sqrt{\\dfrac{(6.67\\times10^{-11})(3\\times10^{41})}{5\\times10^{20}}} = 2\\times10^{5}\\text{ m s}^{-1}$ (200 km s⁻¹).</p>
+        <p><b>(b)</b> If almost all the mass were near the centre, $v \\propto 1/\\sqrt r$ and should drop off. Flat rotation curves mean the mass inside radius $r$ keeps growing with $r$: there is a lot of unseen mass spread through and around the galaxy — <b>dark matter</b>.</p>`,
+        tip:'Link the evidence to the equation: $v = \\sqrt{GM/r}$ with constant $v$ needs $M \\propto r$.' }
+    ], // end examples
   });
 })();

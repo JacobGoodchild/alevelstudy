@@ -140,6 +140,45 @@
         <div class="mini"><h3>Speed of a charge after moving</h3><p>Energy conservation: $q\\,\\Delta V = \\tfrac12 mv^2$ (if it starts at rest). Works in <b>any</b> field, uniform or not.</p></div>
         <div class="mini"><h3>Reading the graphs</h3><p>From a $V$–$r$ graph, draw a tangent: $E = -$gradient. From an $E$–$r$ graph, the area between two radii is the potential difference.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Four charges on a square', marks:7, source:'In the style of Eduqas Component 2 (fields)',
+        q:`<p>Four point charges sit at the corners of a square of side $0.30\\text{ m}$. Three are $+3.0\\text{ nC}$ (at A, B and C) and one, at D, is $-3.0\\text{ nC}$. P is the centre.</p><svg class="exfig" viewBox="0 0 230 170" width="230" role="img" aria-label="Square ABCD with charges at the corners and P at the centre"><rect x="50" y="25" width="120" height="120" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="50" y1="25" x2="170" y2="145" stroke="currentColor" stroke-dasharray="3 3" opacity=".5"/><line x1="170" y1="25" x2="50" y2="145" stroke="currentColor" stroke-dasharray="3 3" opacity=".5"/><g font-size="13" fill="currentColor"><circle cx="50" cy="25" r="5" fill="#c0392b"/><text x="0" y="18">A +3.0</text><circle cx="170" cy="25" r="5" fill="#c0392b"/><text x="176" y="18">B +3.0</text><circle cx="170" cy="145" r="5" fill="#c0392b"/><text x="178" y="158">C +3.0</text><circle cx="50" cy="145" r="5" fill="#2c6fbb"/><text x="6" y="158">D −3.0</text><circle cx="110" cy="85" r="3"/><text x="116" y="82">P</text><text x="92" y="20">0.30 m</text></g></svg>
+        <ol type="a"><li>Calculate the electric field strength at P and state its direction. [4]</li>
+        <li>Calculate the electric potential at P. [2]</li>
+        <li>Calculate the work needed to bring a $+1.0\\text{ nC}$ charge from infinity to P. [1]</li></ol>`,
+        a:`<p><b>Distance from each corner to the centre</b> = half the diagonal: $r = \\dfrac{0.30\\sqrt2}{2} = 0.212\\text{ m}$, so $r^2 = 0.045\\text{ m}^2$.</p>
+        <p><b>(a)</b> Each charge on its own gives $E_1 = \\dfrac{Q}{4\\pi\\varepsilon_0 r^2} = \\dfrac{3.0\\times10^{-9}}{4\\pi(8.85\\times10^{-12})(0.045)} = 599\\text{ V m}^{-1}$.</p>
+        <p>Pair them across the diagonals. The two $+3.0\\text{ nC}$ charges on diagonal AC push in <b>opposite</b> directions at the centre, so they cancel. On diagonal BD, the $+$ charge at B pushes away from B, towards D, and the $-$ charge (D) pulls towards D. Same direction, so they <b>add</b>:</p>
+        <p>$E = 2 \\times 599 = 1.2\\times10^3\\text{ V m}^{-1}$, along the diagonal <b>towards D</b> (the negative charge).</p>
+        <p><b>(b)</b> Potential is a scalar: add with signs. $V = \\dfrac{1}{4\\pi\\varepsilon_0 r}(3+3+3-3)\\times10^{-9} = \\dfrac{6.0\\times10^{-9}}{4\\pi(8.85\\times10^{-12})(0.212)} = 254\\text{ V} \\approx 250\\text{ V}$.</p>
+        <p><b>(c)</b> $W = qV = (1.0\\times10^{-9})(254) = 2.5\\times10^{-7}\\text{ J}$.</p>`,
+        tip:'Use symmetry first — it turns four vectors into one. For potential there are no directions at all: just add the four numbers with their signs. A common slip is using the side (0.30 m) instead of half the diagonal.' },
+      { title:'Where is the field zero?', marks:5, source:'In the style of Eduqas Component 2',
+        q:`<p>A $+4.0\\text{ μC}$ charge is at $x = 0$ and a $+1.0\\text{ μC}$ charge is at $x = 0.30\\text{ m}$.</p>
+        <ol type="a"><li>Calculate the force between them. [2]</li>
+        <li>Find the point between them where the resultant electric field is zero. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $F = \\dfrac{Q_1Q_2}{4\\pi\\varepsilon_0 r^2} = \\dfrac{(4.0\\times10^{-6})(1.0\\times10^{-6})}{4\\pi(8.85\\times10^{-12})(0.30)^2} = 0.40\\text{ N}$ (repulsive).</p>
+        <p><b>(b)</b> At distance $x$ from the bigger charge, the two fields point in opposite directions, so they cancel when they are equal in size:</p>
+        <p>$\\dfrac{4.0}{x^2} = \\dfrac{1.0}{(0.30-x)^2} \;\\Rightarrow\; \\dfrac{2}{x} = \\dfrac{1}{0.30-x} \;\\Rightarrow\; 0.60 - 2x = x \;\\Rightarrow\; x = 0.20\\text{ m}$.</p>
+        <p>So $0.20\\text{ m}$ from the $4.0\\text{ μC}$ charge (closer to the smaller charge, as you’d expect).</p>`,
+        tip:'Take square roots early — it avoids a quadratic. Sense-check: the null point must be nearer the smaller charge.' },
+      { title:'Electron between parallel plates', marks:5, source:'In the style of Eduqas Component 2',
+        q:`<p>Two parallel plates $5.0\\text{ cm}$ apart have a p.d. of $1500\\text{ V}$ between them. An electron is released from rest at the negative plate.</p>
+        <ol type="a"><li>Calculate the electric field strength between the plates. [1]</li>
+        <li>Calculate the force on the electron. [1]</li>
+        <li>Calculate its speed when it reaches the positive plate. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $E = \\dfrac{V}{d} = \\dfrac{1500}{0.050} = 3.0\\times10^{4}\\text{ V m}^{-1}$.</p>
+        <p><b>(b)</b> $F = Ee = (3.0\\times10^4)(1.60\\times10^{-19}) = 4.8\\times10^{-15}\\text{ N}$.</p>
+        <p><b>(c)</b> Energy gained = $eV$, all turned into kinetic energy: $\\tfrac12 mv^2 = eV$</p>
+        <p>$v = \\sqrt{\\dfrac{2eV}{m}} = \\sqrt{\\dfrac{2(1.60\\times10^{-19})(1500)}{9.11\\times10^{-31}}} = 2.3\\times10^7\\text{ m s}^{-1}$.</p>`,
+        tip:'Energy ($eV = \\tfrac12mv^2$) is quicker than finding the acceleration and using suvat — and it works in non-uniform fields too.' },
+      { title:'Alpha particle closest approach', marks:4, source:'In the style of Eduqas Component 2 (Rutherford scattering context)',
+        q:`<p>An alpha particle with kinetic energy $5.0\\text{ MeV}$ travels head-on towards a gold nucleus ($Z = 79$). Calculate its distance of closest approach. You may treat the nucleus as a point charge that does not move.</p>`,
+        a:`<p>At closest approach it stops for an instant, so all its kinetic energy has become electric potential energy:</p>
+        <p>$E_k = \\dfrac{Q_1Q_2}{4\\pi\\varepsilon_0 r}$ with $Q_1 = 2e$, $Q_2 = 79e$, $E_k = 5.0\\times10^6 \\times 1.60\\times10^{-19} = 8.0\\times10^{-13}\\text{ J}$.</p>
+        <p>$r = \\dfrac{(2)(79)(1.60\\times10^{-19})^2}{4\\pi(8.85\\times10^{-12})(8.0\\times10^{-13})} = 4.5\\times10^{-14}\\text{ m}$.</p>`,
+        tip:'Convert MeV to joules (× 1.60 × 10⁻¹³). This gives an upper limit for the radius of the nucleus.' }
+    ], // end examples
   });
 })();
