@@ -5,4 +5,6 @@ window.ATLAS_READY = [
   'physics/gravitational-fields',
   'physics/stars',
   'physics/orbits',
+  'further-maths/complex-basics',
+  'further-maths/complex-demoivre',
 ];
