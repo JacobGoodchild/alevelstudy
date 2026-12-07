@@ -1,0 +1,65 @@
+/* Further Maths · Y420 Core Pure · Differential equations */
+(function(){
+  Atlas.register('further-maths/differential-equations', {
+    intro:'A differential equation links a quantity to its rate of change. First-order linear ones fall to the <b>integrating factor</b>. Second-order ones with constant coefficients come down to a <b>quadratic</b> — the auxiliary equation — whose roots tell you whether the motion grows, decays, or oscillates. Add a <b>particular integral</b> to handle what’s driving it. SHM and damping are the headline applications.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'first', col:1, row:1, cls:'core', t:'1st order linear', x:'$y\' + P(x)y = Q(x)$' },
+        { id:'if', col:1, row:2, cls:'soft', t:'Integrating factor', x:'$I = e^{\\int P\\,\\text{d}x}$ · then $(Iy)\' = IQ$' },
+        { id:'second', col:2, row:1, cls:'core', t:'2nd order, constant coefficients', x:'$y\'\' + ay\' + by = f(x)$' },
+        { id:'aux', col:2, row:2, cls:'soft', t:'Auxiliary equation', x:'$\\lambda^2 + a\\lambda + b = 0$ → complementary function' },
+        { id:'pi', col:3, row:2, cls:'soft', t:'Particular integral', x:'trial function like $f(x)$' },
+        { id:'gs', col:2, row:3, t:'General solution', x:'CF + PI · then conditions → particular solution' },
+        { id:'shm', col:1, row:3, t:'SHM', x:'$\\ddot x = -\\omega^2x$' },
+        { id:'damp', col:1, row:4, t:'Damping', x:'over · critical · under' },
+        { id:'sim', col:3, row:3, t:'Simultaneous 1st order', x:'eliminate one variable → 2nd order' },
+      ],
+      links:[
+        { from:'first', to:'if', label:'' }, { from:'second', to:'aux', label:'try $e^{\\lambda x}$', strong:true }, { from:'second', to:'pi', label:'' },
+        { from:'aux', to:'gs', label:'' }, { from:'pi', to:'gs', label:'' }, { from:'aux', to:'shm', label:'roots $\\pm\\omega\\text{i}$' }, { from:'shm', to:'damp', label:'add a $\\dot x$ term' }, { from:'sim', to:'second', label:'becomes' },
+      ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Integrating factor', items:[
+          { id:'IF', tex:'I(x)=e^{\\int P(x)\\,\\text{d}x}', label:'for $\\frac{\\text{d}y}{\\text{d}x} + P(x)y = Q(x)$ — make the coefficient of $y\'$ equal 1 first', src:'memorise' },
+          { id:'sol', tex:'I y=\\int I\\,Q\\,\\text{d}x', label:'don’t forget $+c$ before dividing by $I$', src:'derived' } ]},
+        { id:'g2', col:2, row:1, title:'Complementary function', items:[
+          { id:'r2', tex:'\\lambda_1\\ne\\lambda_2 \\text{ real}:\\ y=Ae^{\\lambda_1x}+Be^{\\lambda_2x}', label:'discriminant > 0', src:'memorise' },
+          { id:'r1', tex:'\\lambda \\text{ repeated}:\\ y=(A+Bx)e^{\\lambda x}', label:'discriminant = 0', src:'memorise' },
+          { id:'rc', tex:'\\lambda=p\\pm q\\text{i}:\\ y=e^{px}(A\\cos qx+B\\sin qx)', label:'discriminant < 0', src:'memorise' } ]},
+        { id:'g3', col:3, row:1, title:'Trial particular integrals', items:[
+          { id:'pp', tex:'f(x)=\\text{polynomial degree } n \\Rightarrow \\text{general poly degree } n', label:'', src:'memorise', display:false },
+          { id:'pe', tex:'f(x)=ke^{cx} \\Rightarrow ae^{cx}', label:'if $e^{cx}$ is already in the CF, try $axe^{cx}$ (or $ax^2e^{cx}$ if repeated)', src:'memorise' },
+          { id:'pt', tex:'f(x)=k\\cos\\omega x \\Rightarrow a\\cos\\omega x+b\\sin\\omega x', label:'if already in CF, multiply by $x$', src:'memorise' } ]},
+        { id:'g4', col:2, row:2, title:'SHM', items:[
+          { id:'shm', tex:'\\ddot x=-\\omega^2x \\Rightarrow x=p\\cos\\omega t+q\\sin\\omega t', label:'$=A\\cos(\\omega t - \\varepsilon)$, amplitude $A = \\sqrt{p^2+q^2}$, period $\\frac{2\\pi}{\\omega}$', src:'memorise' } ]},
+      ],
+      links:[ { from:'IF', to:'sol', label:'' }, { from:'rc', to:'shm', label:'$p=0$', strong:true } ],
+      note:'You may <b>quote</b> the SHM solution once you’ve said you recognise the equation, unless the question asks you to solve it.'
+    },
+    graphs:[
+      { title:'Damping: $\\ddot x + 2k\\dot x + x = 0$, $x(0) = 1$, $\\dot x(0) = 0$', wide:true, plot:{ w:640, h:260, x:[0,14], y:[-0.85,1.15], xLabel:'$t$', yLabel:'$x$',
+          curves:[
+            { f:t=>{ const k=0.15, w=Math.sqrt(1-k*k); return Math.exp(-k*t)*(Math.cos(w*t)+k/w*Math.sin(w*t)); }, n:400, color:'acc', label:'under-damped ($k = 0.15$)', labelAt:8.8, labelY:0.45 },
+            { f:t=>Math.exp(-t)*(1+t), color:'pos', label:'critical ($k = 1$)', labelAt:3.6, labelY:0.32 },
+            { f:t=>{ const k=2.5, s=Math.sqrt(k*k-1), l1=-k+s, l2=-k-s, A=-l2/(l1-l2), B=l1/(l1-l2); return A*Math.exp(l1*t)+B*Math.exp(l2*t); }, color:'neg', label:'over-damped ($k = 2.5$)', labelAt:4.6, labelY:0.75 },
+            { f:t=>Math.exp(-0.15*t), color:'soft', dash:true }, { f:t=>-Math.exp(-0.15*t), color:'soft', dash:true } ] },
+        cap:'Auxiliary equation $\\lambda^2 + 2k\\lambda + 1 = 0$. Complex roots ($k \\lt 1$): oscillates inside a decaying envelope (dashed). Repeated root ($k = 1$): fastest return without overshooting. Real distinct roots ($k > 1$): slow creep back.' },
+    ],
+    defs:[
+      { term:'General solution', def:'A solution containing arbitrary constants (as many as the order of the equation) — a whole family of curves.' },
+      { term:'Particular solution', def:'The single solution fixed by given conditions (e.g. a point it passes through).' },
+      { term:'Complementary function', def:'The general solution of the homogeneous equation (with $f(x)$ replaced by 0).' },
+      { term:'Particular integral', def:'Any one solution of the full equation including $f(x)$.' },
+      { term:'Over/critical/under damping', def:'Roots of the auxiliary equation real and distinct / equal / complex.' },
+    ],
+    defsHint:'Spec terms you must use correctly.',
+    extras:[
+      { title:'Simultaneous equations example', html:`<div class="cards2">
+        <div class="mini"><h3>Predator–prey style</h3><p>$\\dot x = 2x - y$, $\\dot y = x$. Differentiate the first: $\\ddot x = 2\\dot x - \\dot y = 2\\dot x - x$. So $\\ddot x - 2\\dot x + x = 0$: $\\lambda = 1$ repeated, $x = (A+Bt)e^t$. Then $y = 2x - \\dot x$.</p></div>
+        <div class="mini"><h3>Modelling language</h3><p>“Rate of change of $P$ is proportional to $P$”: $\\frac{\\text{d}P}{\\text{d}t} = kP$. Velocity $v = \\dot x$, acceleration $a = \\dot v = \\ddot x = v\\frac{\\text{d}v}{\\text{d}x}$.</p></div>
+      </div>` }
+    ]
+  });
+})();
