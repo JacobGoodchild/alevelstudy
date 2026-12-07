@@ -69,7 +69,7 @@
         <tr><td>Visible</td><td>700 nm (red) – 400 nm (violet)</td><td>1.8 – 3.1 eV</td></tr>
         <tr><td>Ultraviolet</td><td>10 – 400 nm</td><td>3 – 100 eV</td></tr>
         <tr><td>X-ray / gamma</td><td>below 10 nm</td><td>keV to MeV</td></tr></table></div>
-        <p class="note">Boundaries are rough and overlap; learn the visible range exactly (700 nm red end to 400 nm violet end). Visible photon energies come from $E = hc/\\lambda$. ${Atlas.CHECK('Ranges are approximate; check the values your teacher uses')}</p>
+        <p class="note">Boundaries are rough and overlap. The spec (3.4 f) asks for the visible range exactly (about 700 nm at the red end to 400 nm at the violet end) and only the <b>order of magnitude</b> of the other regions’ wavelengths, so learn the powers of ten, not exact edges. Photon energies come from $E = hc/\\lambda$.</p>
         <div class="cards2" style="margin-top:10px">
         <div class="mini"><h3>Line spectra</h3><p>Emission: hot low-pressure gas gives bright lines. Absorption: white light through cool gas gives dark lines at the same wavelengths. Seen through a diffraction grating as separate coloured lines.</p></div>
         <div class="mini"><h3>Specified practical: $h$ from LEDs</h3><p>Find the p.d. $V$ at which each LED just lights; $eV \\approx hc/\\lambda$. Plot $V$ against $1/\\lambda$: gradient $=hc/e$.</p></div>

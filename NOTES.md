@@ -56,7 +56,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 
 ## Flagged for checking (search for `CHECK(`)
 - physics/capacitance — energy-stored practical method.
-- physics/photons — EM spectrum wavelength boundaries.
+- (cleared) physics/photons — spec 3.4(f) only needs orders of magnitude; table checked with E = hc/λ.
 - physics/practical-skills — definitions not in the Eduqas glossary.
 - physics/energy-environment — two slips in the Eduqas glossary noted in `defsHint`.
 - (cleared) cs/assembly-io — instruction table now checked against AQA 7517/2 June 2023.
