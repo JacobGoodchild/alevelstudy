@@ -49,4 +49,8 @@ window.ATLAS_READY = [
   'further-maths/algorithms',
   'further-maths/networks',
   'further-maths/linear-programming',
+  'further-maths/recurrence',
+  'further-maths/groups',
+  'further-maths/fm-eigen',
+  'further-maths/multivariable',
 ];
