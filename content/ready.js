@@ -60,4 +60,9 @@ window.ATLAS_READY = [
   'maths/coordinate-geometry',
   'maths/sequences-series',
   'maths/trigonometry',
+  'maths/exp-log',
+  'maths/differentiation',
+  'maths/integration',
+  'maths/numerical-methods',
+  'maths/vectors',
 ];

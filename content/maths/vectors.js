@@ -1,0 +1,41 @@
+/* Maths · Pure · Vectors */
+(function(){
+  const box = (x0,x1,y0, extra) => { const w=320,h=280,m={l:24,r:20,t:20,b:24}; const y1=y0+(x1-x0)*(h-m.t-m.b)/(w-m.l-m.r);
+    return Object.assign({ w,h,x:[x0,x1],y:[y0,y1],margin:m,origin:'$O$' }, extra||{}); };
+  Atlas.register('maths/vectors', {
+    intro:'A vector has <b>size</b> and <b>direction</b>. Write it as components ($\\mathbf i$, $\\mathbf j$, $\\mathbf k$ or a column), add by adding components, and find its length with Pythagoras. A <b>position vector</b> is the vector from the origin to a point, so the vector from $A$ to $B$ is $\\mathbf b - \\mathbf a$.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'v', col:2, row:1, cls:'core', t:'Vector', x:'magnitude and direction' },
+        { id:'comp', col:1, row:2, cls:'soft', t:'Components', x:'$a\\mathbf i + b\\mathbf j + c\\mathbf k$ = column vector' },
+        { id:'mag', col:2, row:2, cls:'soft', t:'Magnitude and direction', x:'Pythagoras · angle with an axis' },
+        { id:'pos', col:3, row:2, cls:'soft', t:'Position vectors', x:'$\\overrightarrow{AB} = \\mathbf b - \\mathbf a$' },
+        { id:'geo', col:2, row:3, t:'Geometry', x:'parallel ⇔ multiples · midpoints · ratios' },
+        { id:'mech', col:1, row:3, t:'In mechanics', x:'forces, velocities, displacements' },
+      ],
+      links:[ { from:'v', to:'comp', label:'' }, { from:'v', to:'mag', label:'' }, { from:'v', to:'pos', label:'' }, { from:'pos', to:'geo', label:'', strong:true }, { from:'comp', to:'mech', label:'' } ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Size', items:[
+          { id:'m2', tex:'|a\\mathbf i+b\\mathbf j|=\\sqrt{a^2+b^2}', label:'direction: $\\tan\\theta = \\frac ba$ (sketch it)', src:'memorise' },
+          { id:'m3', tex:'|a\\mathbf i+b\\mathbf j+c\\mathbf k|=\\sqrt{a^2+b^2+c^2}', label:'', src:'memorise' },
+          { id:'u', tex:'\\hat{\\mathbf a}=\\frac{\\mathbf a}{|\\mathbf a|}', label:'unit vector', src:'memorise' } ]},
+        { id:'g2', col:2, row:1, title:'Between points', items:[
+          { id:'ab', tex:'\\overrightarrow{AB}=\\mathbf b-\\mathbf a', label:'', src:'memorise' },
+          { id:'d', tex:'AB=|\\mathbf b-\\mathbf a|', label:'distance between points', src:'derived' },
+          { id:'mid', tex:'\\tfrac12(\\mathbf a+\\mathbf b)', label:'position vector of the midpoint', src:'derived' } ]},
+        { id:'g3', col:3, row:1, title:'Parallel', items:[
+          { id:'par', tex:'\\mathbf a \\parallel \\mathbf b \\Leftrightarrow \\mathbf a=k\\mathbf b', label:'', src:'memorise' } ]},
+      ],
+      links:[ { from:'m2', to:'m3', label:'3-D' }, { from:'ab', to:'d', label:'' }, { from:'ab', to:'mid', label:'' } ],
+      note:'Scalar product and vector equations of lines aren’t in A level Maths — they’re in Further Maths Core Pure.'
+    },
+    graphs:[
+      { title:'$\\overrightarrow{AB} = \\mathbf b - \\mathbf a$', plot: box(-0.5,6,-0.5,{ xLabel:'$x$', yLabel:'$y$',
+          segs:[ {x1:0,y1:0,x2:1,y2:3,arrow:true,color:'neg',width:2,label:'$\\mathbf a$',cls:'small'}, {x1:0,y1:0,x2:5,y2:1,arrow:true,color:'pos',width:2,label:'$\\mathbf b$',cls:'small'}, {x1:1,y1:3,x2:5,y2:1,arrow:true,color:'acc',width:2.4,label:'$\\mathbf b - \\mathbf a$',cls:'small box'} ],
+          points:[{x:1,y:3,label:'$A(1, 3)$',dx:-0.3,dy:0.4},{x:5,y:1,label:'$B(5, 1)$',dx:0.3,dy:0.4}] }),
+        cap:'$\\overrightarrow{AB} = \\binom{5}{1} - \\binom{1}{3} = \\binom{4}{-2}$, length $\\sqrt{20} = 2\\sqrt5$.' },
+    ]
+  });
+})();
