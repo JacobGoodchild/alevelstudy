@@ -56,6 +56,21 @@
         <div class="mini"><h3>Wavefronts and rays</h3><p>All points on a wavefront oscillate in phase. Rays (directions of travel) are at right angles to wavefronts.</p></div>
         <div class="mini"><h3>Specified practical: polarisation</h3><p>Rotate a polarising filter (analyser) in a beam of polarised light and record the intensity: it varies from a maximum to (nearly) zero every 90°.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Speed of sound by echo', marks:4, source:'In the style of Eduqas Component 3 (2023 Q1)',
+        q:`<p>A student claps in front of a wall $90.0\\text{ m}$ away and times the echo as $0.51\\text{ s}$. (a) Calculate the speed of sound. [2] (b) A loudspeaker produces a $440\\text{ Hz}$ note. Calculate the wavelength. [2]</p>`,
+        a:`<p><b>(a)</b> The sound goes there <b>and back</b>: distance $= 180\\text{ m}$. $v = \\dfrac{180}{0.51} = 353\\text{ m s}^{-1} \\approx 350\\text{ m s}^{-1}$.</p>
+        <p><b>(b)</b> $\\lambda = \\dfrac{v}{f} = \\dfrac{353}{440} = 0.80\\text{ m}$.</p>`,
+        tip:'Echo = twice the distance. Reaction time makes a single clap timing very uncertain — timing many claps in rhythm with the echo is better.' },
+      { title:'Polarisation', marks:3, source:'In the style of Eduqas Component 3',
+        q:`<p>Explain what is meant by a polarised wave, and describe how you could show that light is a transverse wave.</p>`,
+        a:`<p>A polarised wave oscillates in <b>one plane only</b> (containing the direction of travel). Look at a light source through two Polaroid filters. Rotate one: the light seen gets dimmer, reaching a minimum (nearly dark) when the filters are at $90^\\circ$ and maximum again at $180^\\circ$. Only transverse waves can be polarised, since longitudinal waves oscillate along the direction of travel.</p>`,
+        tip:'The key phrase is “oscillations in one plane”. Sound can’t be polarised.' },
+      { title:'Phase difference', marks:2, source:'In the style of Eduqas Component 3',
+        q:`<p>Two points on a progressive wave of wavelength $1.2\\text{ m}$ are $0.30\\text{ m}$ apart along the direction of travel. Calculate their phase difference in radians.</p>`,
+        a:`<p>Phase difference $= \\dfrac{x}{\\lambda}\\times2\\pi = \\dfrac{0.30}{1.2}\\times2\\pi = \\dfrac{\\pi}{2}\\text{ rad}$ (a quarter of a cycle, $90^\\circ$).</p>`,
+        tip:'One whole wavelength = $2\\pi$ rad = $360^\\circ$.' }
+    ], // end examples
   });
 })();

@@ -43,6 +43,19 @@
         <div class="mini"><h3>Mirrors</h3><p>Send photons back and forth through the medium so each one triggers many more. One mirror lets a small fraction out as the beam.</p></div>
         <div class="mini"><h3>Semiconductor laser</h3><p>Advantages: small, cheap, far more efficient than other lasers. Uses: CD/DVD/Blu-ray players, fibre-optic telecommunications, barcode readers.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'How a laser works', marks:5, source:'In the style of Eduqas Component 3 (2023 Q6)',
+        q:`<p>(a) State what is meant by a metastable energy level. [1] (b) Explain what population inversion is and why it is needed for a laser to work. [3] (c) Explain why a laser needs at least three energy levels. [1]</p>`,
+        a:`<p><b>(a)</b> An excited level where electrons stay for a relatively long time (a long lifetime) before dropping down spontaneously.</p>
+        <p><b>(b)</b> Population inversion: more electrons in the upper (metastable) level than in the lower level of the laser transition. A passing photon is more likely to cause <b>stimulated emission</b> (making a second identical photon) from an upper electron than to be <b>absorbed</b> by a lower one, so the light is amplified.</p>
+        <p><b>(c)</b> With two levels, pumping excites and de-excites equally — the best you can get is equal populations, never an inversion. A third level lets electrons be pumped up, then drop quickly into the metastable level where they build up.</p>`,
+        tip:'“Stimulated emission” photons have the same frequency, phase, direction and polarisation as the photon that triggered them.' },
+      { title:'Photons from a laser pointer', marks:2, source:'In the style of Eduqas Component 3',
+        q:`<p>A $1.0\\text{ mW}$ laser emits light of wavelength $633\\text{ nm}$. Calculate the number of photons emitted per second.</p>`,
+        a:`<p>Photon energy $= \\dfrac{hc}{\\lambda} = \\dfrac{(6.63\\times10^{-34})(3.00\\times10^8)}{633\\times10^{-9}} = 3.14\\times10^{-19}\\text{ J}$.</p>
+        <p>Number per second $= \\dfrac{1.0\\times10^{-3}}{3.14\\times10^{-19}} = 3.2\\times10^{15}\\text{ s}^{-1}$.</p>`,
+        tip:'Power ÷ energy per photon = photons per second.' }
+    ], // end examples
   });
 })();

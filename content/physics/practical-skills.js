@@ -62,6 +62,19 @@
         <div class="mini"><h3>Tables</h3><p>Column headings with quantity / unit, e.g. $l$ / m. Same number of d.p. down a column, matching the instrument’s resolution.</p></div>
         <div class="mini"><h3>Graph checklist</h3><p>Points cover at least half the grid each way; label axes with units; plot to ± half a small square; best-fit line with points scattered either side; big triangle for the gradient.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'g from a pendulum, with uncertainty', marks:5, source:'In the style of Eduqas practical questions',
+        q:`<p>A pendulum of length $(0.800\\pm0.002)\\text{ m}$ takes $(35.8\\pm0.2)\\text{ s}$ for 20 oscillations. Calculate $g$ and its absolute uncertainty, to a suitable number of significant figures.</p>`,
+        a:`<p>$T = \\dfrac{35.8}{20} = 1.79\\text{ s}$. $g = \\dfrac{4\\pi^2l}{T^2} = \\dfrac{4\\pi^2(0.800)}{1.79^2} = 9.857\\text{ m s}^{-2}$.</p>
+        <p>% uncertainty in $l$: $\\dfrac{0.002}{0.800} = 0.25\\%$. In $T$: $\\dfrac{0.2}{35.8} = 0.56\\%$ (timing 20 swings divides the timing uncertainty by 20, but the <b>percentage</b> is the same as for the total). $T$ is squared, so double it: $1.12\\%$.</p>
+        <p>Total $= 0.25 + 1.12 = 1.4\\%$. $1.4\\%$ of $9.857 = 0.13$. So $g = (9.9\\pm0.1)\\text{ m s}^{-2}$.</p>`,
+        tip:'Powers multiply the percentage uncertainty (squared → ×2). Round the uncertainty to 1 s.f., then round the value to match.' },
+      { title:'Systematic or random?', marks:3, source:'In the style of Eduqas practical questions',
+        q:`<p>A student measures the diameter of a wire with a micrometer that reads $0.02\\text{ mm}$ when fully closed. (a) What type of error is this, and how should it be dealt with? (b) Why should the diameter be measured at several places along the wire?</p>`,
+        a:`<p><b>(a)</b> A <b>systematic</b> (zero) error: every reading is $0.02\\text{ mm}$ too big. Subtract $0.02\\text{ mm}$ from every reading. Repeating does <b>not</b> remove it.</p>
+        <p><b>(b)</b> The wire may not be perfectly uniform or circular. Taking readings at several places and directions and averaging reduces the effect of these <b>random</b> variations.</p>`,
+        tip:'Repeats and averages reduce random errors; only better technique or correction removes systematic ones.' }
+    ], // end examples
   });
 })();

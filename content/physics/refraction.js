@@ -56,6 +56,18 @@
         <div class="mini"><h3>Monomode fibres</h3><p>A very narrow core allows essentially one path, so pulses don’t spread: much higher data rates over much longer distances.</p></div>
         <div class="mini"><h3>Specified practical</h3><p>Refractive index of a glass block: trace rays, measure $\\theta_1$ and $\\theta_2$ for several angles, plot $\\sin\\theta_1$ against $\\sin\\theta_2$; gradient $= n$.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Optical fibre', marks:5, source:'In the style of Eduqas Component 3',
+        q:`<p>An optical fibre has a core of refractive index $1.48$ and cladding of index $1.46$.</p><ol type="a"><li>Calculate the critical angle at the core–cladding boundary. [2]</li>
+        <li>Explain why a thin core and a small difference in refractive index reduce multimode dispersion. [3]</li></ol>`,
+        a:`<p><b>(a)</b> $\\sin c = \\dfrac{n_2}{n_1} = \\dfrac{1.46}{1.48} \\Rightarrow c = 80.6^\\circ$.</p>
+        <p><b>(b)</b> Rays that zig-zag at different angles travel different path lengths, so a short pulse spreads out (multimode dispersion) and pulses can overlap. A large critical angle means only rays nearly parallel to the axis are totally internally reflected; a very thin core allows only one path (monomode). Both make the path lengths almost equal, so pulses stay sharp and more data can be sent.</p>`,
+        tip:'For the critical angle, $n_1$ is the denser medium (the core).' },
+      { title:'Snell’s law', marks:3, source:'In the style of Eduqas Component 3 (2023 Q3)',
+        q:`<p>Light in air hits a glass block ($n = 1.50$) at $40^\\circ$ to the normal. Calculate the angle of refraction, and the critical angle for glass to air.</p>`,
+        a:`<p>$n_1\\sin\\theta_1 = n_2\\sin\\theta_2$: $1.00\\sin40^\\circ = 1.50\\sin\\theta_2 \\Rightarrow \\theta_2 = 25.4^\\circ$.</p><p>$\\sin c = \\dfrac{1}{1.50} \\Rightarrow c = 41.8^\\circ$.</p>`,
+        tip:'To test Snell’s law from data, plot $\\sin i$ against $\\sin r$: a straight line through the origin, gradient $n$.' }
+    ], // end examples
   });
 })();

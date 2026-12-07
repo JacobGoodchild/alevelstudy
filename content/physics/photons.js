@@ -74,6 +74,24 @@
         <div class="mini"><h3>Line spectra</h3><p>Emission: hot low-pressure gas gives bright lines. Absorption: white light through cool gas gives dark lines at the same wavelengths. Seen through a diffraction grating as separate coloured lines.</p></div>
         <div class="mini"><h3>Specified practical: $h$ from LEDs</h3><p>Find the p.d. $V$ at which each LED just lights; $eV \\approx hc/\\lambda$. Plot $V$ against $1/\\lambda$: gradient $=hc/e$.</p></div>
         </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Photoelectric effect from gold', marks:6, source:'In the style of Eduqas Component 3 (2023 Q4)',
+        q:`<p>Gold has a work function of $5.1\\text{ eV}$.</p><ol type="a"><li>Define work function. [1]</li>
+        <li>Calculate the maximum speed of electrons emitted when gold is lit with $200\\text{ nm}$ ultraviolet. [4]</li>
+        <li>Explain why visible light, however bright, emits no electrons. [1]</li></ol>`,
+        a:`<p><b>(a)</b> The minimum energy needed to remove an electron from the surface of the metal.</p>
+        <p><b>(b)</b> Photon energy $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63\\times10^{-34})(3.00\\times10^8)}{200\\times10^{-9}} = 9.95\\times10^{-19}\\text{ J}$ (6.2 eV).</p>
+        <p>$E_{k\\max} = E - \\phi = 9.95\\times10^{-19} - 5.1\\times1.60\\times10^{-19} = 1.79\\times10^{-19}\\text{ J}$.</p>
+        <p>$v = \\sqrt{\\dfrac{2E_k}{m}} = \\sqrt{\\dfrac{2(1.79\\times10^{-19})}{9.11\\times10^{-31}}} = 6.3\\times10^{5}\\text{ m s}^{-1}$.</p>
+        <p><b>(c)</b> Each visible photon has under about 3 eV — less than 5.1 eV — and one electron absorbs one photon. Brighter light only means more photons, each still too weak.</p>`,
+        tip:'Work in joules or in eV, but don’t mix them. “Maximum” because electrons deeper in the metal lose some energy on the way out.' },
+      { title:'Measuring the Planck constant with LEDs', marks:6, source:'QER style — Eduqas set this as a 6-mark extended response (2023 C3)',
+        q:`<p>Explain how you would use LEDs of different colours to find the Planck constant, including how you would get $h$ from a graph.</p>`,
+        a:`<p><b>Method.</b> Connect each LED in series with a protective resistor and a variable supply, with a voltmeter across the LED. Increase the p.d. slowly until the LED just lights (view through a tube to block other light). Record this striking voltage $V$. Repeat for each colour; find each LED’s wavelength $\\lambda$ from the manufacturer or with a diffraction grating.</p>
+        <p><b>Theory.</b> At switch-on, the energy given to one electron equals one photon’s energy: $eV = \\dfrac{hc}{\\lambda}$.</p>
+        <p><b>Graph.</b> Plot $V$ against $1/\\lambda$: a straight line through the origin, gradient $= \\dfrac{hc}{e}$. So $h = \\dfrac{e\\times\\text{gradient}}{c}$.</p>`,
+        tip:'The QER marks reward a complete chain: circuit → what to measure and how → the equation → what to plot → how to get $h$ from the gradient.' }
+    ], // end examples
   });
 })();

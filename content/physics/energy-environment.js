@@ -89,6 +89,25 @@
         <div class="mini"><h3>Pumped storage</h3><p>Pump water uphill when demand is low, release it through turbines at peak demand. Responds in seconds; overall efficiency roughly 70–80%.</p></div>
         <div class="mini"><h3>Fuel cell benefits</h3><p>Only product is water — no CO₂ at the point of use. Efficient (not limited like a heat engine). But hydrogen must be made, stored and transported; making it can produce CO₂.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Heat loss through a window', marks:4, source:'In the style of Eduqas Component 3, Option D',
+        q:`<p>A single-glazed window has area $2.0\\text{ m}^2$ and thickness $4.0\\text{ mm}$; glass has thermal conductivity $0.80\\text{ W m}^{-1}\\text{ K}^{-1}$. The inner and outer surfaces of the glass are at $15^\\circ\\text{C}$ and $5^\\circ\\text{C}$.</p>
+        <ol type="a"><li>Calculate the rate of heat flow through the glass. [2]</li><li>Explain why double glazing reduces heat loss. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $\\dfrac{\\Delta Q}{\\Delta t} = -KA\\dfrac{\\Delta\\theta}{\\Delta x}$; in magnitude $= 0.80\\times2.0\\times\\dfrac{10}{0.0040} = 4.0\\times10^{3}\\text{ W}$.</p>
+        <p><b>(b)</b> The gap holds trapped air (or argon), which has a very low thermal conductivity, and the gap is narrow so convection is small. This greatly lowers the temperature gradient across each pane and the overall rate of conduction.</p>`,
+        tip:'In real windows the surface temperatures are much closer together than room and outside air, because of the still air layers on each side — that is why U-values are used for whole walls/windows.' },
+      { title:'U-values', marks:4, source:'In the style of Eduqas Component 3, Option D (2023 Q16)',
+        q:`<p>An uninsulated wall has a U-value of $1.5\\text{ W m}^{-2}\\text{ K}^{-1}$ and an area of $12\\text{ m}^2$.</p>
+        <ol type="a"><li>Explain what the U-value means. [2]</li><li>Calculate the rate of heat loss when it is $20^\\circ\\text{C}$ inside and $5^\\circ\\text{C}$ outside. [2]</li></ol>`,
+        a:`<p><b>(a)</b> $1.5\\text{ W}$ of heat flows through each square metre of wall for each kelvin of temperature difference between inside and outside.</p>
+        <p><b>(b)</b> $P = UA\\Delta\\theta = 1.5\\times12\\times15 = 270\\text{ W}$.</p>`,
+        tip:'A lower U-value means better insulation.' },
+      { title:'Wind turbine power', marks:4, source:'In the style of Eduqas Component 3, Option D',
+        q:`<p>A wind turbine has blades $40\\text{ m}$ long. Air density is $1.2\\text{ kg m}^{-3}$. (a) Show that the kinetic energy of the wind passing through the blades each second is about $3\\text{ MW}$ when the wind speed is $10\\text{ m s}^{-1}$. (b) By what factor does this change if the wind speed doubles?</p>`,
+        a:`<p><b>(a)</b> Swept area $A = \\pi(40)^2 = 5030\\text{ m}^2$. Mass of air per second $= \\rho Av$. KE per second $= \\tfrac12(\\rho Av)v^2 = \\tfrac12\\rho Av^3 = \\tfrac12(1.2)(5030)(10)^3 = 3.0\\times10^{6}\\text{ W}$ ✓</p>
+        <p><b>(b)</b> $P \\propto v^3$, so doubling the speed multiplies it by $2^3 = 8$.</p>`,
+        tip:'Not all of this can be extracted — the air must keep moving out behind the turbine. Derive $\\tfrac12\\rho Av^3$ rather than just quoting it.' }
+    ], // end examples
   });
 })();

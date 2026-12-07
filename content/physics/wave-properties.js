@@ -70,6 +70,26 @@
         <div class="mini"><h3>Progressive vs stationary</h3><p>Progressive: carries energy, same amplitude everywhere, phase changes steadily along it. Stationary: no energy transfer, amplitude varies (nodes/antinodes), points between nodes in phase.</p></div>
         <div class="mini"><h3>Specified practicals</h3><p>Wavelength with Young’s slits and with a grating; speed of sound with stationary waves (e.g. resonance tube: successive resonances $\\lambda/2$ apart).</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Diffraction grating', marks:6, source:'In the style of Eduqas Component 3 (2023 Q2)',
+        q:`<p>Light of wavelength $633\\text{ nm}$ passes through a diffraction grating. The second-order maxima are at $39.3^\\circ$ to the straight-through direction.</p>
+        <ol type="a"><li>Calculate the number of lines per cm on the grating. [3]</li><li>Find the highest order that can be seen. [2]</li>
+        <li>Explain why measuring a higher order gives a more precise wavelength. [1]</li></ol>`,
+        a:`<p><b>(a)</b> $d\\sin\\theta = n\\lambda \\Rightarrow d = \\dfrac{2\\times633\\times10^{-9}}{\\sin39.3^\\circ} = 2.00\\times10^{-6}\\text{ m}$. Lines per metre $= 1/d = 5.00\\times10^{5}$, so $5.00\\times10^{3}$ lines per cm.</p>
+        <p><b>(b)</b> $\\sin\\theta \\le 1 \\Rightarrow n \\le \\dfrac{d}{\\lambda} = \\dfrac{2.00\\times10^{-6}}{633\\times10^{-9}} = 3.16$. Highest order $= 3$.</p>
+        <p><b>(c)</b> Bigger angles/distances are measured with the same absolute uncertainty, so the <b>percentage</b> uncertainty is smaller.</p>`,
+        tip:'Always round the maximum order <b>down</b>. Lines per cm, not per m — read the question.' },
+      { title:'Young’s double slits', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>A laser shines on two slits $0.50\\text{ mm}$ apart. Bright fringes on a screen $2.40\\text{ m}$ away are $3.0\\text{ mm}$ apart. Calculate the wavelength, and explain why the slits must be coherent sources.</p>`,
+        a:`<p>$\\lambda = \\dfrac{a\\Delta y}{D} = \\dfrac{(0.50\\times10^{-3})(3.0\\times10^{-3})}{2.40} = 6.3\\times10^{-7}\\text{ m}$ (625 nm).</p>
+        <p>Coherent means a constant phase difference. Then the phase difference at each point on the screen stays fixed, so bright (path difference $n\\lambda$) and dark (path difference $(n+\\tfrac12)\\lambda$) fringes stay in place. Without it, the pattern would shift randomly too fast to see.</p>`,
+        tip:'Measure across several fringes and divide, to reduce the uncertainty in $\\Delta y$.' },
+      { title:'Stationary wave on a string', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>A string fixed at both ends $0.80\\text{ m}$ apart vibrates at $240\\text{ Hz}$ with three loops. Calculate the wave speed and state the phase relationship between points in adjacent loops.</p>`,
+        a:`<p>Three loops = three half-wavelengths: $\\tfrac32\\lambda = 0.80 \\Rightarrow \\lambda = 0.533\\text{ m}$. $v = f\\lambda = 240\\times0.533 = 128\\text{ m s}^{-1}$.</p>
+        <p>Points in the same loop are in phase; points in adjacent loops are in <b>antiphase</b> (π rad apart).</p>`,
+        tip:'Node to node = $\\lambda/2$. Unlike progressive waves, amplitude varies from point to point and phase jumps by π across each node.' }
+    ], // end examples
   });
 })();
