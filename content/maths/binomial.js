@@ -1,0 +1,47 @@
+/* Maths · Statistics · Discrete random variables and the binomial distribution */
+(function(){
+  const C = (n,r) => { let c=1; for(let i=1;i<=r;i++) c = c*(n-r+i)/i; return c; };
+  const B = (n,p,r) => C(n,r)*Math.pow(p,r)*Math.pow(1-p,n-r);
+  const bars = (n,p,color) => Array.from({length:n+1},(_,r)=>({x1:r,y1:0,x2:r,y2:B(n,p,r),color,width:14}));
+  Atlas.register('maths/binomial', {
+    intro:'A discrete random variable takes separate values, each with a probability; the probabilities add to 1. The <b>binomial</b> distribution counts successes in a fixed number of independent trials, each with the same chance of success. Know when it applies — and when it doesn’t.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'drv', col:1, row:1, cls:'soft', t:'Discrete random variable', x:'table or formula · $\\sum \\text{P}(X = x) = 1$' },
+        { id:'e', col:1, row:2, t:'Expectation', x:'$\\text{E}(X) = \\sum x\\,\\text{P}(X = x)$ · long-run average' },
+        { id:'bin', col:2, row:1, cls:'core', t:'Binomial $\\text{B}(n, p)$', x:'number of successes in $n$ trials' },
+        { id:'cond', col:3, row:1, cls:'soft', t:'Conditions', x:'fixed $n$ · two outcomes · independent · constant $p$' },
+        { id:'calc', col:2, row:2, t:'Calculating', x:'formula for one value · calculator for cumulative' },
+        { id:'mean', col:3, row:2, t:'Mean', x:'$np$' },
+        { id:'ht', col:2, row:3, t:'Used in hypothesis tests', x:'is $p$ really what we think?' },
+      ],
+      links:[ { from:'drv', to:'e', label:'' }, { from:'drv', to:'bin', label:'special case', strong:true }, { from:'bin', to:'cond', label:'when' }, { from:'bin', to:'calc', label:'' }, { from:'bin', to:'mean', label:'' }, { from:'calc', to:'ht', label:'' } ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'Any discrete r.v.', items:[
+          { id:'sum', tex:'\\sum_{\\text{all }x}\\text{P}(X=x)=1', label:'use to find unknown constants', src:'memorise' },
+          { id:'E', tex:'\\text{E}(X)=\\sum x\\,\\text{P}(X=x)', label:'', src:'memorise' } ]},
+        { id:'g2', col:2, row:1, title:'Binomial', items:[
+          { id:'B', tex:'\\text{P}(X=r)={}^nC_r\\,p^rq^{n-r},\\ q=1-p', label:'', src:'booklet' },
+          { id:'np', tex:'\\text{mean}=np', label:'', src:'booklet' } ]},
+        { id:'g3', col:3, row:1, title:'Cumulative', items:[
+          { id:'ge', tex:'\\text{P}(X\\ge k)=1-\\text{P}(X\\le k-1)', label:'calculators give $\\text{P}(X \\le k)$', src:'memorise' } ]},
+      ],
+      links:[ { from:'E', to:'np', label:'for B$(n,p)$' }, { from:'B', to:'ge', label:'' } ],
+      note:'<b>Example:</b> $X \\sim \\text{B}(10, 0.3)$. $\\text{P}(X = 3) = {}^{10}C_3(0.3)^3(0.7)^7 = 0.2668$. Mean $= 3$.'
+    },
+    graphs:[
+      { title:'$\\text{B}(10, 0.3)$', plot:{ w:320, h:230, x:[-0.8,10.8], y:[0,0.32], xLabel:'$r$', yLabel:'P',
+          segs: bars(10,0.3,'acc'), ticks:{ x:[2,4,6,8,10].map(v=>({v,label:String(v)})), y:[0.1,0.2,0.3].map(v=>({v,label:String(v)})) } },
+        cap:'Positive skew when $p \\lt 0.5$. Peak at 3 = $np$.' },
+      { title:'$\\text{B}(20, 0.5)$', plot:{ w:320, h:230, x:[-0.8,20.8], y:[0,0.2], xLabel:'$r$', yLabel:'P',
+          segs: bars(20,0.5,'pos').map(s=>Object.assign(s,{width:8})), ticks:{ x:[5,10,15,20].map(v=>({v,label:String(v)})), y:[0.05,0.1,0.15].map(v=>({v,label:String(v)})) } },
+        cap:'Symmetrical when $p = 0.5$. With large $n$ the shape looks Normal.' },
+    ],
+    defs:[
+      { term:'Conditions for B$(n, p)$', def:'A fixed number $n$ of trials; each trial has two outcomes (success/failure); trials are independent; the probability of success $p$ is the same in every trial.' },
+    ],
+    defsHint:'Be ready to comment on whether a binomial model is suitable in context.'
+  });
+})();

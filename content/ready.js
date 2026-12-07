@@ -69,4 +69,9 @@ window.ATLAS_READY = [
   'maths/projectiles',
   'maths/forces-newton',
   'maths/moments',
+  'maths/sampling-data',
+  'maths/probability',
+  'maths/binomial',
+  'maths/normal',
+  'maths/hypothesis-testing',
 ];
