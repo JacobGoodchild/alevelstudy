@@ -55,6 +55,20 @@
         <div class="mini"><h3>Rotation about an axis</h3><p>Eigenvalue 1: eigenvector along the <b>axis</b>. The other two eigenvalues are complex (unless the angle is 0 or 180°).</p></div>
         <div class="mini"><h3>Enlargement / stretch</h3><p>Eigenvalue = scale factor in that direction.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Eigenvalues and diagonalisation', marks:8, source:'In the style of OCR MEI Further Maths Y435 Extra Pure',
+        q:`<p>$\\mathbf M = \\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$. (a) Find the eigenvalues and corresponding eigenvectors. [4] (b) Write $\\mathbf M = \\mathbf{PDP}^{-1}$ and hence find $\\mathbf M^n$. [4]</p>`,
+        a:`<p><b>(a)</b> $\\det(\\mathbf M - \\lambda\\mathbf I) = (4-\\lambda)(3-\\lambda) - 2 = \\lambda^2 - 7\\lambda + 10 = 0 \\Rightarrow \\lambda = 2, 5$.</p>
+        <p>$\\lambda = 2$: $2x + y = 0$, eigenvector $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$. $\\lambda = 5$: $-x + y = 0$, eigenvector $\\begin{pmatrix}1\\\\1\\end{pmatrix}$.</p>
+        <p><b>(b)</b> $\\mathbf P = \\begin{pmatrix}1&1\\\\-2&1\\end{pmatrix}$, $\\mathbf D = \\begin{pmatrix}2&0\\\\0&5\\end{pmatrix}$, $\\mathbf P^{-1} = \\tfrac13\\begin{pmatrix}1&-1\\\\2&1\\end{pmatrix}$.</p>
+        <p>$\\mathbf M^n = \\mathbf{PD}^n\\mathbf P^{-1} = \\tfrac13\\begin{pmatrix}2^n + 2\\cdot5^n & -2^n + 5^n\\\\ -2^{n+1} + 2\\cdot5^n & 2^{n+1} + 5^n\\end{pmatrix}$.</p>`,
+        tip:'Columns of $\\mathbf P$ must be in the same order as the eigenvalues in $\\mathbf D$. Check $n = 1$ gives back $\\mathbf M$.' },
+      { title:'Cayley–Hamilton', marks:3, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>For the same $\\mathbf M$, use the Cayley–Hamilton theorem to express $\\mathbf M^3$ in the form $a\\mathbf M + b\\mathbf I$.</p>`,
+        a:`<p>$\\mathbf M^2 - 7\\mathbf M + 10\\mathbf I = \\mathbf 0 \\Rightarrow \\mathbf M^2 = 7\\mathbf M - 10\\mathbf I$.</p>
+        <p>$\\mathbf M^3 = 7\\mathbf M^2 - 10\\mathbf M = 7(7\\mathbf M - 10\\mathbf I) - 10\\mathbf M = 39\\mathbf M - 70\\mathbf I$.</p>`,
+        tip:'Every matrix satisfies its own characteristic equation.' }
+    ], // end examples
   });
 })();

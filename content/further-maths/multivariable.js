@@ -54,6 +54,13 @@
       { term:'Contour', def:'A curve $f(x, y) = k$ joining points on the surface at the same height $k$.' },
       { term:'Section', def:'The curve where the surface meets a vertical plane, e.g. $z = f(a, y)$ for the plane $x = a$.' },
     ],
-    defsHint:'From the spec.'
+    defsHint:'From the spec.',
+    examples:[
+{ title:'Stationary point on a surface', marks:7, source:'In the style of OCR MEI Further Maths Y435 (2023 Q1)',
+        q:`<p>A surface is $z = x^2 + xy + y^2 - 3x$. Find the coordinates of its stationary point and the equation of the tangent plane at $(1, 1, 0)$.</p>`,
+        a:`<p>$\\dfrac{\\partial z}{\\partial x} = 2x + y - 3$, $\\dfrac{\\partial z}{\\partial y} = x + 2y$. Both zero: $x = -2y$, $-4y + y = 3 \\Rightarrow y = -1$, $x = 2$. $z = 4 - 2 + 1 - 6 = -3$. Stationary point $(2, -1, -3)$.</p>
+        <p>At $(1, 1)$: $z_x = 0$, $z_y = 3$. Tangent plane: $z - 0 = 0(x - 1) + 3(y - 1)$, i.e. $z = 3y - 3$.</p>`,
+        tip:'Check the point lies on the surface first: $1 + 1 + 1 - 3 = 0$ ✓.' }
+    ], // end examples
   });
 })();

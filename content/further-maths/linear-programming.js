@@ -69,6 +69,21 @@
       { term:'Feasible region', def:'The set of points satisfying all the constraints.' },
       { term:'Basic / non-basic variables', def:'In a tableau, basic variables have a column with a single 1 and 0s elsewhere and take the RHS values; non-basic variables are set to zero.' },
     ],
-    defsHint:'From the spec’s notes.'
+    defsHint:'From the spec’s notes.',
+    examples:[
+{ title:'Graphical LP', marks:5, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>Maximise $P = 2x + 3y$ subject to $x + y \\le 4$, $x + 3y \\le 6$, $x, y \\ge 0$.</p>`,
+        a:`<p>Vertices of the feasible region: $(0, 0)$, $(4, 0)$, $(0, 2)$ and the intersection of $x + y = 4$ with $x + 3y = 6$: $2y = 2 \\Rightarrow (3, 1)$.</p>
+        <p>$P$: 0, 8, 6, 9. Maximum $P = 9$ at $(3, 1)$.</p>`,
+        tip:'Test every vertex, or slide an objective line $2x + 3y = c$ across the region.' },
+      { title:'Simplex tableau', marks:6, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>Set up the initial simplex tableau for the same problem and carry out one iteration, choosing the pivot from the $y$ column.</p>`,
+        a:`<p>Slacks $s_1, s_2$: $x + y + s_1 = 4$, $x + 3y + s_2 = 6$, $P - 2x - 3y = 0$.</p>
+        <div class="tablewrap"><table class="t"><tr><th>P</th><th>x</th><th>y</th><th>s₁</th><th>s₂</th><th>RHS</th></tr>
+        <tr><td>1</td><td>−2</td><td>−3</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr><tr><td>0</td><td>1</td><td>3</td><td>0</td><td>1</td><td>6</td></tr></table></div>
+        <p>Ratios: $4/1 = 4$, $6/3 = 2$ → pivot on the 3 (row 3). New row 3 $= \\tfrac13$ old: $(0, \\tfrac13, 1, 0, \\tfrac13, 2)$. Row 2 $-$ new row 3: $(0, \\tfrac23, 0, 1, -\\tfrac13, 2)$. Row 1 $+ 3\\times$new row 3: $(1, -1, 0, 0, 1, 6)$.</p>
+        <p>Now $P = 6$ at $(0, 2)$. The $-1$ in the $x$ column shows $P$ can still increase — a second iteration reaches $P = 9$.</p>`,
+        tip:'Pivot row = smallest non-negative ratio. Stop when the objective row has no negative entries.' }
+    ], // end examples
   });
 })();

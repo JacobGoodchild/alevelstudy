@@ -57,6 +57,18 @@
         <div class="mini"><h3>First fit decreasing</h3><p>Sort largest first (a sort itself costs comparisons), then first fit. Usually better, still not guaranteed optimal.</p></div>
         <div class="mini"><h3>Full bins</h3><p>Look for combinations that fill bins exactly, then pack the rest. Good by hand; hard to make systematic.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Order of an algorithm', marks:3, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>An algorithm of quadratic order takes 2 seconds for a problem of size 1000. Estimate the time for size 5000, and explain why this is only an estimate.</p>`,
+        a:`<p>Time $\\propto n^2$: $2\\times\\left(\\dfrac{5000}{1000}\\right)^2 = 2\\times25 = 50$ seconds.</p>
+        <p>Order describes how the time grows for large $n$; lower-order terms and overheads are ignored, so the real time may differ.</p>`,
+        tip:'Scale factor of $n$, raised to the order’s power.' },
+      { title:'Bin packing', marks:4, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>Items of size 4, 8, 1, 4, 2, 1, 6, 3 are packed into bins of capacity 10. (a) Use first-fit decreasing. (b) Find a lower bound for the number of bins and say whether the packing is optimal.</p>`,
+        a:`<p><b>(a)</b> Sorted: 8, 6, 4, 4, 3, 2, 1, 1. Bin 1: 8, 2. Bin 2: 6, 4. Bin 3: 4, 3, 1, 1. Three bins.</p>
+        <p><b>(b)</b> Total $= 29$, so at least $\\lceil 29/10 \\rceil = 3$ bins. FFD used 3, so it’s optimal.</p>`,
+        tip:'First-fit decreasing is a heuristic: it’s quick but not guaranteed to be optimal in general.' }
+    ], // end examples
   });
 })();

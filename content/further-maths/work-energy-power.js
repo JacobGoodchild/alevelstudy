@@ -48,6 +48,19 @@
       { term:'Dissipative force', def:'A force (such as friction or air resistance) whose work turns mechanical energy into other forms (heat, sound) that can’t be recovered.' },
       { term:'Power', def:'The rate at which a force does work. Power = (force) × (component of velocity in the direction of the force).', unit:'W' },
     ],
-    defsHint:'From the spec’s notes.'
+    defsHint:'From the spec’s notes.',
+    examples:[
+{ title:'Car at full power', marks:6, source:'In the style of OCR MEI Further Maths Y431 Mechanics Major (2023 Q1)',
+        q:`<p>A car of mass 1200 kg has a maximum power of 30 kW. Resistance to motion is a constant 600 N on a level road. (a) Find the acceleration at 15 m s⁻¹ when working at full power. [3] (b) Find the car’s maximum speed. [2] (c) Suggest one way to improve the model. [1]</p>`,
+        a:`<p><b>(a)</b> Driving force $D = \\dfrac{P}{v} = \\dfrac{30\\,000}{15} = 2000\\text{ N}$. $2000 - 600 = 1200a \\Rightarrow a = 1.17\\text{ m s}^{-2}$.</p>
+        <p><b>(b)</b> At max speed $a = 0$, so $D = 600$: $v = \\dfrac{30\\,000}{600} = 50\\text{ m s}^{-1}$.</p>
+        <p><b>(c)</b> Let resistance increase with speed (e.g. proportional to $v^2$).</p>`,
+        tip:'$P = Fv$ links power to the driving force — the key step in nearly every power question.' },
+      { title:'Work–energy with friction', marks:5, source:'In the style of OCR MEI Further Maths Y431',
+        q:`<p>A 4 kg box is projected at 6 m s⁻¹ up a rough slope at $20^\\circ$ to the horizontal ($\\mu = 0.25$). Use the work–energy principle to find how far up the slope it travels. Take $g = 9.8$.</p>`,
+        a:`<p>Friction $= 0.25\\times4g\\cos20^\\circ = 9.21\\text{ N}$. Over distance $d$: KE lost = GPE gained + work against friction.</p>
+        <p>$\\tfrac12(4)(36) = 4g\\,d\\sin20^\\circ + 9.21d \\Rightarrow 72 = (13.41 + 9.21)d \\Rightarrow d = 3.18\\text{ m}$.</p>`,
+        tip:'Write the energy equation in words first, then substitute. Friction work = friction × distance.' }
+    ], // end examples
   });
 })();

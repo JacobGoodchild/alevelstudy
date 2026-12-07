@@ -56,6 +56,18 @@
       { term:'Homogeneous', def:'A linear recurrence with no extra $f(n)$ term (every term involves $u$).' },
       { term:'General / particular solution', def:'General: contains arbitrary constants. Particular: the constants fixed by initial conditions, e.g. $u_n = 5\\times2^{n-1}$ for $u_{n+1} = 2u_n$, $u_1 = 5$.' },
     ],
-    defsHint:'Language from the spec.'
+    defsHint:'Language from the spec.',
+    examples:[
+{ title:'First-order recurrence', marks:5, source:'In the style of OCR MEI Further Maths Y435 (2023 Q2)',
+        q:`<p>Solve $t_{n+1} = 3t_n - 4$ with $t_0 = 5$, and describe the long-term behaviour.</p>`,
+        a:`<p>Complementary function: $A\\cdot3^n$. Particular solution: constant $t = 3t - 4 \\Rightarrow t = 2$.</p>
+        <p>$t_n = A\\cdot3^n + 2$; $t_0 = 5 \\Rightarrow A = 3$. So $t_n = 3^{n+1} + 2$. It grows without limit (diverges).</p>`,
+        tip:'The fixed point (2) is unstable here because $|3| > 1$.' },
+      { title:'Second-order recurrence', marks:5, source:'In the style of OCR MEI Further Maths Y435',
+        q:`<p>Solve $u_{n+2} = u_{n+1} + 6u_n$, with $u_0 = 1$, $u_1 = 8$.</p>`,
+        a:`<p>Auxiliary: $r^2 - r - 6 = 0 \\Rightarrow r = 3, -2$. $u_n = A\\cdot3^n + B(-2)^n$.</p>
+        <p>$A + B = 1$, $3A - 2B = 8 \\Rightarrow A = 2$, $B = -1$. $u_n = 2\\cdot3^n - (-2)^n$.</p>`,
+        tip:'Check: $u_2 = 8 + 6 = 14$, and $2(9) - 4 = 14$ ✓.' }
+    ], // end examples
   });
 })();

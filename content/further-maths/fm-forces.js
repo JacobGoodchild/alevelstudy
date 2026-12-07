@@ -51,6 +51,19 @@
       { term:'Couple', def:'A pair of equal and opposite parallel forces whose lines of action are not the same. It has a turning effect but no resultant force; its moment is the same about every point.' },
       { term:'Equilibrium (rigid body)', def:'The resultant of all the applied forces is zero and the sum of their moments about any axis is zero.' },
     ],
-    defsHint:'Wording based on the spec’s notes.'
+    defsHint:'Wording based on the spec’s notes.',
+    examples:[
+{ title:'Slide or topple?', marks:5, source:'In the style of OCR MEI Further Maths Y431',
+        q:`<p>A uniform block 0.4 m wide and 1.0 m tall stands on a rough plank ($\\mu = 0.6$). The plank is slowly tilted. Determine whether the block slides or topples first.</p>`,
+        a:`<p><b>Slides</b> when $\\tan\\theta > \\mu = 0.6$, i.e. $\\theta > 31.0^\\circ$.</p>
+        <p><b>Topples</b> when the weight acts outside the lower edge: $\\tan\\theta > \\dfrac{\\text{half width}}{\\text{half height}} = \\dfrac{0.2}{0.5} = 0.4$, i.e. $\\theta > 21.8^\\circ$.</p>
+        <p>$21.8^\\circ < 31.0^\\circ$, so it <b>topples</b> first.</p>`,
+        tip:'Toppling: the line of action of the weight passes through the pivot edge.' },
+      { title:'Resultant force', marks:4, source:'In the style of OCR MEI Further Maths Y431 (2023 Q3)',
+        q:`<p>Forces $(3\\mathbf i + 4\\mathbf j)$ N, $(-5\\mathbf i + 2\\mathbf j)$ N and $\\mathbf F$ act on a particle in equilibrium. Find the magnitude of $\\mathbf F$ and its direction relative to $\\mathbf i$.</p>`,
+        a:`<p>$\\mathbf F = -(3 - 5)\\mathbf i - (4 + 2)\\mathbf j = 2\\mathbf i - 6\\mathbf j$.</p>
+        <p>$|\\mathbf F| = \\sqrt{40} = 6.32\\text{ N}$, at $\\arctan3 = 71.6^\\circ$ below the $\\mathbf i$ direction.</p>`,
+        tip:'Equilibrium: the vector sum is zero.' }
+    ], // end examples
   });
 })();

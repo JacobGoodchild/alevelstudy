@@ -52,6 +52,20 @@
         <div class="mini"><h3>Walls and floors</h3><p>The impulse is perpendicular to the surface; the object moves perpendicular to it.</p></div>
         <div class="mini"><h3>Short collision time</h3><p>A finite external force (like friction) acting for a very short time gives negligible impulse, so momentum is still conserved.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Collision with restitution', marks:7, source:'In the style of OCR MEI Further Maths Y431 (2023 Q2)',
+        q:`<p>Sphere A (2 kg) moving at 6 m s⁻¹ hits stationary sphere B (3 kg) directly. The coefficient of restitution is 0.5. Find (a) the velocities after impact, (b) the impulse on B, (c) the kinetic energy lost.</p>`,
+        a:`<p><b>(a)</b> Momentum: $2(6) = 2v_A + 3v_B$. Restitution: $v_B - v_A = 0.5(6 - 0) = 3$.</p>
+        <p>Substitute $v_B = v_A + 3$: $12 = 5v_A + 9 \\Rightarrow v_A = 0.6$, $v_B = 3.6\\text{ m s}^{-1}$ (both forwards).</p>
+        <p><b>(b)</b> Impulse on B $= 3(3.6 - 0) = 10.8\\text{ N s}$ in A’s original direction.</p>
+        <p><b>(c)</b> Before: $\\tfrac12(2)(36) = 36\\text{ J}$. After: $\\tfrac12(2)(0.36) + \\tfrac12(3)(12.96) = 19.8\\text{ J}$. Lost: $16.2\\text{ J}$.</p>`,
+        tip:'Newton’s experimental law: speed of separation = $e$ × speed of approach. Draw before/after diagrams with all velocities in the same positive direction.' },
+      { title:'Oblique impact with a wall', marks:5, source:'In the style of OCR MEI Further Maths Y431',
+        q:`<p>A ball hits a smooth wall at 10 m s⁻¹ at $30^\\circ$ to the wall, with $e = 0.6$. Find its speed and direction after impact.</p>`,
+        a:`<p>Parallel to wall (smooth, unchanged): $10\\cos30^\\circ = 8.66$. Perpendicular: $10\\sin30^\\circ = 5$, becomes $0.6\\times5 = 3$.</p>
+        <p>Speed $= \\sqrt{8.66^2 + 3^2} = 9.17\\text{ m s}^{-1}$, at $\\arctan\\dfrac{3}{8.66} = 19.1^\\circ$ to the wall.</p>`,
+        tip:'Smooth wall → no impulse parallel to it, so that component is unchanged.' }
+    ], // end examples
   });
 })();

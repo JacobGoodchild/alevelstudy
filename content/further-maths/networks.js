@@ -61,6 +61,20 @@
       { term:'Cut', def:'A partition of the vertices into two sets, one containing S and the other T (or equivalently the set of arcs joining them).' },
       { term:'Critical activity', def:'An activity with zero total float: any delay to it delays the whole project.' },
     ],
-    defsHint:'Language you need to use correctly.'
+    defsHint:'Language you need to use correctly.',
+    examples:[
+{ title:'Shortest path and minimum spanning tree', marks:8, source:'In the style of OCR MEI Further Maths Y433 Modelling with Algorithms',
+        q:`<p>A network has arcs: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. (a) Use Dijkstra’s algorithm to find the shortest route from A to F. [4] (b) Use Kruskal’s algorithm to find a minimum spanning tree and its weight. [4]</p>`,
+        a:`<p><b>(a)</b> Permanent labels in order: A 0, C 2, B 3 (via C), D 8 (via B), E 10 (via D), F 13 (via E; via D would be 14).</p>
+        <p>Shortest route A–C–B–D–E–F, length 13.</p>
+        <p><b>(b)</b> Arcs in order: BC 1 ✓, AC 2 ✓, DE 2 ✓, EF 3 ✓, AB 4 ✗ (cycle), BD 5 ✓ — 5 arcs for 6 vertices, done. Weight $= 1 + 2 + 2 + 3 + 5 = 13$.</p>`,
+        tip:'Show working values and the order of labelling, not just the answer. A spanning tree on $n$ vertices has $n - 1$ arcs.' },
+      { title:'Critical path analysis', marks:6, source:'In the style of OCR MEI Further Maths Y433',
+        q:`<p>Activities (duration in days, prerequisites): A 3 (—), B 4 (—), C 2 (A), D 5 (A, B), E 3 (C, D). Find the early and late start times, the critical path and the minimum completion time, and the float of A and C.</p>`,
+        a:`<p>Early starts: A 0, B 0, C 3, D 4, E 9. Project takes $9 + 3 = 12$ days.</p>
+        <p>Late starts (backwards from 12): E 9, D 4, C 7, B 0, A $\\min(7, 4) - 3 = 1$.</p>
+        <p>Critical activities (zero float): B, D, E. Critical path B–D–E, 12 days. Float: A $= 1$ day, C $= 4$ days.</p>`,
+        tip:'Forward pass: take the maximum. Backward pass: take the minimum.' }
+    ], // end examples
   });
 })();

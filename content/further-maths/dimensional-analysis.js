@@ -58,6 +58,19 @@
         <div class="mini"><h3>Density</h3><p>$1000$ kg m⁻³ $= \\dfrac{1000 \\times 1000\\ \\text{g}}{(100\\ \\text{cm})^3} = 1$ g cm⁻³.</p></div>
         <div class="mini"><h3>Speed</h3><p>$72$ km h⁻¹ $= \\dfrac{72000}{3600}$ m s⁻¹ $= 20$ m s⁻¹.</p></div>
       </div>` }
-    ]
+    ],
+    examples:[
+{ title:'Period of a pendulum', marks:4, source:'In the style of OCR MEI Further Maths Y431 (2023 Q4)',
+        q:`<p>It is suggested that the period $T$ of a pendulum is $T = km^\\alpha l^\\beta g^\\gamma$, where $k$ is dimensionless. Use dimensional analysis to find $\\alpha, \\beta, \\gamma$.</p>`,
+        a:`<p>$[T] = \\text{T}$; $[m] = \\text{M}$; $[l] = \\text{L}$; $[g] = \\text{LT}^{-2}$.</p>
+        <p>$\\text{T} = \\text{M}^\\alpha\\text{L}^{\\beta+\\gamma}\\text{T}^{-2\\gamma}$. M: $\\alpha = 0$. T: $-2\\gamma = 1 \\Rightarrow \\gamma = -\\tfrac12$. L: $\\beta + \\gamma = 0 \\Rightarrow \\beta = \\tfrac12$.</p>
+        <p>$T = k\\sqrt{l/g}$: the mass doesn’t matter.</p>`,
+        tip:'Dimensional analysis can’t find $k$ (here $2\\pi$) — that needs theory or experiment.' },
+      { title:'Speed of a wave on a string', marks:4, source:'In the style of OCR MEI Further Maths Y431',
+        q:`<p>The speed $v$ of waves on a string may depend on the tension $F$ and the mass per unit length $\\mu$. Find the form of the relationship.</p>`,
+        a:`<p>$v = kF^a\\mu^b$. $[F] = \\text{MLT}^{-2}$, $[\\mu] = \\text{ML}^{-1}$, $[v] = \\text{LT}^{-1}$.</p>
+        <p>M: $a + b = 0$. T: $-2a = -1 \\Rightarrow a = \\tfrac12$, $b = -\\tfrac12$. Check L: $a - b = 1$ ✓. So $v = k\\sqrt{F/\\mu}$.</p>`,
+        tip:'Use the third equation as a check — if it fails, the proposed variables are wrong.' }
+    ], // end examples
   });
 })();

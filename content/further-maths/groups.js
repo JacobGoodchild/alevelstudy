@@ -57,6 +57,14 @@
       { term:'Proper / non-trivial subgroup', def:'Proper: any subgroup of $G$ other than $G$ itself. Non-trivial: any subgroup other than $\\{e\\}$.' },
       { term:'Isomorphism', def:'A one-to-one correspondence between two groups that preserves the operation: if $a \\mapsto a\'$ and $b \\mapsto b\'$ then $a\\circ b \\mapsto a\'\\ast b\'$.' },
     ],
-    defsHint:'Spec language.'
+    defsHint:'Spec language.',
+    examples:[
+{ title:'Is it a group?', marks:6, source:'In the style of OCR MEI Further Maths Y435 (2023 groups question)',
+        q:`<p>$G = \\{1, 3, 5, 7\\}$ under multiplication modulo 8. (a) Show that $G$ is a group. [4] (b) Is $G$ cyclic? List its subgroups of order 2. [2]</p>`,
+        a:`<p><b>(a)</b> Table: $3\\times3 = 9 \\equiv 1$, $5\\times5 = 25 \\equiv 1$, $7\\times7 = 49 \\equiv 1$, $3\\times5 = 15 \\equiv 7$, $3\\times7 = 21 \\equiv 5$, $5\\times7 = 35 \\equiv 3$.</p>
+        <p><b>Closed</b>: every product is in $G$. <b>Identity</b>: 1. <b>Inverses</b>: every element is its own inverse. <b>Associative</b>: multiplication mod $n$ is associative. So $G$ is a group.</p>
+        <p><b>(b)</b> Every non-identity element has order 2, so none generates $G$ (order 4): <b>not cyclic</b> (it is isomorphic to the Klein four-group). Subgroups of order 2: $\\{1,3\\}, \\{1,5\\}, \\{1,7\\}$.</p>`,
+        tip:'State all four axioms explicitly. Lagrange: subgroup orders divide the group order.' }
+    ], // end examples
   });
 })();
