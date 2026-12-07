@@ -1,6 +1,14 @@
-/* Topics with finished pages (subject/topic). Add a key here when a page is written. */
+/* Topics with finished pages (subject/topic). Regenerated from the files in content/. */
 window.ATLAS_VERSION = '1';
 window.ATLAS_READY = [
+  'physics/basic-physics',
+  'physics/kinematics',
+  'physics/dynamics',
+  'physics/energy-concepts',
+  'physics/circular-motion',
+  'physics/vibrations',
+  'physics/kinetic-theory',
+  'physics/thermal-physics',
   'physics/conduction',
   'physics/resistance',
   'physics/dc-circuits',

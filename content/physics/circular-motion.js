@@ -1,0 +1,56 @@
+/* Physics · Component 1 · 1.5 Circular motion */
+(function(){
+  Atlas.register('physics/circular-motion', {
+    intro:'Moving in a circle at steady speed is still <b>accelerating</b>, because the direction keeps changing. The acceleration points to the <b>centre</b>, so there must be a resultant force towards the centre — the centripetal force. It isn’t a new kind of force: it’s whatever force (tension, gravity, friction) is doing the job.',
+    big:{ cols:3, rowGap:40,
+      nodes:[
+        { id:'ang', col:1, row:1, cls:'soft', t:'Angles in radians', x:'arc length ÷ radius' },
+        { id:'w', col:2, row:1, cls:'soft', t:'Angular velocity $\\omega$', x:'angle per second · $\\omega = 2\\pi/T = 2\\pi f$' },
+        { id:'v', col:3, row:1, cls:'soft', t:'Speed $v = \\omega r$', x:'along the circle (tangent)' },
+        { id:'a', col:2, row:2, cls:'core', t:'Centripetal acceleration', x:'$a = v^2/r = \\omega^2r$, towards the centre' },
+        { id:'F', col:2, row:3, cls:'core', t:'Centripetal force', x:'$F = mv^2/r$ — the <b>resultant</b> force, towards the centre' },
+        { id:'src', col:3, row:3, t:'Provided by…', x:'tension, gravity, friction, normal force…' },
+        { id:'shm', col:1, row:3, cls:'dashed', t:'Links to SHM and orbits', x:'same $\\omega$; gravity as centripetal force' },
+      ],
+      links:[
+        { from:'ang', to:'w', label:'per second' }, { from:'w', to:'v', label:'$\\times r$' },
+        { from:'v', to:'a', label:'direction changes' }, { from:'a', to:'F', label:'$\\times m$', strong:true }, { from:'F', to:'src', label:'' },
+        { from:'w', to:'shm', label:'', dash:true, bend:-30 },
+      ]
+    },
+    formulas:{ cols:3,
+      groups:[
+        { id:'g1', col:1, row:1, title:'How fast it turns', items:[
+          { id:'w', tex:'\\omega=\\frac{\\theta}{t}', label:'rad s⁻¹', src:'booklet' },
+          { id:'wT', tex:'\\omega=\\frac{2\\pi}{T}=2\\pi f', label:'one circuit = $2\\pi$ rad', src:'derived' },
+          { id:'v', tex:'v=\\omega r', label:'', src:'booklet' } ]},
+        { id:'g2', col:2, row:1, title:'Acceleration (towards centre)', items:[
+          { id:'a1', tex:'a=\\frac{v^2}{r}', label:'', src:'booklet' },
+          { id:'a2', tex:'a=\\omega^2r', label:'', src:'booklet' } ]},
+        { id:'g3', col:3, row:1, title:'Force needed (towards centre)', items:[
+          { id:'F1', tex:'F=\\frac{mv^2}{r}', label:'', src:'booklet' },
+          { id:'F2', tex:'F=m\\omega^2r', label:'', src:'booklet' } ]},
+      ],
+      links:[
+        { from:'v', to:'a1', label:'' }, { from:'a1', to:'F1', label:'$\\times m$', strong:true }, { from:'a2', to:'F2', label:'$\\times m$', strong:true },
+      ]
+    },
+    graphs:[
+      { title:'Velocity and acceleration in circular motion',
+        plot:{ w:300, h:280, x:[-2.3,2.3], y:[-2.1,2.3], noAxes:true,
+          params:[{ fx:t=>1.5*Math.cos(t), fy:t=>1.5*Math.sin(t), t:[0,2*Math.PI], color:'soft', dash:true, width:1.3 }],
+          segs:[ {x1:1.5*Math.cos(0.8),y1:1.5*Math.sin(0.8),x2:1.5*Math.cos(0.8)-1.1*Math.sin(0.8),y2:1.5*Math.sin(0.8)+1.1*Math.cos(0.8),arrow:true,color:'neg',width:2},
+                 {x1:1.5*Math.cos(0.8),y1:1.5*Math.sin(0.8),x2:0.55*Math.cos(0.8),y2:0.55*Math.sin(0.8),arrow:true,color:'pos',width:2},
+                 {x1:0,y1:0,x2:1.5*Math.cos(0.8),y2:1.5*Math.sin(0.8),color:'soft',width:1} ],
+          points:[{x:0,y:0,r:2.5,color:'ink'},{x:1.5*Math.cos(0.8),y:1.5*Math.sin(0.8),r:5,color:'ink'}],
+          labels:[{x:0.15,y:2.0,html:'$v$ (tangent)',cls:'small'},{x:0.55,y:0.15,html:'$a$, $F$ to centre',cls:'small'},{x:0.75,y:-0.15,html:'$r$',cls:'small'}] },
+        cap:'Velocity is along the tangent; acceleration and resultant force point to the centre, at right angles to the velocity — so the speed doesn’t change, only the direction.' },
+    ],
+    defs:[
+      { term:'Period, $T$ (circular motion)', ref:'1.5 (a)', def:'Time taken for one complete circuit.' },
+      { term:'Frequency, $f$', ref:'1.5 (a)', def:'The number of circuits or cycles per second.' },
+      { term:'Radian', ref:'1.5 (b)', def:'A unit of angle equal to about 57.3°: the angle subtended at the centre of a circle by an arc equal in length to the radius.', unit:'rad' },
+      { term:'Angular velocity, $\\omega$', ref:'1.5 (d)', def:'For an object describing a circle at uniform speed, the angle swept out by the radius in time $\\Delta t$ divided by $\\Delta t$: $\\omega = \\dfrac{\\Delta\\theta}{\\Delta t}$.', unit:'rad s⁻¹' },
+    ]
+  });
+})();
