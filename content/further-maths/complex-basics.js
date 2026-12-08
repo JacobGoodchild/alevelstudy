@@ -137,7 +137,15 @@
         <p>Quadratic factor: sum of roots $= 2$, product $= 1 + 4 = 5$, so $z^2 - 2z + 5$.</p>
         <p>$z^3 - 4z^2 + 9z - 10 = (z^2 - 2z + 5)(z - 2)$ (compare constant terms: $5 \\times (-2) = -10$ ✓).</p>
         <p>Roots: $1 + 2\\text{i}$, $1 - 2\\text{i}$, $2$.</p>`,
-        tip:'Say why the conjugate is a root: "the polynomial has real coefficients". That reason is usually worth a mark.' }
+        tip:'Say why the conjugate is a root: "the polynomial has real coefficients". That reason is usually worth a mark.' },
+{ title:'Square roots of a complex number', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p><b>In this question you must show detailed reasoning.</b> Find the two square roots of $5 + 12\\text{i}$, in the form $a + b\\text{i}$ where $a$ and $b$ are real.</p>`,
+        a:`<p>Let $(a + b\\text{i})^2 = 5 + 12\\text{i}$. Then $a^2 - b^2 + 2ab\\,\\text{i} = 5 + 12\\text{i}$.</p>
+        <p>Compare real and imaginary parts: $a^2 - b^2 = 5$ and $2ab = 12$, so $b = \\dfrac6a$.</p>
+        <p>Substitute: $a^2 - \\dfrac{36}{a^2} = 5 \\Rightarrow a^4 - 5a^2 - 36 = 0 \\Rightarrow (a^2 - 9)(a^2 + 4) = 0$.</p>
+        <p>$a$ is real, so $a^2 = 9$ and $a = \\pm3$, giving $b = \\pm2$ (same sign as $a$).</p>
+        <p>The square roots are $3 + 2\\text{i}$ and $-3 - 2\\text{i}$.</p>`,
+        tip:'Reject $a^2 = -4$ and say why: $a$ must be real. The two roots are always negatives of each other.' }
     ], // end examples
   });
 })();

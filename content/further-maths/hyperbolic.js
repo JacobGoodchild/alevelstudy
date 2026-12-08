@@ -77,7 +77,13 @@
         a:`<p>From the formula booklet, $\\displaystyle\\int \\frac{1}{\\sqrt{x^2 + a^2}}\\,dx = \\text{arsinh}\\frac{x}{a} + c$, with $a = 3$.</p>
         <p>$\\left[\\text{arsinh}\\dfrac x3\\right]_0^4 = \\text{arsinh}\\dfrac43 - 0$.</p>
         <p>$\\text{arsinh}\\,x = \\ln\\left(x + \\sqrt{x^2 + 1}\\right)$, so $\\text{arsinh}\\dfrac43 = \\ln\\left(\\dfrac43 + \\sqrt{\\dfrac{16}9 + 1}\\right) = \\ln\\left(\\dfrac43 + \\dfrac53\\right) = \\ln 3$.</p>`,
-        tip:'"Show that" questions need every step written out: the arsinh form, the limits, and the log conversion.' }
+        tip:'"Show that" questions need every step written out: the arsinh form, the limits, and the log conversion.' },
+{ title:'Proving a hyperbolic identity', marks:3, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Using the definitions in terms of exponentials, prove that $\\cosh^2 x - \\sinh^2 x \\equiv 1$.</p>`,
+        a:`<p>$\\cosh^2 x = \\tfrac14(\\text{e}^x + \\text{e}^{-x})^2 = \\tfrac14(\\text{e}^{2x} + 2 + \\text{e}^{-2x})$.</p>
+        <p>$\\sinh^2 x = \\tfrac14(\\text{e}^x - \\text{e}^{-x})^2 = \\tfrac14(\\text{e}^{2x} - 2 + \\text{e}^{-2x})$.</p>
+        <p>Subtract: $\\cosh^2 x - \\sinh^2 x = \\tfrac14(2 - (-2)) = \\tfrac14 \\times 4 = 1$, as required.</p>`,
+        tip:'The middle term is $2\\text{e}^x\\text{e}^{-x} = 2$, because the powers add to zero.' }
     ], // end examples
   });
 })();

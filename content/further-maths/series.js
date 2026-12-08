@@ -68,7 +68,13 @@
         a:`<p><b>(a)</b> $\\text{e}^x\\sin x = \\left(1 + x + \\tfrac{x^2}{2} + \\dots\\right)\\left(x - \\tfrac{x^3}{6} + \\dots\\right)$</p>
         <p>$= x + x^2 + \\tfrac{x^3}{2} - \\tfrac{x^3}{6} + \\dots = x + x^2 + \\tfrac13x^3 + \\dots$</p>
         <p><b>(b)</b> $\\dfrac{\\text{e}^x\\sin x - x}{x^2} = \\dfrac{x^2 + \\tfrac13x^3 + \\dots}{x^2} = 1 + \\tfrac13x + \\dots \\to 1$.</p>`,
-        tip:'Only keep the terms you need: any product that gives a power above $x^3$ can be dropped straight away.' }
+        tip:'Only keep the terms you need: any product that gives a power above $x^3$ can be dropped straight away.' },
+{ title:'A sum that does not start at 1', marks:3, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Use the standard result for $\\displaystyle\\sum_{r=1}^{n} r^2$ to find $\\displaystyle\\sum_{r=11}^{20} r^2$.</p>`,
+        a:`<p>Take the sum up to 20 and remove the sum up to 10 (not 11, since $r = 11$ must stay in).</p>
+        <p>$\\displaystyle\\sum_{r=1}^{20} r^2 = \\tfrac16(20)(21)(41) = 2870$ and $\\displaystyle\\sum_{r=1}^{10} r^2 = \\tfrac16(10)(11)(21) = 385$.</p>
+        <p>$\\displaystyle\\sum_{r=11}^{20} r^2 = 2870 - 385 = 2485$.</p>`,
+        tip:'The classic slip is subtracting the sum to 11, which throws away the $11^2$ term.' }
     ], // end examples
   });
 })();

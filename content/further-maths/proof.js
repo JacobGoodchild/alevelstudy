@@ -64,7 +64,14 @@
         <p><b>Then for</b> $n = k + 1$: $\\displaystyle\\sum_{r=1}^{k+1} r(r + 1) = \\tfrac13k(k + 1)(k + 2) + (k + 1)(k + 2)$</p>
         <p>$= \\tfrac13(k + 1)(k + 2)(k + 3)$, which is the formula with $n = k + 1$.</p>
         <p><b>Conclusion</b>: true for $n = 1$, and if true for $n = k$ it is true for $n = k + 1$, so by induction it is true for all positive integers $n$.</p>`,
-        tip:'Take out the common factor $(k + 1)(k + 2)$ rather than expanding everything. Write the full conclusion sentence: it carries a mark.' }
+        tip:'Take out the common factor $(k + 1)(k + 2)$ rather than expanding everything. Write the full conclusion sentence: it carries a mark.' },
+{ title:'Induction: a recurrence relation', marks:5, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>A sequence has $u_1 = 2$ and $u_{n+1} = 3u_n - 2$. Prove by induction that $u_n = 3^{n-1} + 1$ for all positive integers $n$.</p>`,
+        a:`<p><b>Base case:</b> $n = 1$: $3^0 + 1 = 2 = u_1$, so the result is true for $n = 1$.</p>
+        <p><b>Assume</b> it is true for $n = k$: $u_k = 3^{k-1} + 1$.</p>
+        <p><b>Then</b> $u_{k+1} = 3u_k - 2 = 3(3^{k-1} + 1) - 2 = 3^k + 3 - 2 = 3^k + 1 = 3^{(k+1)-1} + 1$, which is the result for $n = k + 1$.</p>
+        <p><b>Conclusion:</b> it is true for $n = 1$, and if it is true for $n = k$ then it is true for $n = k + 1$. So by induction it is true for all positive integers $n$.</p>`,
+        tip:'The conclusion sentence earns a mark of its own. Write it out in full every time.' }
     ], // end examples
   });
 })();
