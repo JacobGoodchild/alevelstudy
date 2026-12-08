@@ -124,7 +124,7 @@
       <h1>${s.name}</h1>
       <p class="lede">${s.blurb}</p>
       ${(()=>{ const total = allTopics(s).reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
-        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><a class="btn" href="#/${s.id}/memorise">${s.id==='cs'?'Rules to memorise':'Formulas to memorise'}</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
+        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><a class="btn" href="#/${s.id}/memorise">${s.id==='cs'?'Rules to memorise':'Formulas to memorise'}</a><a class="btn" href="#/${s.id}/command-words">Command words</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
       <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content ${allTopics(s).every(t=>isReady(s,t))?'':'<span class="badge soon">soon</span> page not written yet'}</div>
       ${s.groups.map(g=>`
         <section class="paper">
@@ -388,6 +388,22 @@
     });
   }
 
+  // ---------- command words ----------
+  function commandWords(s){
+    const cw = (window.ATLAS_COMMAND_WORDS||{})[s.id];
+    document.body.dataset.subject = s.id;
+    setCrumbs([{t:s.name, href:'#/'+s.id}, {t:'Command words'}]);
+    document.title = 'Command words · '+s.name+' · A-level Atlas';
+    if (!cw){ app.innerHTML = '<p class="note">No command words for this subject yet.</p>'; return; }
+    app.innerHTML = `<div class="kicker">${s.code}</div><h1>Command words</h1>
+      <p class="lede">The first word of a question tells you what the examiner wants, and how much to write. Get it wrong and a right answer can still drop marks.</p>
+      <p class="note">${cw.source}</p>
+      <div class="cw">${cw.words.map(x=>`<div class="cw-row"><div class="cw-w">${x.w}</div>
+        <div class="cw-m"><span class="cw-lab">Official meaning</span>${x.means}</div>
+        <div class="cw-d"><span class="cw-lab">What to actually do</span>${x.doit}</div></div>`).join('')}</div>`;
+    Atlas.math(app);
+  }
+
   // ---------- router ----------
   function route(){
     const parts = location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
@@ -398,6 +414,7 @@
     if (!s) return home();
     if (parts.length===1) return subject(s);
     if (parts[1]==='memorise') return memorise(s);
+    if (parts[1]==='command-words') return commandWords(s);
     const t = allTopics(s).find(x=>x.id===parts[1]);
     if (!t) return subject(s);
     topic(s,t,parts[2]);

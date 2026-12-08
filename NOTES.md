@@ -61,3 +61,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - physics/practical-skills — definitions not in the Eduqas glossary.
 - physics/energy-environment — two slips in the Eduqas glossary noted in `defsHint`.
 - (cleared) cs/assembly-io — instruction table now checked against AQA 7517/2 June 2023.
+
+## Command words
+- `content/command-words.js` holds `window.ATLAS_COMMAND_WORDS` (maths, cs, physics; further-maths reuses maths). Page at `#/<subject>/command-words`.
+- Sources: Maths = OCR MEI H640 spec section 2d; CS = AQA 7516/7517 command words page; Physics = Ofqual common meanings as listed by AQA Physics (Eduqas publishes no list of its own, so the page says so).
