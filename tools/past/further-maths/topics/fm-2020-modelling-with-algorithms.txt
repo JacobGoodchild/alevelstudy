@@ -1,4 +1,4 @@
-1|algorithms|Quick sort into descending order, and counting comparisons
+1|algorithms|Quick sort into descending order, then first fit decreasing bin packing of the same masses
 2|networks|Table of road distances between villages: minimum spanning tree
 3|networks linear-programming|Pipe network: flows, cuts and maximum flow
 4|linear-programming networks|LP formulation for the minimum completion time of a project

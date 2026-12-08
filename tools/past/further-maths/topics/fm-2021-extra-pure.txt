@@ -3,4 +3,4 @@
 3|fm-eigen|3×3 matrix: characteristic equation, eigenvalues and eigenvectors, diagonalise
 4|recurrence|Second-order recurrence with a linear right-hand side: general and particular solution
 5|multivariable|Tangent planes to a surface meeting the x–y plane at a given angle
-6|recurrence series|A series bounded using a geometric series; irrationality argument
+6|series proof|Prove that e is irrational: bound a series using a geometric series, then argue by contradiction

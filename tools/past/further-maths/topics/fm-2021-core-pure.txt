@@ -8,7 +8,7 @@
 8|algebra-roots|Quartic with roots α, −α, β and 1/β: find the roots and coefficients
 9|matrices|Image of the unit square under a matrix: area and the transformation
 10|complex-demoivre|Cube roots of unity; solve z³ = 1 + √3 i
-11|vectors-3d|Scalar and vector products with a parameter: angles and perpendicular vectors
+11|vectors-3d|Scalar and vector products with a parameter, then the angle between two planes and the shortest distance between two lines
 12|complex-basics proof|Rhombus on an Argand diagram: prove a result about arguments
 13|differential-equations|Second-order differential equation with an exponential right-hand side
 14|polar|Polar curve r = a(cos θ + 2 sin θ): furthest point and the area

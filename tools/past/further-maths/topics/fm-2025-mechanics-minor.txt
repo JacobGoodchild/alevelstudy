@@ -2,5 +2,5 @@
 2|dimensional-analysis|Dimensions of force and energy; two definitions of surface tension agree
 3|fm-forces|Crate on a smooth slope held by a rope over a pulley
 4|fm-forces work-energy-power|Block on a rough slope: limiting friction, then sliding
-5|centre-of-mass|Cuboid frame made of rods: centre of mass in three dimensions
+5|centre-of-mass|Cuboid frame of light rods with particles at the corners: centre of mass in three dimensions
 6|momentum-impulse|Two skaters on ice: momentum as vectors in i and j

@@ -3,5 +3,5 @@
 3|networks|Activity network: independent float and the critical path
 4|algorithms|Quick sort: number of comparisons as a measure of efficiency (order of the algorithm)
 5|linear-programming|LP problem that the simplex method cannot be used on directly: rewrite it
-6|networks|Dijkstra’s algorithm on a weighted graph
+6|networks linear-programming|Dijkstra’s algorithm on a weighted graph, then an LP formulation of the same shortest path problem
 7|linear-programming|Model cars of three sizes: formulate an LP for maximum profit

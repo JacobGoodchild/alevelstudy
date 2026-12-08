@@ -1,6 +1,6 @@
 1|centre-of-mass|Rectangular prism and triangular prism joined: centre of mass
 2|dimensional-analysis|Speed of sound formula: find the powers by dimensional analysis
-3|fm-forces|Resultant of two vector forces with a constant c
+3|fm-forces work-energy-power|Magnitude of a resultant vector force; a car slowing under a resistance of that size: possible values of c, then power
 4|work-energy-power fm-forces|Block pulled up a rough 30° slope: work done against friction and power
 5|fm-forces centre-of-mass|Rod resting on rough ground with a mass at one end: equilibrium and friction
 6|momentum-impulse|Curling stones on ice: collisions and coefficient of restitution

@@ -475,7 +475,7 @@
 6,
 18,
 "centre-of-mass",
-"Cuboid frame made of rods: centre of mass in three dimensions"
+"Cuboid frame of light rods with particles at the corners: centre of mass in three dimensions"
 ],
 [
 "fm-2025-mechanics-minor",
@@ -888,8 +888,8 @@
 4,
 6,
 20,
-"groups proof",
-"Prove an impossibility using prime powers"
+"proof",
+"Prove that log₂3 is irrational using a fact about powers of different primes"
 ],
 [
 "fm-2023-core-pure",
@@ -1015,7 +1015,7 @@
 6,
 24,
 "matrices vectors-3d",
-"Three planes with a parameter k: use a determinant to classify them"
+"Three planes with a parameter k: show with a determinant they always meet at a point, then find that point by matrices"
 ],
 [
 "fm-2023-core-pure",
@@ -1437,8 +1437,8 @@
 11,
 8,
 13,
-"networks",
-"Dijkstra’s algorithm on a weighted graph"
+"networks linear-programming",
+"Dijkstra’s algorithm on a weighted graph, then an LP formulation of the same shortest path problem"
 ],
 [
 "fm-2022-modelling-with-algorithms",
@@ -1591,7 +1591,7 @@
 4,
 16,
 "vectors-3d",
-"Scalar and vector products with a parameter: angles and perpendicular vectors"
+"Scalar and vector products with a parameter, then the angle between two planes and the shortest distance between two lines"
 ],
 [
 "fm-2021-core-pure",
@@ -1708,7 +1708,7 @@
 2,
 4,
 "algorithms",
-"Bin packing: first fit and first fit decreasing"
+"Bin packing: first fit, a full bin strategy and first fit decreasing"
 ],
 [
 "fm-2021-modelling-with-algorithms",
@@ -1797,8 +1797,8 @@
 8,
 3,
 12,
-"recurrence series",
-"A series bounded using a geometric series; irrationality argument"
+"series proof",
+"Prove that e is irrational: bound a series using a geometric series, then argue by contradiction"
 ],
 [
 "fm-2020-core-pure",
@@ -1968,8 +1968,8 @@
 9,
 3,
 7,
-"fm-forces",
-"Resultant of two vector forces with a constant c"
+"fm-forces work-energy-power",
+"Magnitude of a resultant vector force; a car slowing under a resistance of that size: possible values of c, then power"
 ],
 [
 "fm-2020-mechanics-minor",
@@ -2005,7 +2005,7 @@
 2,
 7,
 "algorithms",
-"Quick sort into descending order, and counting comparisons"
+"Quick sort into descending order, then first fit decreasing bin packing of the same masses"
 ],
 [
 "fm-2020-modelling-with-algorithms",
@@ -2131,7 +2131,7 @@
 2,
 7,
 "calculus",
-"Area under y = sec(x/2) (detailed reasoning)"
+"Volume of revolution: y = sec(x/2) rotated about the x-axis (detailed reasoning)"
 ],
 [
 "fm-2019-core-pure",
@@ -2221,7 +2221,7 @@
 5,
 14,
 "matrices vectors-3d",
-"Three planes that do not meet at a point: find the constants"
+"Three planes: when they don’t meet at one point (and form a sheaf), and their point of intersection otherwise"
 ],
 [
 "fm-2019-core-pure",

@@ -11,7 +11,7 @@
 11|differential-equations hyperbolic|First-order differential equation with cosh and sinh, using an integrating factor
 12|complex-demoivre|Express sin⁵θ in terms of multiple angles using de Moivre
 13|complex-basics|Loci: a disc and a half-plane on an Argand diagram, and a unique point
-14|matrices vectors-3d|Three planes with a parameter k: use a determinant to classify them
+14|matrices vectors-3d|Three planes with a parameter k: show with a determinant they always meet at a point, then find that point by matrices
 15|calculus|Integral giving an inverse sine after completing the square (detailed reasoning)
 16|vectors-3d|Point equidistant from a plane and a line: find an unknown
 17|differential-equations|Competing species of mammal: coupled differential equations

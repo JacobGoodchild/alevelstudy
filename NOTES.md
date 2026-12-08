@@ -85,4 +85,4 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 ### Past-paper description check (8 Dec 2026)
 - Physics: all 77 descriptions checked part by part against the papers and rewritten to mention every part (many only described part (a)). Topic tags widened where a later part covers another topic.
 - Spot-checks: 12 Further Maths (1 wrong: 2020 CP Q9, fixed), 12 Maths (1 wording slip, fixed), 2 CS (topic tags widened).
-- To do: the same full part-by-part check for Maths (363) and Further Maths (236). `tools/past/fixdesc.py <topics file>` replaces lines by question number from stdin, keeping any marks override.
+- Further Maths: all 236 checked against the papers (12 descriptions corrected). To do: the same full check for Maths (363). `tools/past/fixdesc.py <topics file>` replaces lines by question number from stdin, keeping any marks override.
