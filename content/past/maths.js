@@ -1063,7 +1063,7 @@
 11,
 23,
 "coordinate-geometry",
-"Comprehension: check a second formula for the intersection of tangents"
+"Comprehension: check a formula for where two normals meet"
 ],
 [
 "mei-2024-3",
@@ -1171,7 +1171,7 @@
 6,
 16,
 "models-kinematics",
-"A boy chasing a bus: variable acceleration and when he catches it"
+"A boy chasing a bus: velocity–time graphs with constant acceleration, the biggest gap, and when he catches it"
 ],
 [
 "mei-2023-1",
@@ -1747,7 +1747,7 @@
 7,
 13,
 "coordinate-geometry",
-"Parametric equations of a circle: Cartesian form and a related tangent or point"
+"Parametric equations of a circle: Cartesian form, then the tangent at a given point"
 ],
 [
 "mei-2022-2",
@@ -1872,8 +1872,8 @@
 16,
 7,
 15,
-"functions differentiation",
-"A cubic and its inverse: intersections, tangents and areas"
+"functions coordinate-geometry",
+"The cubic x³ − 8 and its inverse: axis crossings, a perpendicular bisector, and the circle through four points"
 ],
 [
 "mei-2022-3",

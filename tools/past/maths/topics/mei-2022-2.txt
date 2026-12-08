@@ -7,7 +7,7 @@
 7|sampling-data|Histogram of tomato masses: frequency density
 8|sampling-data|Grouped cycling distances: averages and why an estimate is limited
 9|sampling-data|Summary statistics for assessment marks: mean, standard deviation and outliers
-10|coordinate-geometry|Parametric equations of a circle: Cartesian form and a related tangent or point
+10|coordinate-geometry|Parametric equations of a circle: Cartesian form, then the tangent at a given point
 11|binomial probability|Biased 12-sided die: probability distribution and repeated rolls
 12|normal hypothesis-testing|Bags of flour: hypothesis test for a Normal mean
 13|hypothesis-testing binomial|Babies born without wisdom teeth: one-tailed binomial test

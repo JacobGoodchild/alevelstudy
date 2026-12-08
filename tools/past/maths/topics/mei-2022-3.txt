@@ -5,7 +5,7 @@
 5|differentiation|Implicit differentiation, then points where the tangent is horizontal or vertical (detailed reasoning)
 6|integration exp-log|Cooling drink: write and solve a differential equation (Newton’s law of cooling)
 7|sequences-series graphs|Binomial expansion of √(1 − x³) and checking it against the graph
-8|functions differentiation|A cubic and its inverse: intersections, tangents and areas
+8|functions coordinate-geometry|The cubic x³ − 8 and its inverse: axis crossings, a perpendicular bisector, and the circle through four points
 9|differentiation|Comprehension: show two curves have the same gradient at the origin
 10|differentiation numerical-methods|Comprehension: a stationary point near x = 3 (detailed reasoning)
 11|trigonometry|Comprehension: compare two approximations for the sine of 45°

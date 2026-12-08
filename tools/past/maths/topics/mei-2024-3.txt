@@ -11,7 +11,7 @@
 11|differentiation trigonometry|x sin x + cos x and its gradient function: stationary points and features
 12|coordinate-geometry differentiation|Parametric curve with trig: gradient and points where the tangent is special (detailed reasoning)
 13|coordinate-geometry|Comprehension: check a formula for where two tangents meet
-14|coordinate-geometry|Comprehension: check a second formula for the intersection of tangents
+14|coordinate-geometry|Comprehension: check a formula for where two normals meet
 15|differentiation coordinate-geometry|Comprehension: tangent to a quadratic at a general point
 16|algebra|Comprehension: show two algebraic expressions are equivalent
 17|differentiation coordinate-geometry|Comprehension: equation of the normal to y = x² at a general point

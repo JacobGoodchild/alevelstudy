@@ -5,7 +5,7 @@
 5|differentiation|Stationary points of a curve with a 1/x² term, and their nature (detailed reasoning)
 6|trigonometry|Use compound-angle formulae to get tan x, then solve
 7|coordinate-geometry algebra|A line meeting a quadratic curve: exact distance between the two points
-8|models-kinematics|A boy chasing a bus: variable acceleration and when he catches it
+8|models-kinematics|A boy chasing a bus: velocity–time graphs with constant acceleration, the biggest gap, and when he catches it
 9|exp-log differentiation|Gradient involving eˣ and e⁻ˣ: a disguised quadratic in eˣ
 10|trigonometry graphs|Graph of 1.5 + sin²x: rewrite using cos 2x and describe the transformation
 11|exp-log|Height of a sunflower modelled with a ln t model: find constants and use it
