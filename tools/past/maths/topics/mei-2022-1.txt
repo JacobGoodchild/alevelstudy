@@ -1,0 +1,14 @@
+1|models-kinematics|Displacement–time graph made of straight lines: velocities and distance
+2|algebra|Partial fractions with two linear factors
+3|trigonometry graphs|Sketch y = arctan x, then find where two trig curves meet (detailed reasoning)
+4|sequences-series|Binomial expansion of a fraction for small x
+5|forces-newton|Sphere on a string held by a horizontal force: resolve to find the force and tension
+6|moments|Shelf hung by two strings with bricks on it: tensions by taking moments
+7|projectiles|Ball thrown from 5 m up: trajectory, time and landing point
+8|models-kinematics coordinate-geometry|Parametric motion in the x–y plane: velocity, direction and when it passes a point
+9|models-kinematics vectors|Velocity vector with t² and t: integrate for position, find a constant
+10|trigonometry|Triangle of hinged rods and elastic: cosine rule and the area as θ changes
+11|integration|Show a definite integral is inversely proportional to k
+12|proof|Proof by contradiction that 3 is the only prime one less than a square
+13|forces-newton|Toy train with engine and coach: tension in the coupling and the motion
+14|exp-log integration|Cooling object in iced water: an exponential model and what it predicts

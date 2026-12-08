@@ -1,0 +1,246 @@
+{
+ "subject": "maths",
+ "board": "OCR",
+ "note": "Questions from OCR’s published A Level Mathematics B (MEI) H640 papers. Links open the official PDFs on ocr.org.uk. Paper 3 questions in its comprehension section use the article (insert), linked next to each paper.",
+ "papers": {
+  "mei-2025-1": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/752335-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752472-mark-scheme-pure-mathematics-and-mechanics.pdf",
+   "er": "https://www.ocr.org.uk/Images/751974-examiners-report-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2025-2": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/752337-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752473-mark-scheme-pure-mathematics-and-statistics.pdf",
+   "er": "https://www.ocr.org.uk/Images/751973-examiners-report-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2025-3": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/752339-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752474-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "er": "https://www.ocr.org.uk/Images/751972-examiners-report-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/752341-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2024-1": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/726660-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726798-mark-scheme-pure-mathematics-and-mechanics.pdf",
+   "er": "https://www.ocr.org.uk/Images/726295-examiners-report-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2024-2": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/726662-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726799-mark-scheme-pure-mathematics-and-statistics.pdf",
+   "er": "https://www.ocr.org.uk/Images/726294-examiners-report-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2024-3": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/726664-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726800-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "er": "https://www.ocr.org.uk/Images/726293-examiners-report-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/726666-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2023-1": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/703872-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/704011-mark-scheme-pure-mathematics-and-mechanics.pdf",
+   "er": "https://www.ocr.org.uk/Images/703508-examiners-report-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2023-2": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/703874-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/704012-mark-scheme-pure-mathematics-and-statistics.pdf",
+   "er": "https://www.ocr.org.uk/Images/703507-examiners-report-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2023-3": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/703876-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/704013-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "er": "https://www.ocr.org.uk/Images/703506-examiners-report-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/703878-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2022-1": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/676851-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/677008-mark-scheme-pure-mathematics-and-mechanics.pdf",
+   "er": "https://www.ocr.org.uk/Images/687928-examiners-report-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2022-2": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/676853-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/677009-mark-scheme-pure-mathematics-and-statistics.pdf",
+   "er": "https://www.ocr.org.uk/Images/687927-examiners-report-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2022-3": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/676855-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/677010-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "er": "https://www.ocr.org.uk/Images/687926-examiners-report-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/676857-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2021-1": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/667241-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667249-mark-scheme-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2021-2": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/667243-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667250-mark-scheme-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2021-3": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/667245-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667251-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/667247-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2020-1": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/643500-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643508-mark-scheme-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2020-2": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/643502-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643509-mark-scheme-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2020-3": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/643504-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643510-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/643506-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2019-1": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/621203-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621392-mark-scheme-pure-mathematics-and-mechanics.pdf",
+   "er": "https://www.ocr.org.uk/Images/622886-examiners-report-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2019-2": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/621205-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621393-mark-scheme-pure-mathematics-and-statistics.pdf",
+   "er": "https://www.ocr.org.uk/Images/622887-examiners-report-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2019-3": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/621207-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621394-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "er": "https://www.ocr.org.uk/Images/622888-examiners-report-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/621209-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-2018-1": {
+   "series": "June 2018",
+   "sort": "2018-06",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/535673-question-paper-pure-mathematics-and-mechanics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/535683-mark-scheme-pure-mathematics-and-mechanics.pdf"
+  },
+  "mei-2018-2": {
+   "series": "June 2018",
+   "sort": "2018-06",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/535676-question-paper-pure-mathematics-and-statistics.pdf",
+   "ms": "https://www.ocr.org.uk/Images/535684-mark-scheme-pure-mathematics-and-statistics.pdf"
+  },
+  "mei-2018-3": {
+   "series": "June 2018",
+   "sort": "2018-06",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/535678-question-paper-pure-mathematics-and-comprehension.pdf",
+   "ms": "https://www.ocr.org.uk/Images/535687-mark-scheme-pure-mathematics-and-comprehension.pdf",
+   "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/535680-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+1|graphs|Inverse proportion curve: find its equation from the graph
+2|functions|Composite of a square root and a quadratic: domain and range
+3|sequences-series proof|Limit of a sequence, and prove it is increasing
+4|trigonometry|Exact solutions of 2cos²x = 3 sin x in radians (detailed reasoning)
+5|differentiation|Implicit differentiation, then points where the tangent is horizontal or vertical (detailed reasoning)
+6|integration exp-log|Cooling drink: write and solve a differential equation (Newton’s law of cooling)
+7|sequences-series graphs|Binomial expansion of √(1 − x³) and checking it against the graph
+8|functions differentiation|A cubic and its inverse: intersections, tangents and areas
+9|differentiation|Comprehension: show two curves have the same gradient at the origin
+10|differentiation numerical-methods|Comprehension: a stationary point near x = 3 (detailed reasoning)
+11|trigonometry|Comprehension: compare two approximations for the sine of 45°
+12|trigonometry|Comprehension: turn a sine approximation into a cosine approximation

@@ -1,0 +1,16 @@
+1|integration|Show a definite integral has an exact value (detailed reasoning)
+2|coordinate-geometry|Show a line through two points never meets another line (parallel)
+3|sequences-series|Binomial expansion of (1 − ax)⁻³ with equal coefficients: find a
+4|moments|Beam resting on two supports: can a person stand at the end without it tipping?
+5|forces-newton models-kinematics|Car accelerating from rest: Newton’s second law, then suvat
+6|trigonometry proof|Prove a trig identity, then use it to solve an equation exactly
+7|models-kinematics|Velocity as a quadratic in t: is the speed increasing or decreasing?
+8|sequences-series|Arithmetic series: show a term is negative and find the largest sum
+9|projectiles|Cannonball fired at 100 m/s: greatest height and range
+10|trigonometry|Write 7 cos x − 2 sin x as R cos(x + α), then use it
+11|forces-newton vectors|Particle acted on by its weight and two vector forces: acceleration
+12|coordinate-geometry|Parametric curve: distances from a point to a line (a parabola property)
+13|forces-newton|Box held by a rope and a horizontal string: force diagram and tensions
+14|trigonometry numerical-methods|Segment that is 5% of a circle’s area: form an equation in x and solve it numerically
+15|integration models-kinematics|Object falling through a thick fluid: solve dv/dt = 9.8 − kv
+16|forces-newton models-kinematics|Particle sliding down a slope: compare two models of its motion

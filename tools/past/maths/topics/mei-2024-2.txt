@@ -1,0 +1,16 @@
+1|coordinate-geometry algebra|Exact distance between two points, as a surd
+2|graphs exp-log|Stretch of y = eˣ: write down the new equation
+3|sampling-data|Histogram of household electricity spending: estimate and interpret
+4|trigonometry|Sketch y = sin 2θ in radians and solve an equation on it
+5|probability|Studying maths and chemistry: probabilities of combined and conditional events
+6|binomial|Discrete probability distribution: find the constant, then probabilities of repeated trials
+7|sequences-series|A sequence from a recurrence relation: terms and whether it diverges
+8|differentiation algebra|Range of m for which a cubic has no stationary points (discriminant of the derivative)
+9|sampling-data|Choosing a sampling method for a survey of how pupils travel to school
+10|sequences-series|Binomial expansion of a fractional power, and when it is valid
+11|sampling-data hypothesis-testing|Gas and electricity costs: interpret a scatter diagram and correlation
+12|hypothesis-testing binomial|Has the proportion of vegetarians changed? A two-tailed binomial test
+13|differentiation|Turning points of an implicitly defined curve
+14|sampling-data|Large data set (medical data): reading and interpreting a box plot
+15|normal hypothesis-testing|Volumes in bottles of fizzy drink: Normal model and a hypothesis test for the mean
+16|integration|Separate variables and use partial fractions to solve a differential equation (detailed reasoning)

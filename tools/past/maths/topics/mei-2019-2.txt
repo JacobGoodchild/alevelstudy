@@ -1,0 +1,15 @@
+1|binomial|Discrete distribution with an unknown k: find k and a probability
+2|differentiation integration|Chain rule, then use it to integrate the reverse
+3|sampling-data|Grouped data on time spent answering e-mails: estimates and averages
+4|numerical-methods integration|Trapezium rule estimate, and whether it is an over- or under-estimate
+5|sampling-data|Website visits: reading a frequency chart
+6|integration|Integrate ln x / x⁵ by parts
+7|trigonometry|Sector area given: express the angle in terms of r, then the perimeter
+8|probability|A quiz team’s chance of winning depends on last week: tree diagram
+9|functions|Composite function gf: domain, range and inverse
+10|normal|Flight times: Normal model, find the mean and standard deviation, and use them
+11|differentiation numerical-methods|Stationary point of x² − 4x + x ln x: rearrange and iterate
+12|hypothesis-testing binomial|Black jaguars: binomial probabilities and a hypothesis test
+13|exp-log|Spread of flu: fit an exponential model and judge it
+14|sampling-data|Large data set (crude death rates): interpreting a diagram
+15|normal|Normal distribution from a calculator screenshot: find μ and σ (detailed reasoning)

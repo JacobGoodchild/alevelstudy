@@ -1,0 +1,18 @@
+1|sequences-series|Sum to infinity of a geometric series with a negative ratio
+2|coordinate-geometry|Radius and centre of a circle by completing the square
+3|algebra|Index laws: find the smallest positive integers in a power equation (detailed reasoning)
+4|binomial|Biased eight-sided dice: probability distribution and repeated rolls
+5|vectors|Exact length of a vector between two position vectors
+6|coordinate-geometry trigonometry|Parametric equations of a circle to Cartesian form
+7|sequences-series|Use a known coefficient in a binomial expansion to find k
+8|sampling-data|Sampling plants in a garden centre: is the method random, and how to improve it
+9|sampling-data|Large data set (median incomes in London): interpreting a table
+10|integration|Exact value of a definite integral using integration by parts
+11|integration|Gradient proportional to √x: form and solve a differential equation (detailed reasoning)
+12|functions|Why a rule is not a function; composite functions and domains
+13|normal hypothesis-testing|Mean mass of apples: a hypothesis test for a Normal mean
+14|sampling-data hypothesis-testing|Large data set: income and GCSE results, correlation and interpretation
+15|differentiation coordinate-geometry|Implicit differentiation with ln y, then the normal at a point (detailed reasoning)
+16|binomial probability|Young adults who smoke: binomial probabilities for small samples
+17|trigonometry|Solve an equation with sin, sec and cos (detailed reasoning)
+18|normal sampling-data|Household water use: Normal model, checking it fits the data

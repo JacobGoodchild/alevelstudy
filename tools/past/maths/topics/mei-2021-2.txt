@@ -1,0 +1,16 @@
+1|graphs|Stretch a quadratic parallel to the x-axis and write the new equation
+2|trigonometry|Convert between degrees and radians
+3|algebra|Show the intersection of two sets of x on a number line
+4|graphs|Sketch a modulus graph
+5|binomial|People carrying a gene: binomial probabilities
+6|vectors|Magnitude and direction of a combination of vectors
+7|coordinate-geometry|Parametric equations of a circle: Cartesian form, centre and radius
+8|normal|A linear transformation of a Normal variable: new mean and variance
+9|probability|Colours and sexes of a litter of puppies: two-way table probabilities
+10|sampling-data|Birdwatching counts: sampling method and summary statistics
+11|normal hypothesis-testing|Heights of women: hypothesis test for a Normal mean
+12|sampling-data|Large data set (medical data): spreadsheet excerpt and cleaning data
+13|binomial sampling-data|Faulty decorations per box: does a binomial model fit?
+14|differentiation|Stationary points of x²(x − 2)³ and their nature
+15|sequences-series probability|Sum of a geometric series, then probabilities in a run of table-tennis matches
+16|integration|Integrate using a substitution (detailed reasoning)

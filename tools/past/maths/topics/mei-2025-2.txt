@@ -1,0 +1,17 @@
+1|coordinate-geometry|Centre and radius of a circle from its equation
+2|sequences-series|Coefficient of one term in a binomial expansion
+3|trigonometry|Cosine rule to find an angle in a triangle
+4|algebra|Factor theorem, then factorise a cubic into a given form
+5|proof|Prove the sum of the first n odd numbers is always a square
+6|trigonometry graphs|Graph of cosec 2x: which transformation gives a related curve
+7|probability|Two events (blood type, hair colour): Venn diagram and conditional probability
+8|sampling-data|Exam marks of 120 pupils: reading and interpreting a statistical diagram
+9|vectors|Position vectors: find a vector between points and a point dividing a line in a ratio
+10|sampling-data|Large data set (life expectancy): interpreting the pre-release data
+11|binomial sampling-data|Bruised apples per packet: frequency data and a binomial model
+12|trigonometry|Solve an equation in sec² and tan using an identity (detailed reasoning)
+13|hypothesis-testing binomial|Proportion of married people: a binomial hypothesis test
+14|differentiation|A curve: where it crosses the x-axis, its derivative and an exact stationary point
+15|hypothesis-testing sampling-data|Pulse rate and exercise: scatter diagram and a correlation test
+16|exp-log|Modelling a puffin population with an exponential model (detailed reasoning)
+17|normal hypothesis-testing|Honey jars with a nominal mass: Normal distribution calculations and a test (detailed reasoning)

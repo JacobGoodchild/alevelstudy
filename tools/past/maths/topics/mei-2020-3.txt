@@ -1,0 +1,12 @@
+1|sequences-series|Evaluate a sum written in sigma notation
+2|graphs algebra|Modulus graph: solve an inequality
+3|sequences-series|Phone battery losing 2% per charge: sum to infinity of a geometric series
+4|vectors|Regular octagon: write vectors in terms of i and j
+5|trigonometry graphs|Graph of cosec x: asymptotes, transformations and solving an equation
+6|exp-log differentiation|Online business sales: exponential model and its rate of change
+7|algebra integration|Partial fractions, then solve a logistic-type differential equation for fish numbers
+8|differentiation|Second derivative of a rational function: points of inflection (detailed reasoning)
+9|proof|Comprehension: prove an inequality between powers, and find a counter-example
+10|integration exp-log|Comprehension: show an integral of 1/x gives the stated log (detailed reasoning)
+11|exp-log differentiation|Comprehension: show a function is increasing
+12|differentiation exp-log|Comprehension: stationary point of ln x / x and why it is a maximum

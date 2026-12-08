@@ -1,0 +1,15 @@
+1|functions graphs|Inverse of a linear function and sketching both graphs
+2|graphs algebra|Translation from y = x² to a quadratic, and its turning point
+3|algebra integration|Partial fractions, then integrate to get a log
+4|algebra|Rationalise surd fractions to prove a sum (detailed reasoning)
+5|proof|Find the error in a student’s proof that there is no largest prime
+6|coordinate-geometry|Circle touching the x-axis: equation, and whether a line meets it
+7|exp-log|Log laws: write a product of logs in terms of ln 3 and bound it (detailed reasoning)
+8|differentiation integration|Tangent to y = x³ and the area of a region (detailed reasoning)
+9|differentiation coordinate-geometry|Implicit curve: points where the normal has a given gradient (detailed reasoning)
+10|differentiation exp-log|Show a function with eˣ is increasing for all x
+11|integration|Integrate using the substitution u = 1 + √x
+12|coordinate-geometry|Comprehension: equation of a line in the article’s diagram
+13|integration|Comprehension: cross-sectional area of the toothpaste tube shape
+14|integration|Comprehension: volume as the limit of a sum, written as an integral
+15|integration|Comprehension: check the volume formula against a real toothpaste tube

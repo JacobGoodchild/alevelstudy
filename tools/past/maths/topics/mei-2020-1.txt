@@ -1,0 +1,15 @@
+1|algebra|Simplify an expression using the laws of indices
+2|algebra|Rationalise a surd fraction into the form p + q√2
+3|vectors|Show the exact distance between two 3D position vectors
+4|differentiation|Find a second derivative
+5|models-kinematics|A child running up and down a path: a simple motion model and its graph
+6|moments|Ruler overhanging a table edge: when does it tip?
+7|algebra|Factor theorem and factorising a cubic (detailed reasoning)
+8|integration|Cross-section of a driveway: volume of tarmac from an integral
+9|models-kinematics|Acceleration depending on t: integrate for velocity and displacement
+10|coordinate-geometry differentiation|Parametric curve: gradient, tangent and where it meets an axis (detailed reasoning)
+11|forces-newton|Block on a rough table pulled by a hanging mass over a pulley
+12|differentiation graphs|Differentiate x³ − x from first principles, then sketch the gradient function
+13|projectiles|Projectile fired at 35 m/s: modelling assumptions, range and height
+14|trigonometry|Modelling the height of the tide with a cosine graph
+15|forces-newton vectors|Particle on a smooth slope with i, j along and across the plane

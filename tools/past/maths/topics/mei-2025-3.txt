@@ -1,0 +1,14 @@
+1|sequences-series|Binomial expansion with a non-integer power, and when it is valid
+2|functions|Composite function gf, stating its domain
+3|coordinate-geometry|Straight line 2x + y = 6: intercepts, drawing and related geometry
+4|sequences-series|Sum to infinity of a geometric series from two terms
+5|numerical-methods|Roots of an equation near zero: detailed reasoning, then a numerical method
+6|numerical-methods|Change of sign: explain why a student’s attempt to locate a root fails
+7|exp-log|Modelling a growing insect population
+8|differentiation|Gradient of a chord DE as h shrinks: the idea behind first principles
+9|differentiation|Differentiate x³ + e³ˣ and use it on the curve
+10|vectors|A vector with an integer magnitude: find all possible values of x
+11|proof algebra|Prove every term of a sequence with surds is rational
+12|coordinate-geometry|Comprehension: check claims about the curve in the article
+13|trigonometry|Comprehension: use the tan(A + B) formula to get tan 3θ
+14|trigonometry coordinate-geometry|Comprehension: a triangle showing tan θ, then rearranging the curve’s equation

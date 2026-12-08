@@ -1,0 +1,15 @@
+1|algebra graphs|Complete the square: turning point and the transformation from y = x²
+2|trigonometry|Solve sin 2x = 0.3 in degrees
+3|coordinate-geometry algebra|Intersections of lines in terms of k
+4|differentiation|Gradient of a chord as an estimate for the gradient of the curve
+5|exp-log differentiation|Sketch derivatives of eˣ; model a wolf population with an exponential
+6|sequences-series algebra|Method of differences with surds: show a sum equals 1 (detailed reasoning)
+7|integration|Integration by parts: x cos 2x
+8|graphs algebra|Integer points on a curve through a given point
+9|graphs algebra|Square-root curve and a line: intersections and inequality (detailed reasoning)
+10|algebra integration|Partial fractions, then solve a separable differential equation
+11|trigonometry|Triangle with an angle of 45°: sine and cosine rules (detailed reasoning)
+12|trigonometry|Comprehension: show an angle equals an arctan value
+13|trigonometry graphs|Comprehension: arctan identity from a triangle and the graph of arctan x
+14|trigonometry|Comprehension: arctan addition formula results
+15|trigonometry proof|Comprehension: prove arctan 1 + arctan 2 + arctan 3 = π

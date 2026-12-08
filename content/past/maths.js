@@ -35,6 +35,214 @@
 "ms": "https://www.ocr.org.uk/Images/752474-mark-scheme-pure-mathematics-and-comprehension.pdf",
 "er": "https://www.ocr.org.uk/Images/751972-examiners-report-pure-mathematics-and-comprehension.pdf",
 "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/752341-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2024-1": {
+"series": "June 2024",
+"sort": "2024-06",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/726660-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/726798-mark-scheme-pure-mathematics-and-mechanics.pdf",
+"er": "https://www.ocr.org.uk/Images/726295-examiners-report-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2024-2": {
+"series": "June 2024",
+"sort": "2024-06",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/726662-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/726799-mark-scheme-pure-mathematics-and-statistics.pdf",
+"er": "https://www.ocr.org.uk/Images/726294-examiners-report-pure-mathematics-and-statistics.pdf"
+},
+"mei-2024-3": {
+"series": "June 2024",
+"sort": "2024-06",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/726664-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/726800-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"er": "https://www.ocr.org.uk/Images/726293-examiners-report-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/726666-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2023-1": {
+"series": "June 2023",
+"sort": "2023-06",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/703872-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/704011-mark-scheme-pure-mathematics-and-mechanics.pdf",
+"er": "https://www.ocr.org.uk/Images/703508-examiners-report-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2023-2": {
+"series": "June 2023",
+"sort": "2023-06",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/703874-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/704012-mark-scheme-pure-mathematics-and-statistics.pdf",
+"er": "https://www.ocr.org.uk/Images/703507-examiners-report-pure-mathematics-and-statistics.pdf"
+},
+"mei-2023-3": {
+"series": "June 2023",
+"sort": "2023-06",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/703876-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/704013-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"er": "https://www.ocr.org.uk/Images/703506-examiners-report-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/703878-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2022-1": {
+"series": "June 2022",
+"sort": "2022-06",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/676851-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/677008-mark-scheme-pure-mathematics-and-mechanics.pdf",
+"er": "https://www.ocr.org.uk/Images/687928-examiners-report-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2022-2": {
+"series": "June 2022",
+"sort": "2022-06",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/676853-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/677009-mark-scheme-pure-mathematics-and-statistics.pdf",
+"er": "https://www.ocr.org.uk/Images/687927-examiners-report-pure-mathematics-and-statistics.pdf"
+},
+"mei-2022-3": {
+"series": "June 2022",
+"sort": "2022-06",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/676855-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/677010-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"er": "https://www.ocr.org.uk/Images/687926-examiners-report-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/676857-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2021-1": {
+"series": "October 2021",
+"sort": "2021-10",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/667241-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/667249-mark-scheme-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2021-2": {
+"series": "October 2021",
+"sort": "2021-10",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/667243-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/667250-mark-scheme-pure-mathematics-and-statistics.pdf"
+},
+"mei-2021-3": {
+"series": "October 2021",
+"sort": "2021-10",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/667245-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/667251-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/667247-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2020-1": {
+"series": "October 2020",
+"sort": "2020-10",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/643500-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/643508-mark-scheme-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2020-2": {
+"series": "October 2020",
+"sort": "2020-10",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/643502-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/643509-mark-scheme-pure-mathematics-and-statistics.pdf"
+},
+"mei-2020-3": {
+"series": "October 2020",
+"sort": "2020-10",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/643504-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/643510-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/643506-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2019-1": {
+"series": "June 2019",
+"sort": "2019-06",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/621203-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/621392-mark-scheme-pure-mathematics-and-mechanics.pdf",
+"er": "https://www.ocr.org.uk/Images/622886-examiners-report-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2019-2": {
+"series": "June 2019",
+"sort": "2019-06",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/621205-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/621393-mark-scheme-pure-mathematics-and-statistics.pdf",
+"er": "https://www.ocr.org.uk/Images/622887-examiners-report-pure-mathematics-and-statistics.pdf"
+},
+"mei-2019-3": {
+"series": "June 2019",
+"sort": "2019-06",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/621207-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/621394-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"er": "https://www.ocr.org.uk/Images/622888-examiners-report-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/621209-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-2018-1": {
+"series": "June 2018",
+"sort": "2018-06",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/535673-question-paper-pure-mathematics-and-mechanics.pdf",
+"ms": "https://www.ocr.org.uk/Images/535683-mark-scheme-pure-mathematics-and-mechanics.pdf"
+},
+"mei-2018-2": {
+"series": "June 2018",
+"sort": "2018-06",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/535676-question-paper-pure-mathematics-and-statistics.pdf",
+"ms": "https://www.ocr.org.uk/Images/535684-mark-scheme-pure-mathematics-and-statistics.pdf"
+},
+"mei-2018-3": {
+"series": "June 2018",
+"sort": "2018-06",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/535678-question-paper-pure-mathematics-and-comprehension.pdf",
+"ms": "https://www.ocr.org.uk/Images/535687-mark-scheme-pure-mathematics-and-comprehension.pdf",
+"extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/535680-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
 }
 },
 "q": [
@@ -442,6 +650,2868 @@
 29,
 "trigonometry coordinate-geometry",
 "Comprehension: a triangle showing tan θ, then rearranging the curve’s equation"
+],
+[
+"mei-2024-1",
+1,
+2,
+4,
+10,
+"proof",
+"Use a counter-example to disprove an inequality"
+],
+[
+"mei-2024-1",
+2,
+5,
+4,
+11,
+"forces-newton",
+"Car towing a trailer: force diagram and acceleration of the connected system"
+],
+[
+"mei-2024-1",
+3,
+5,
+4,
+12,
+"forces-newton",
+"Particle on a string held by a horizontal force: resolve to find the force and the mass"
+],
+[
+"mei-2024-1",
+4,
+4,
+4,
+13,
+"vectors",
+"Find two constants from a vector equation in i and j"
+],
+[
+"mei-2024-1",
+5,
+5,
+5,
+14,
+"exp-log graphs",
+"Rearrange a log equation to make y the subject, then sketch the graph"
+],
+[
+"mei-2024-1",
+6,
+4,
+5,
+15,
+"differentiation",
+"Differentiate a quadratic from first principles"
+],
+[
+"mei-2024-1",
+7,
+7,
+6,
+16,
+"moments",
+"Five forces on a book: show the resultant is zero, find the total moment, describe the motion"
+],
+[
+"mei-2024-1",
+8,
+6,
+7,
+17,
+"trigonometry integration",
+"Small-angle approximation of a trig curve, then use it to estimate an area (detailed reasoning)"
+],
+[
+"mei-2024-1",
+9,
+7,
+7,
+19,
+"models-kinematics forces-newton",
+"Pebble thrown down onto sand: impact speed, then the resistance of the sand"
+],
+[
+"mei-2024-1",
+10,
+10,
+8,
+20,
+"exp-log",
+"Growth of bacteria: compare a linear model with an exponential model"
+],
+[
+"mei-2024-1",
+11,
+8,
+8,
+21,
+"sequences-series",
+"Geometric sequence with terms in k: find k, then the sum of 20 terms"
+],
+[
+"mei-2024-1",
+12,
+6,
+8,
+22,
+"models-kinematics vectors",
+"Velocity as a vector in t: integrate to find position"
+],
+[
+"mei-2024-1",
+13,
+8,
+9,
+23,
+"differentiation",
+"Find constants from a stationary point, then use the second derivative to classify it"
+],
+[
+"mei-2024-1",
+14,
+7,
+9,
+24,
+"models-kinematics",
+"A runner and a dropped object from a bridge: when and where they meet"
+],
+[
+"mei-2024-1",
+15,
+9,
+9,
+25,
+"coordinate-geometry proof",
+"Circle and a line meeting at A and B: prove triangle ABC is right-angled"
+],
+[
+"mei-2024-1",
+16,
+7,
+10,
+26,
+"forces-newton",
+"Block on rough ground pulled by an angled force: friction and limiting equilibrium"
+],
+[
+"mei-2024-2",
+1,
+2,
+4,
+10,
+"coordinate-geometry algebra",
+"Exact distance between two points, as a surd"
+],
+[
+"mei-2024-2",
+2,
+2,
+4,
+10,
+"graphs exp-log",
+"Stretch of y = eˣ: write down the new equation"
+],
+[
+"mei-2024-2",
+3,
+3,
+4,
+10,
+"sampling-data",
+"Histogram of household electricity spending: estimate and interpret"
+],
+[
+"mei-2024-2",
+4,
+5,
+4,
+11,
+"trigonometry",
+"Sketch y = sin 2θ in radians and solve an equation on it"
+],
+[
+"mei-2024-2",
+5,
+4,
+5,
+12,
+"probability",
+"Studying maths and chemistry: probabilities of combined and conditional events"
+],
+[
+"mei-2024-2",
+6,
+5,
+5,
+12,
+"binomial",
+"Discrete probability distribution: find the constant, then probabilities of repeated trials"
+],
+[
+"mei-2024-2",
+7,
+6,
+6,
+13,
+"sequences-series",
+"A sequence from a recurrence relation: terms and whether it diverges"
+],
+[
+"mei-2024-2",
+8,
+6,
+6,
+14,
+"differentiation algebra",
+"Range of m for which a cubic has no stationary points (discriminant of the derivative)"
+],
+[
+"mei-2024-2",
+9,
+4,
+7,
+15,
+"sampling-data",
+"Choosing a sampling method for a survey of how pupils travel to school"
+],
+[
+"mei-2024-2",
+10,
+5,
+7,
+16,
+"sequences-series",
+"Binomial expansion of a fractional power, and when it is valid"
+],
+[
+"mei-2024-2",
+11,
+5,
+8,
+17,
+"sampling-data hypothesis-testing",
+"Gas and electricity costs: interpret a scatter diagram and correlation"
+],
+[
+"mei-2024-2",
+12,
+7,
+8,
+18,
+"hypothesis-testing binomial",
+"Has the proportion of vegetarians changed? A two-tailed binomial test"
+],
+[
+"mei-2024-2",
+13,
+9,
+9,
+21,
+"differentiation",
+"Turning points of an implicitly defined curve"
+],
+[
+"mei-2024-2",
+14,
+8,
+9,
+23,
+"sampling-data",
+"Large data set (medical data): reading and interpreting a box plot"
+],
+[
+"mei-2024-2",
+15,
+17,
+10,
+24,
+"normal hypothesis-testing",
+"Volumes in bottles of fizzy drink: Normal model and a hypothesis test for the mean"
+],
+[
+"mei-2024-2",
+16,
+12,
+11,
+24,
+"integration",
+"Separate variables and use partial fractions to solve a differential equation (detailed reasoning)"
+],
+[
+"mei-2024-3",
+1,
+2,
+4,
+10,
+"algebra",
+"Solve an inequality with x in a fraction"
+],
+[
+"mei-2024-3",
+2,
+4,
+4,
+10,
+"functions",
+"Inverse of a function and its domain; why another function has no inverse"
+],
+[
+"mei-2024-3",
+3,
+4,
+4,
+11,
+"integration",
+"Area under y = x⁵ compared with a square (detailed reasoning)"
+],
+[
+"mei-2024-3",
+4,
+2,
+4,
+12,
+"algebra",
+"Rationalise and add fractions with surds to get an exact value (detailed reasoning)"
+],
+[
+"mei-2024-3",
+5,
+6,
+5,
+13,
+"integration",
+"Definite integral by substitution to find an unknown limit (detailed reasoning)"
+],
+[
+"mei-2024-3",
+6,
+5,
+5,
+14,
+"trigonometry",
+"Solve an equation in tan x and cot x (detailed reasoning)"
+],
+[
+"mei-2024-3",
+7,
+3,
+5,
+15,
+"trigonometry proof",
+"Prove an identity using double-angle formulae"
+],
+[
+"mei-2024-3",
+8,
+8,
+5,
+16,
+"trigonometry",
+"Write a cos x + b sin x in R sin(x + α) form and use it (detailed reasoning)"
+],
+[
+"mei-2024-3",
+9,
+6,
+6,
+17,
+"numerical-methods",
+"Show a root lies in an interval, then iterate to find it"
+],
+[
+"mei-2024-3",
+10,
+3,
+7,
+18,
+"differentiation graphs",
+"Sketch the gradient function from the graph of a curve"
+],
+[
+"mei-2024-3",
+11,
+8,
+8,
+19,
+"differentiation trigonometry",
+"x sin x + cos x and its gradient function: stationary points and features"
+],
+[
+"mei-2024-3",
+12,
+9,
+10,
+22,
+"coordinate-geometry differentiation",
+"Parametric curve with trig: gradient and points where the tangent is special (detailed reasoning)"
+],
+[
+"mei-2024-3",
+13,
+1,
+11,
+23,
+"coordinate-geometry",
+"Comprehension: check a formula for where two tangents meet"
+],
+[
+"mei-2024-3",
+14,
+1,
+11,
+23,
+"coordinate-geometry",
+"Comprehension: check a second formula for the intersection of tangents"
+],
+[
+"mei-2024-3",
+15,
+6,
+11,
+24,
+"differentiation coordinate-geometry",
+"Comprehension: tangent to a quadratic at a general point"
+],
+[
+"mei-2024-3",
+16,
+2,
+11,
+24,
+"algebra",
+"Comprehension: show two algebraic expressions are equivalent"
+],
+[
+"mei-2024-3",
+17,
+3,
+11,
+24,
+"differentiation coordinate-geometry",
+"Comprehension: equation of the normal to y = x² at a general point"
+],
+[
+"mei-2024-3",
+18,
+2,
+11,
+24,
+"coordinate-geometry",
+"Comprehension: a student’s investigation of where tangents to a quadratic meet"
+],
+[
+"mei-2023-1",
+1,
+2,
+4,
+10,
+"models-kinematics",
+"Ball thrown straight up: the times when it is 3 m above the start"
+],
+[
+"mei-2023-1",
+2,
+4,
+4,
+11,
+"algebra",
+"Partial fractions with a factorised quadratic denominator"
+],
+[
+"mei-2023-1",
+3,
+3,
+4,
+11,
+"integration",
+"Integrate a sum of powers of x, including a root"
+],
+[
+"mei-2023-1",
+4,
+4,
+4,
+12,
+"moments",
+"Uniform ruler held by a hinge: moments to find a force"
+],
+[
+"mei-2023-1",
+5,
+5,
+4,
+13,
+"differentiation",
+"Stationary points of a curve with a 1/x² term, and their nature (detailed reasoning)"
+],
+[
+"mei-2023-1",
+6,
+5,
+5,
+14,
+"trigonometry",
+"Use compound-angle formulae to get tan x, then solve"
+],
+[
+"mei-2023-1",
+7,
+7,
+6,
+14,
+"coordinate-geometry algebra",
+"A line meeting a quadratic curve: exact distance between the two points"
+],
+[
+"mei-2023-1",
+8,
+11,
+6,
+16,
+"models-kinematics",
+"A boy chasing a bus: variable acceleration and when he catches it"
+],
+[
+"mei-2023-1",
+9,
+10,
+6,
+19,
+"exp-log differentiation",
+"Gradient involving eˣ and e⁻ˣ: a disguised quadratic in eˣ"
+],
+[
+"mei-2023-1",
+10,
+6,
+7,
+20,
+"trigonometry graphs",
+"Graph of 1.5 + sin²x: rewrite using cos 2x and describe the transformation"
+],
+[
+"mei-2023-1",
+11,
+10,
+7,
+21,
+"exp-log",
+"Height of a sunflower modelled with a ln t model: find constants and use it"
+],
+[
+"mei-2023-1",
+12,
+7,
+8,
+23,
+"forces-newton vectors",
+"Forces as vectors in i and j on a 2 kg particle: resultant and acceleration"
+],
+[
+"mei-2023-1",
+13,
+12,
+8,
+24,
+"forces-newton",
+"Block on a rough slope held by a rope: friction and limiting equilibrium"
+],
+[
+"mei-2023-1",
+14,
+6,
+9,
+25,
+"exp-log sequences-series",
+"Log laws, then show a sequence of logs is arithmetic and sum it"
+],
+[
+"mei-2023-1",
+15,
+8,
+9,
+26,
+"projectiles",
+"Derive the range formula for a projectile and use it"
+],
+[
+"mei-2023-2",
+1,
+3,
+4,
+10,
+"sequences-series",
+"Sum to infinity of a geometric series with a negative ratio"
+],
+[
+"mei-2023-2",
+2,
+3,
+4,
+10,
+"coordinate-geometry",
+"Radius and centre of a circle by completing the square"
+],
+[
+"mei-2023-2",
+3,
+3,
+4,
+11,
+"algebra",
+"Index laws: find the smallest positive integers in a power equation (detailed reasoning)"
+],
+[
+"mei-2023-2",
+4,
+5,
+4,
+12,
+"binomial",
+"Biased eight-sided dice: probability distribution and repeated rolls"
+],
+[
+"mei-2023-2",
+5,
+3,
+4,
+12,
+"vectors",
+"Exact length of a vector between two position vectors"
+],
+[
+"mei-2023-2",
+6,
+4,
+5,
+13,
+"coordinate-geometry trigonometry",
+"Parametric equations of a circle to Cartesian form"
+],
+[
+"mei-2023-2",
+7,
+4,
+5,
+13,
+"sequences-series",
+"Use a known coefficient in a binomial expansion to find k"
+],
+[
+"mei-2023-2",
+8,
+6,
+6,
+14,
+"sampling-data",
+"Sampling plants in a garden centre: is the method random, and how to improve it"
+],
+[
+"mei-2023-2",
+9,
+5,
+7,
+15,
+"sampling-data",
+"Large data set (median incomes in London): interpreting a table"
+],
+[
+"mei-2023-2",
+10,
+5,
+7,
+16,
+"integration",
+"Exact value of a definite integral using integration by parts"
+],
+[
+"mei-2023-2",
+11,
+6,
+8,
+16,
+"integration",
+"Gradient proportional to √x: form and solve a differential equation (detailed reasoning)"
+],
+[
+"mei-2023-2",
+12,
+4,
+8,
+17,
+"functions",
+"Why a rule is not a function; composite functions and domains"
+],
+[
+"mei-2023-2",
+13,
+9,
+9,
+18,
+"normal hypothesis-testing",
+"Mean mass of apples: a hypothesis test for a Normal mean"
+],
+[
+"mei-2023-2",
+14,
+8,
+10,
+19,
+"sampling-data hypothesis-testing",
+"Large data set: income and GCSE results, correlation and interpretation"
+],
+[
+"mei-2023-2",
+15,
+7,
+12,
+21,
+"differentiation coordinate-geometry",
+"Implicit differentiation with ln y, then the normal at a point (detailed reasoning)"
+],
+[
+"mei-2023-2",
+16,
+8,
+12,
+22,
+"binomial probability",
+"Young adults who smoke: binomial probabilities for small samples"
+],
+[
+"mei-2023-2",
+17,
+6,
+12,
+23,
+"trigonometry",
+"Solve an equation with sin, sec and cos (detailed reasoning)"
+],
+[
+"mei-2023-2",
+18,
+11,
+13,
+25,
+"normal sampling-data",
+"Household water use: Normal model, checking it fits the data"
+],
+[
+"mei-2023-3",
+1,
+3,
+4,
+10,
+"trigonometry",
+"Exact value of cos θ for an obtuse angle from sin θ (detailed reasoning)"
+],
+[
+"mei-2023-3",
+2,
+4,
+4,
+11,
+"graphs algebra",
+"Sketch a modulus graph and solve an inequality with it"
+],
+[
+"mei-2023-3",
+3,
+3,
+4,
+12,
+"algebra",
+"Rationalise surd fractions to find an exact constant (detailed reasoning)"
+],
+[
+"mei-2023-3",
+4,
+4,
+5,
+13,
+"algebra",
+"Factorise a cubic to find where it crosses the x-axis (detailed reasoning)"
+],
+[
+"mei-2023-3",
+5,
+8,
+5,
+14,
+"differentiation integration",
+"Tangent to a cubic, then the area between curve and tangent (detailed reasoning)"
+],
+[
+"mei-2023-3",
+6,
+10,
+6,
+15,
+"coordinate-geometry",
+"Quadrilateral from coordinates: midpoints, gradients and what shape it is"
+],
+[
+"mei-2023-3",
+7,
+6,
+7,
+15,
+"trigonometry differentiation",
+"Wire bent into a sector: maximise the area (radians)"
+],
+[
+"mei-2023-3",
+8,
+7,
+7,
+19,
+"trigonometry",
+"Two intersecting circles: find the possible lengths using the area of a quadrilateral"
+],
+[
+"mei-2023-3",
+9,
+9,
+8,
+20,
+"exp-log",
+"Solar electricity production: fit and use an exponential model"
+],
+[
+"mei-2023-3",
+10,
+6,
+9,
+21,
+"trigonometry proof",
+"Prove an identity for sin⁶θ + cos⁶θ, then use it"
+],
+[
+"mei-2023-3",
+11,
+3,
+10,
+22,
+"sequences-series",
+"Comprehension: sum of squares and Euler’s approximate formula"
+],
+[
+"mei-2023-3",
+12,
+3,
+10,
+23,
+"integration",
+"Comprehension: areas of three triangles used in the article’s argument"
+],
+[
+"mei-2023-3",
+13,
+4,
+10,
+23,
+"sequences-series proof",
+"Comprehension: prove Euler’s formula gives the exact sum of squares"
+],
+[
+"mei-2023-3",
+14,
+3,
+10,
+25,
+"sequences-series algebra",
+"Comprehension: simplify an expression for the harmonic sum"
+],
+[
+"mei-2023-3",
+15,
+2,
+10,
+25,
+"sequences-series",
+"Comprehension: show the error in an approximation is under 1.5%"
+],
+[
+"mei-2022-1",
+1,
+4,
+4,
+7,
+"models-kinematics",
+"Displacement–time graph made of straight lines: velocities and distance"
+],
+[
+"mei-2022-1",
+2,
+3,
+4,
+7,
+"algebra",
+"Partial fractions with two linear factors"
+],
+[
+"mei-2022-1",
+3,
+8,
+4,
+8,
+"trigonometry graphs",
+"Sketch y = arctan x, then find where two trig curves meet (detailed reasoning)"
+],
+[
+"mei-2022-1",
+4,
+4,
+4,
+8,
+"sequences-series",
+"Binomial expansion of a fraction for small x"
+],
+[
+"mei-2022-1",
+5,
+5,
+5,
+11,
+"forces-newton",
+"Sphere on a string held by a horizontal force: resolve to find the force and tension"
+],
+[
+"mei-2022-1",
+6,
+9,
+6,
+12,
+"moments",
+"Shelf hung by two strings with bricks on it: tensions by taking moments"
+],
+[
+"mei-2022-1",
+7,
+6,
+6,
+13,
+"projectiles",
+"Ball thrown from 5 m up: trajectory, time and landing point"
+],
+[
+"mei-2022-1",
+8,
+10,
+7,
+14,
+"models-kinematics coordinate-geometry",
+"Parametric motion in the x–y plane: velocity, direction and when it passes a point"
+],
+[
+"mei-2022-1",
+9,
+8,
+7,
+16,
+"models-kinematics vectors",
+"Velocity vector with t² and t: integrate for position, find a constant"
+],
+[
+"mei-2022-1",
+10,
+8,
+8,
+16,
+"trigonometry",
+"Triangle of hinged rods and elastic: cosine rule and the area as θ changes"
+],
+[
+"mei-2022-1",
+11,
+6,
+8,
+19,
+"integration",
+"Show a definite integral is inversely proportional to k"
+],
+[
+"mei-2022-1",
+12,
+4,
+8,
+20,
+"proof",
+"Proof by contradiction that 3 is the only prime one less than a square"
+],
+[
+"mei-2022-1",
+13,
+12,
+9,
+21,
+"forces-newton",
+"Toy train with engine and coach: tension in the coupling and the motion"
+],
+[
+"mei-2022-1",
+14,
+13,
+10,
+24,
+"exp-log integration",
+"Cooling object in iced water: an exponential model and what it predicts"
+],
+[
+"mei-2022-2",
+1,
+4,
+4,
+7,
+"trigonometry",
+"Write cos θ + √3 sin θ as R cos(θ − α) with exact values"
+],
+[
+"mei-2022-2",
+2,
+2,
+4,
+7,
+"sequences-series",
+"Sum to infinity of a geometric series"
+],
+[
+"mei-2022-2",
+3,
+6,
+4,
+8,
+"exp-log graphs",
+"Sketch an exponential decay curve and solve an equation with logs"
+],
+[
+"mei-2022-2",
+4,
+4,
+4,
+9,
+"probability",
+"Students with jobs and sport: Venn diagram and probabilities"
+],
+[
+"mei-2022-2",
+5,
+3,
+4,
+9,
+"proof",
+"Find a counter-example to a conjecture about primes"
+],
+[
+"mei-2022-2",
+6,
+2,
+4,
+10,
+"normal",
+"Shade a region under a Normal curve that matches a probability statement"
+],
+[
+"mei-2022-2",
+7,
+2,
+5,
+10,
+"sampling-data",
+"Histogram of tomato masses: frequency density"
+],
+[
+"mei-2022-2",
+8,
+3,
+6,
+10,
+"sampling-data",
+"Grouped cycling distances: averages and why an estimate is limited"
+],
+[
+"mei-2022-2",
+9,
+9,
+7,
+11,
+"sampling-data",
+"Summary statistics for assessment marks: mean, standard deviation and outliers"
+],
+[
+"mei-2022-2",
+10,
+7,
+7,
+11,
+"coordinate-geometry",
+"Parametric equations of a circle: Cartesian form and a related tangent or point"
+],
+[
+"mei-2022-2",
+11,
+10,
+8,
+15,
+"binomial probability",
+"Biased 12-sided die: probability distribution and repeated rolls"
+],
+[
+"mei-2022-2",
+12,
+8,
+9,
+16,
+"normal hypothesis-testing",
+"Bags of flour: hypothesis test for a Normal mean"
+],
+[
+"mei-2022-2",
+13,
+8,
+9,
+16,
+"hypothesis-testing binomial",
+"Babies born without wisdom teeth: one-tailed binomial test"
+],
+[
+"mei-2022-2",
+14,
+8,
+10,
+20,
+"numerical-methods integration",
+"Rectangles under a curve: upper and lower bounds for an area"
+],
+[
+"mei-2022-2",
+15,
+9,
+12,
+20,
+"sampling-data",
+"Large data set (life expectancy for Liberia): interpreting a graph"
+],
+[
+"mei-2022-2",
+16,
+15,
+14,
+24,
+"differentiation",
+"Stationary points of a quartic and their nature (detailed reasoning)"
+],
+[
+"mei-2022-3",
+1,
+2,
+4,
+7,
+"graphs",
+"Inverse proportion curve: find its equation from the graph"
+],
+[
+"mei-2022-3",
+2,
+6,
+4,
+7,
+"functions",
+"Composite of a square root and a quadratic: domain and range"
+],
+[
+"mei-2022-3",
+3,
+4,
+4,
+8,
+"sequences-series proof",
+"Limit of a sequence, and prove it is increasing"
+],
+[
+"mei-2022-3",
+4,
+5,
+5,
+10,
+"trigonometry",
+"Exact solutions of 2cos²x = 3 sin x in radians (detailed reasoning)"
+],
+[
+"mei-2022-3",
+5,
+7,
+5,
+11,
+"differentiation",
+"Implicit differentiation, then points where the tangent is horizontal or vertical (detailed reasoning)"
+],
+[
+"mei-2022-3",
+6,
+8,
+5,
+12,
+"integration exp-log",
+"Cooling drink: write and solve a differential equation (Newton’s law of cooling)"
+],
+[
+"mei-2022-3",
+7,
+12,
+6,
+13,
+"sequences-series graphs",
+"Binomial expansion of √(1 − x³) and checking it against the graph"
+],
+[
+"mei-2022-3",
+8,
+16,
+7,
+15,
+"functions differentiation",
+"A cubic and its inverse: intersections, tangents and areas"
+],
+[
+"mei-2022-3",
+9,
+2,
+8,
+15,
+"differentiation",
+"Comprehension: show two curves have the same gradient at the origin"
+],
+[
+"mei-2022-3",
+10,
+5,
+8,
+15,
+"differentiation numerical-methods",
+"Comprehension: a stationary point near x = 3 (detailed reasoning)"
+],
+[
+"mei-2022-3",
+11,
+3,
+8,
+18,
+"trigonometry",
+"Comprehension: compare two approximations for the sine of 45°"
+],
+[
+"mei-2022-3",
+12,
+5,
+8,
+19,
+"trigonometry",
+"Comprehension: turn a sine approximation into a cosine approximation"
+],
+[
+"mei-2021-1",
+1,
+2,
+4,
+7,
+"proof",
+"Disprove a claim about squares of real numbers with a counter-example"
+],
+[
+"mei-2021-1",
+2,
+3,
+4,
+7,
+"forces-newton",
+"Weight of a spacecraft on Mars from its weight on Earth"
+],
+[
+"mei-2021-1",
+3,
+5,
+4,
+7,
+"integration",
+"Area between a line and a quadratic curve"
+],
+[
+"mei-2021-1",
+4,
+6,
+5,
+8,
+"sequences-series",
+"A periodic sequence and the sum of 200 terms; another sequence"
+],
+[
+"mei-2021-1",
+5,
+5,
+5,
+8,
+"moments",
+"Forces along the sides of a rectangular lamina: resultant and moment"
+],
+[
+"mei-2021-1",
+6,
+7,
+6,
+9,
+"trigonometry differentiation",
+"Graph of cosec x: asymptotes and a tangent"
+],
+[
+"mei-2021-1",
+7,
+10,
+6,
+10,
+"coordinate-geometry",
+"Circle from the ends of a diameter: equation, and a tangent or chord (detailed reasoning)"
+],
+[
+"mei-2021-1",
+8,
+12,
+7,
+11,
+"numerical-methods",
+"Table of values: change of sign, and why it can miss or mislead about roots"
+],
+[
+"mei-2021-1",
+9,
+8,
+8,
+12,
+"forces-newton",
+"Toy caterpillar pulled along: tensions in the connecting ribbons"
+],
+[
+"mei-2021-1",
+10,
+11,
+8,
+13,
+"models-kinematics",
+"Ball thrown upwards: time to the top, velocity–time graph, distances"
+],
+[
+"mei-2021-1",
+11,
+11,
+9,
+14,
+"differentiation integration",
+"Inflating a balloon: connected rates of change"
+],
+[
+"mei-2021-1",
+12,
+7,
+9,
+15,
+"forces-newton",
+"Box sliding down a rough slope: deceleration and distance"
+],
+[
+"mei-2021-1",
+13,
+13,
+9,
+16,
+"models-kinematics vectors",
+"Velocity vector with t²: position, direction and when it is at a point"
+],
+[
+"mei-2021-2",
+1,
+2,
+4,
+7,
+"graphs",
+"Stretch a quadratic parallel to the x-axis and write the new equation"
+],
+[
+"mei-2021-2",
+2,
+3,
+4,
+7,
+"trigonometry",
+"Convert between degrees and radians"
+],
+[
+"mei-2021-2",
+3,
+3,
+4,
+7,
+"algebra",
+"Show the intersection of two sets of x on a number line"
+],
+[
+"mei-2021-2",
+4,
+3,
+4,
+7,
+"graphs",
+"Sketch a modulus graph"
+],
+[
+"mei-2021-2",
+5,
+3,
+4,
+7,
+"binomial",
+"People carrying a gene: binomial probabilities"
+],
+[
+"mei-2021-2",
+6,
+5,
+4,
+8,
+"vectors",
+"Magnitude and direction of a combination of vectors"
+],
+[
+"mei-2021-2",
+7,
+4,
+4,
+8,
+"coordinate-geometry",
+"Parametric equations of a circle: Cartesian form, centre and radius"
+],
+[
+"mei-2021-2",
+8,
+4,
+5,
+8,
+"normal",
+"A linear transformation of a Normal variable: new mean and variance"
+],
+[
+"mei-2021-2",
+9,
+10,
+5,
+9,
+"probability",
+"Colours and sexes of a litter of puppies: two-way table probabilities"
+],
+[
+"mei-2021-2",
+10,
+9,
+6,
+11,
+"sampling-data",
+"Birdwatching counts: sampling method and summary statistics"
+],
+[
+"mei-2021-2",
+11,
+8,
+7,
+12,
+"normal hypothesis-testing",
+"Heights of women: hypothesis test for a Normal mean"
+],
+[
+"mei-2021-2",
+12,
+7,
+8,
+13,
+"sampling-data",
+"Large data set (medical data): spreadsheet excerpt and cleaning data"
+],
+[
+"mei-2021-2",
+13,
+7,
+9,
+14,
+"binomial sampling-data",
+"Faulty decorations per box: does a binomial model fit?"
+],
+[
+"mei-2021-2",
+14,
+13,
+10,
+14,
+"differentiation",
+"Stationary points of x²(x − 2)³ and their nature"
+],
+[
+"mei-2021-2",
+15,
+11,
+10,
+16,
+"sequences-series probability",
+"Sum of a geometric series, then probabilities in a run of table-tennis matches"
+],
+[
+"mei-2021-2",
+16,
+8,
+11,
+17,
+"integration",
+"Integrate using a substitution (detailed reasoning)"
+],
+[
+"mei-2021-3",
+1,
+5,
+4,
+7,
+"algebra graphs",
+"Complete the square: turning point and the transformation from y = x²"
+],
+[
+"mei-2021-3",
+2,
+2,
+4,
+7,
+"trigonometry",
+"Solve sin 2x = 0.3 in degrees"
+],
+[
+"mei-2021-3",
+3,
+7,
+4,
+7,
+"coordinate-geometry algebra",
+"Intersections of lines in terms of k"
+],
+[
+"mei-2021-3",
+4,
+3,
+4,
+8,
+"differentiation",
+"Gradient of a chord as an estimate for the gradient of the curve"
+],
+[
+"mei-2021-3",
+5,
+8,
+5,
+8,
+"exp-log differentiation",
+"Sketch derivatives of eˣ; model a wolf population with an exponential"
+],
+[
+"mei-2021-3",
+6,
+4,
+6,
+10,
+"sequences-series algebra",
+"Method of differences with surds: show a sum equals 1 (detailed reasoning)"
+],
+[
+"mei-2021-3",
+7,
+3,
+6,
+10,
+"integration",
+"Integration by parts: x cos 2x"
+],
+[
+"mei-2021-3",
+8,
+3,
+6,
+11,
+"graphs algebra",
+"Integer points on a curve through a given point"
+],
+[
+"mei-2021-3",
+9,
+11,
+6,
+11,
+"graphs algebra",
+"Square-root curve and a line: intersections and inequality (detailed reasoning)"
+],
+[
+"mei-2021-3",
+10,
+9,
+7,
+13,
+"algebra integration",
+"Partial fractions, then solve a separable differential equation"
+],
+[
+"mei-2021-3",
+11,
+5,
+7,
+14,
+"trigonometry",
+"Triangle with an angle of 45°: sine and cosine rules (detailed reasoning)"
+],
+[
+"mei-2021-3",
+12,
+3,
+8,
+14,
+"trigonometry",
+"Comprehension: show an angle equals an arctan value"
+],
+[
+"mei-2021-3",
+13,
+3,
+8,
+15,
+"trigonometry graphs",
+"Comprehension: arctan identity from a triangle and the graph of arctan x"
+],
+[
+"mei-2021-3",
+14,
+5,
+8,
+16,
+"trigonometry",
+"Comprehension: arctan addition formula results"
+],
+[
+"mei-2021-3",
+15,
+4,
+8,
+16,
+"trigonometry proof",
+"Comprehension: prove arctan 1 + arctan 2 + arctan 3 = π"
+],
+[
+"mei-2020-1",
+1,
+2,
+4,
+7,
+"algebra",
+"Simplify an expression using the laws of indices"
+],
+[
+"mei-2020-1",
+2,
+3,
+4,
+7,
+"algebra",
+"Rationalise a surd fraction into the form p + q√2"
+],
+[
+"mei-2020-1",
+3,
+3,
+4,
+7,
+"vectors",
+"Show the exact distance between two 3D position vectors"
+],
+[
+"mei-2020-1",
+4,
+5,
+4,
+7,
+"differentiation",
+"Find a second derivative"
+],
+[
+"mei-2020-1",
+5,
+5,
+4,
+8,
+"models-kinematics",
+"A child running up and down a path: a simple motion model and its graph"
+],
+[
+"mei-2020-1",
+6,
+4,
+5,
+9,
+"moments",
+"Ruler overhanging a table edge: when does it tip?"
+],
+[
+"mei-2020-1",
+7,
+6,
+6,
+9,
+"algebra",
+"Factor theorem and factorising a cubic (detailed reasoning)"
+],
+[
+"mei-2020-1",
+8,
+7,
+6,
+10,
+"integration",
+"Cross-section of a driveway: volume of tarmac from an integral"
+],
+[
+"mei-2020-1",
+9,
+6,
+7,
+11,
+"models-kinematics",
+"Acceleration depending on t: integrate for velocity and displacement"
+],
+[
+"mei-2020-1",
+10,
+9,
+7,
+13,
+"coordinate-geometry differentiation",
+"Parametric curve: gradient, tangent and where it meets an axis (detailed reasoning)"
+],
+[
+"mei-2020-1",
+11,
+11,
+7,
+14,
+"forces-newton",
+"Block on a rough table pulled by a hanging mass over a pulley"
+],
+[
+"mei-2020-1",
+12,
+9,
+8,
+15,
+"differentiation graphs",
+"Differentiate x³ − x from first principles, then sketch the gradient function"
+],
+[
+"mei-2020-1",
+13,
+11,
+8,
+16,
+"projectiles",
+"Projectile fired at 35 m/s: modelling assumptions, range and height"
+],
+[
+"mei-2020-1",
+14,
+10,
+8,
+18,
+"trigonometry",
+"Modelling the height of the tide with a cosine graph"
+],
+[
+"mei-2020-1",
+15,
+9,
+9,
+20,
+"forces-newton vectors",
+"Particle on a smooth slope with i, j along and across the plane"
+],
+[
+"mei-2020-2",
+1,
+2,
+4,
+7,
+"trigonometry",
+"Area of a triangle using ½ab sin C"
+],
+[
+"mei-2020-2",
+2,
+3,
+4,
+7,
+"trigonometry",
+"Arc length and sector area in radians"
+],
+[
+"mei-2020-2",
+3,
+4,
+5,
+7,
+"differentiation trigonometry",
+"Differentiate 4x + sin 8x and find where the gradient is zero"
+],
+[
+"mei-2020-2",
+4,
+2,
+5,
+7,
+"sampling-data",
+"Cumulative frequency diagram: median and quartiles"
+],
+[
+"mei-2020-2",
+5,
+3,
+5,
+8,
+"sequences-series",
+"Arithmetic series: number of terms and their sum"
+],
+[
+"mei-2020-2",
+6,
+4,
+6,
+8,
+"sequences-series",
+"Binomial expansion with a non-integer power, and its validity"
+],
+[
+"mei-2020-2",
+7,
+5,
+6,
+8,
+"probability",
+"P(A), P(B) and a combined probability: intersection, conditional, independence"
+],
+[
+"mei-2020-2",
+8,
+12,
+8,
+9,
+"sampling-data",
+"Retirement ages: sampling method, summary statistics and outliers"
+],
+[
+"mei-2020-2",
+9,
+9,
+10,
+10,
+"hypothesis-testing normal",
+"How long businesses keep computers: hypothesis test for a mean"
+],
+[
+"mei-2020-2",
+10,
+9,
+11,
+12,
+"trigonometry",
+"Small-angle approximations to find a limit (detailed reasoning)"
+],
+[
+"mei-2020-2",
+11,
+10,
+12,
+13,
+"sampling-data",
+"Large data set (house prices): time series graphs"
+],
+[
+"mei-2020-2",
+12,
+15,
+13,
+14,
+"binomial probability",
+"A five-sided spinner model: probabilities and repeated spins (detailed reasoning)"
+],
+[
+"mei-2020-2",
+13,
+7,
+14,
+15,
+"sampling-data hypothesis-testing",
+"Large data set: recycling rate scatter diagram and correlation"
+],
+[
+"mei-2020-2",
+14,
+8,
+16,
+15,
+"trigonometry integration",
+"Area between two trig curves (detailed reasoning)"
+],
+[
+"mei-2020-2",
+15,
+7,
+17,
+18,
+"functions",
+"Composite function with a square root: expression, domain and range"
+],
+[
+"mei-2020-3",
+1,
+2,
+4,
+7,
+"sequences-series",
+"Evaluate a sum written in sigma notation"
+],
+[
+"mei-2020-3",
+2,
+4,
+4,
+7,
+"graphs algebra",
+"Modulus graph: solve an inequality"
+],
+[
+"mei-2020-3",
+3,
+3,
+4,
+7,
+"sequences-series",
+"Phone battery losing 2% per charge: sum to infinity of a geometric series"
+],
+[
+"mei-2020-3",
+4,
+3,
+5,
+7,
+"vectors",
+"Regular octagon: write vectors in terms of i and j"
+],
+[
+"mei-2020-3",
+5,
+11,
+6,
+8,
+"trigonometry graphs",
+"Graph of cosec x: asymptotes, transformations and solving an equation"
+],
+[
+"mei-2020-3",
+6,
+12,
+7,
+9,
+"exp-log differentiation",
+"Online business sales: exponential model and its rate of change"
+],
+[
+"mei-2020-3",
+7,
+9,
+8,
+10,
+"algebra integration",
+"Partial fractions, then solve a logistic-type differential equation for fish numbers"
+],
+[
+"mei-2020-3",
+8,
+16,
+8,
+13,
+"differentiation",
+"Second derivative of a rational function: points of inflection (detailed reasoning)"
+],
+[
+"mei-2020-3",
+9,
+3,
+9,
+15,
+"proof",
+"Comprehension: prove an inequality between powers, and find a counter-example"
+],
+[
+"mei-2020-3",
+10,
+2,
+9,
+15,
+"integration exp-log",
+"Comprehension: show an integral of 1/x gives the stated log (detailed reasoning)"
+],
+[
+"mei-2020-3",
+11,
+2,
+9,
+15,
+"exp-log differentiation",
+"Comprehension: show a function is increasing"
+],
+[
+"mei-2020-3",
+12,
+8,
+9,
+16,
+"differentiation exp-log",
+"Comprehension: stationary point of ln x / x and why it is a maximum"
+],
+[
+"mei-2019-1",
+1,
+3,
+4,
+6,
+"integration",
+"Show a definite integral has an exact value (detailed reasoning)"
+],
+[
+"mei-2019-1",
+2,
+3,
+4,
+6,
+"coordinate-geometry",
+"Show a line through two points never meets another line (parallel)"
+],
+[
+"mei-2019-1",
+3,
+5,
+4,
+7,
+"sequences-series",
+"Binomial expansion of (1 − ax)⁻³ with equal coefficients: find a"
+],
+[
+"mei-2019-1",
+4,
+3,
+4,
+7,
+"moments",
+"Beam resting on two supports: can a person stand at the end without it tipping?"
+],
+[
+"mei-2019-1",
+5,
+4,
+4,
+9,
+"forces-newton models-kinematics",
+"Car accelerating from rest: Newton’s second law, then suvat"
+],
+[
+"mei-2019-1",
+6,
+7,
+4,
+10,
+"trigonometry proof",
+"Prove a trig identity, then use it to solve an equation exactly"
+],
+[
+"mei-2019-1",
+7,
+4,
+5,
+11,
+"models-kinematics",
+"Velocity as a quadratic in t: is the speed increasing or decreasing?"
+],
+[
+"mei-2019-1",
+8,
+7,
+5,
+12,
+"sequences-series",
+"Arithmetic series: show a term is negative and find the largest sum"
+],
+[
+"mei-2019-1",
+9,
+7,
+5,
+13,
+"projectiles",
+"Cannonball fired at 100 m/s: greatest height and range"
+],
+[
+"mei-2019-1",
+10,
+7,
+5,
+14,
+"trigonometry",
+"Write 7 cos x − 2 sin x as R cos(x + α), then use it"
+],
+[
+"mei-2019-1",
+11,
+5,
+5,
+15,
+"forces-newton vectors",
+"Particle acted on by its weight and two vector forces: acceleration"
+],
+[
+"mei-2019-1",
+12,
+6,
+6,
+16,
+"coordinate-geometry",
+"Parametric curve: distances from a point to a line (a parabola property)"
+],
+[
+"mei-2019-1",
+13,
+5,
+6,
+17,
+"forces-newton",
+"Box held by a rope and a horizontal string: force diagram and tensions"
+],
+[
+"mei-2019-1",
+14,
+8,
+7,
+18,
+"trigonometry numerical-methods",
+"Segment that is 5% of a circle’s area: form an equation in x and solve it numerically"
+],
+[
+"mei-2019-1",
+15,
+12,
+7,
+19,
+"integration models-kinematics",
+"Object falling through a thick fluid: solve dv/dt = 9.8 − kv"
+],
+[
+"mei-2019-1",
+16,
+14,
+8,
+21,
+"forces-newton models-kinematics",
+"Particle sliding down a slope: compare two models of its motion"
+],
+[
+"mei-2019-2",
+1,
+4,
+4,
+6,
+"binomial",
+"Discrete distribution with an unknown k: find k and a probability"
+],
+[
+"mei-2019-2",
+2,
+4,
+4,
+6,
+"differentiation integration",
+"Chain rule, then use it to integrate the reverse"
+],
+[
+"mei-2019-2",
+3,
+3,
+4,
+6,
+"sampling-data",
+"Grouped data on time spent answering e-mails: estimates and averages"
+],
+[
+"mei-2019-2",
+4,
+4,
+5,
+7,
+"numerical-methods integration",
+"Trapezium rule estimate, and whether it is an over- or under-estimate"
+],
+[
+"mei-2019-2",
+5,
+3,
+5,
+8,
+"sampling-data",
+"Website visits: reading a frequency chart"
+],
+[
+"mei-2019-2",
+6,
+4,
+5,
+8,
+"integration",
+"Integrate ln x / x⁵ by parts"
+],
+[
+"mei-2019-2",
+7,
+5,
+6,
+8,
+"trigonometry",
+"Sector area given: express the angle in terms of r, then the perimeter"
+],
+[
+"mei-2019-2",
+8,
+9,
+6,
+9,
+"probability",
+"A quiz team’s chance of winning depends on last week: tree diagram"
+],
+[
+"mei-2019-2",
+9,
+9,
+6,
+10,
+"functions",
+"Composite function gf: domain, range and inverse"
+],
+[
+"mei-2019-2",
+10,
+16,
+7,
+11,
+"normal",
+"Flight times: Normal model, find the mean and standard deviation, and use them"
+],
+[
+"mei-2019-2",
+11,
+8,
+8,
+14,
+"differentiation numerical-methods",
+"Stationary point of x² − 4x + x ln x: rearrange and iterate"
+],
+[
+"mei-2019-2",
+12,
+10,
+8,
+16,
+"hypothesis-testing binomial",
+"Black jaguars: binomial probabilities and a hypothesis test"
+],
+[
+"mei-2019-2",
+13,
+7,
+9,
+17,
+"exp-log",
+"Spread of flu: fit an exponential model and judge it"
+],
+[
+"mei-2019-2",
+14,
+8,
+10,
+19,
+"sampling-data",
+"Large data set (crude death rates): interpreting a diagram"
+],
+[
+"mei-2019-2",
+15,
+6,
+11,
+21,
+"normal",
+"Normal distribution from a calculator screenshot: find μ and σ (detailed reasoning)"
+],
+[
+"mei-2019-3",
+1,
+6,
+4,
+6,
+"functions graphs",
+"Inverse of a linear function and sketching both graphs"
+],
+[
+"mei-2019-3",
+2,
+5,
+4,
+7,
+"graphs algebra",
+"Translation from y = x² to a quadratic, and its turning point"
+],
+[
+"mei-2019-3",
+3,
+6,
+4,
+7,
+"algebra integration",
+"Partial fractions, then integrate to get a log"
+],
+[
+"mei-2019-3",
+4,
+3,
+4,
+8,
+"algebra",
+"Rationalise surd fractions to prove a sum (detailed reasoning)"
+],
+[
+"mei-2019-3",
+5,
+3,
+5,
+9,
+"proof",
+"Find the error in a student’s proof that there is no largest prime"
+],
+[
+"mei-2019-3",
+6,
+7,
+5,
+10,
+"coordinate-geometry",
+"Circle touching the x-axis: equation, and whether a line meets it"
+],
+[
+"mei-2019-3",
+7,
+4,
+5,
+10,
+"exp-log",
+"Log laws: write a product of logs in terms of ln 3 and bound it (detailed reasoning)"
+],
+[
+"mei-2019-3",
+8,
+10,
+6,
+12,
+"differentiation integration",
+"Tangent to y = x³ and the area of a region (detailed reasoning)"
+],
+[
+"mei-2019-3",
+9,
+6,
+7,
+14,
+"differentiation coordinate-geometry",
+"Implicit curve: points where the normal has a given gradient (detailed reasoning)"
+],
+[
+"mei-2019-3",
+10,
+4,
+7,
+14,
+"differentiation exp-log",
+"Show a function with eˣ is increasing for all x"
+],
+[
+"mei-2019-3",
+11,
+6,
+7,
+14,
+"integration",
+"Integrate using the substitution u = 1 + √x"
+],
+[
+"mei-2019-3",
+12,
+2,
+8,
+16,
+"coordinate-geometry",
+"Comprehension: equation of a line in the article’s diagram"
+],
+[
+"mei-2019-3",
+13,
+6,
+8,
+17,
+"integration",
+"Comprehension: cross-sectional area of the toothpaste tube shape"
+],
+[
+"mei-2019-3",
+14,
+4,
+8,
+18,
+"integration",
+"Comprehension: volume as the limit of a sum, written as an integral"
+],
+[
+"mei-2019-3",
+15,
+3,
+8,
+19,
+"integration",
+"Comprehension: check the volume formula against a real toothpaste tube"
+],
+[
+"mei-2018-1",
+1,
+3,
+4,
+7,
+"algebra",
+"Factor theorem: show (x − 2) is a factor of a cubic"
+],
+[
+"mei-2018-1",
+2,
+2,
+4,
+7,
+"numerical-methods",
+"Change of sign to show a root lies between 0 and 1"
+],
+[
+"mei-2018-1",
+3,
+4,
+4,
+7,
+"trigonometry",
+"Solve an equation in sec² and tan using an identity (detailed reasoning)"
+],
+[
+"mei-2018-1",
+4,
+4,
+4,
+7,
+"forces-newton models-kinematics",
+"Pushing a box across a rough floor: the force needed for a given acceleration"
+],
+[
+"mei-2018-1",
+5,
+4,
+4,
+8,
+"models-kinematics vectors",
+"Position vector in t: velocity, and when the particle moves in a given direction"
+],
+[
+"mei-2018-1",
+6,
+6,
+4,
+9,
+"sequences-series",
+"Two people saving with arithmetic series: totals and who saves more"
+],
+[
+"mei-2018-1",
+7,
+3,
+5,
+9,
+"moments",
+"Rod held by horizontal forces: find the missing force and where it acts"
+],
+[
+"mei-2018-1",
+8,
+6,
+5,
+10,
+"trigonometry integration",
+"Use double angles to rewrite sin²2x cos²2x, then integrate it"
+],
+[
+"mei-2018-1",
+9,
+10,
+6,
+11,
+"projectiles",
+"Pebble thrown horizontally from a window over a fence"
+],
+[
+"mei-2018-1",
+10,
+8,
+6,
+11,
+"integration",
+"Area between y = (k − x) ln x and the x-axis, by parts"
+],
+[
+"mei-2018-1",
+11,
+7,
+7,
+14,
+"forces-newton",
+"Two blocks connected over a pulley, one on a smooth slope"
+],
+[
+"mei-2018-1",
+12,
+14,
+7,
+15,
+"coordinate-geometry",
+"Circle, a tangent and a line: intersection points and lengths"
+],
+[
+"mei-2018-1",
+13,
+12,
+8,
+18,
+"numerical-methods differentiation",
+"Newton–Raphson on a calculator table: why it fails near a stationary point"
+],
+[
+"mei-2018-1",
+14,
+17,
+9,
+19,
+"models-kinematics integration",
+"Two models for a car’s acceleration: compare velocities and distances"
+],
+[
+"mei-2018-2",
+1,
+2,
+4,
+7,
+"algebra",
+"Simplify a sum of surds into the form a√b"
+],
+[
+"mei-2018-2",
+2,
+3,
+4,
+7,
+"algebra",
+"Solve an inequality"
+],
+[
+"mei-2018-2",
+3,
+2,
+4,
+7,
+"probability",
+"A football team’s chance of winning: probabilities over several matches"
+],
+[
+"mei-2018-2",
+4,
+2,
+4,
+7,
+"sampling-data",
+"Cars per household: mean and standard deviation from a frequency table"
+],
+[
+"mei-2018-2",
+5,
+3,
+4,
+7,
+"exp-log graphs functions",
+"Sketch y = 3ˣ, then the inverse function by reflecting in y = x"
+],
+[
+"mei-2018-2",
+6,
+5,
+4,
+8,
+"trigonometry",
+"Write 7 cos x − 24 sin x as R cos(x + α) and find a range of values"
+],
+[
+"mei-2018-2",
+7,
+4,
+4,
+8,
+"integration",
+"Integrate an expression with powers of x"
+],
+[
+"mei-2018-2",
+8,
+4,
+5,
+8,
+"binomial",
+"Games of chess: binomial probabilities for wins over a week"
+],
+[
+"mei-2018-2",
+9,
+5,
+5,
+9,
+"sampling-data",
+"Test marks for a science set: box plots, outliers and comparing classes"
+],
+[
+"mei-2018-2",
+10,
+8,
+6,
+9,
+"normal",
+"Calculator screenshot of a Normal distribution: find μ and σ"
+],
+[
+"mei-2018-2",
+11,
+6,
+6,
+10,
+"binomial",
+"Discrete distribution given by a formula: find k and use it"
+],
+[
+"mei-2018-2",
+12,
+5,
+7,
+11,
+"probability",
+"GCSE maths and English results: conditional probability (detailed reasoning)"
+],
+[
+"mei-2018-2",
+13,
+10,
+7,
+11,
+"normal",
+"Journey times to work modelled by a Normal distribution"
+],
+[
+"mei-2018-2",
+14,
+9,
+8,
+12,
+"sampling-data",
+"Large data set (unemployment rates): sample and interpret"
+],
+[
+"mei-2018-2",
+15,
+9,
+9,
+14,
+"differentiation",
+"Implicit differentiation: gradient where y = 1 (detailed reasoning)"
+],
+[
+"mei-2018-2",
+16,
+11,
+10,
+14,
+"sampling-data hypothesis-testing",
+"Revision hours and test marks: scatter diagram, correlation and a test"
+],
+[
+"mei-2018-2",
+17,
+12,
+10,
+15,
+"algebra integration",
+"Partial fractions with a repeated factor, then solve a differential equation"
+],
+[
+"mei-2018-3",
+1,
+3,
+4,
+6,
+"trigonometry",
+"Perimeter of a triangle using the sine and cosine rules"
+],
+[
+"mei-2018-3",
+2,
+2,
+4,
+6,
+"graphs",
+"Translate a cubic by a vector and write its new equation"
+],
+[
+"mei-2018-3",
+3,
+2,
+4,
+6,
+"trigonometry",
+"Unit circle: lengths in terms of θ and small-angle approximations"
+],
+[
+"mei-2018-3",
+4,
+10,
+5,
+6,
+"differentiation graphs",
+"Stationary points of a curve with a 1/(x − 2) term and its asymptotes (detailed reasoning)"
+],
+[
+"mei-2018-3",
+5,
+11,
+6,
+8,
+"exp-log",
+"Users of a social media website: fit an exponential model with logs"
+],
+[
+"mei-2018-3",
+6,
+2,
+6,
+9,
+"sequences-series",
+"Constant term in a binomial expansion"
+],
+[
+"mei-2018-3",
+7,
+8,
+7,
+9,
+"integration coordinate-geometry",
+"Line crossing a parabola: find k and an area (detailed reasoning)"
+],
+[
+"mei-2018-3",
+8,
+8,
+7,
+10,
+"coordinate-geometry differentiation",
+"Parametric curve: gradient at a point (detailed reasoning)"
+],
+[
+"mei-2018-3",
+9,
+4,
+7,
+11,
+"functions exp-log",
+"Inverse of a function with eˣ, and its range"
+],
+[
+"mei-2018-3",
+10,
+10,
+7,
+11,
+"vectors",
+"Isosceles triangle from position vectors with unknowns"
+],
+[
+"mei-2018-3",
+11,
+2,
+8,
+12,
+"algebra",
+"Comprehension: why the AM–GM inequality needs positive numbers"
+],
+[
+"mei-2018-3",
+12,
+3,
+8,
+13,
+"proof algebra",
+"Comprehension: prove the arithmetic–geometric mean inequality"
+],
+[
+"mei-2018-3",
+13,
+3,
+8,
+13,
+"sequences-series",
+"Comprehension: middle term of a geometric sequence is a geometric mean"
+],
+[
+"mei-2018-3",
+14,
+4,
+8,
+13,
+"trigonometry proof",
+"Comprehension: geometry proof of h = √(ab)"
+],
+[
+"mei-2018-3",
+15,
+3,
+8,
+14,
+"proof",
+"Comprehension: proof by contradiction about rectangles"
 ]
 ]
 });

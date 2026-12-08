@@ -1,0 +1,15 @@
+1|trigonometry|Area of a triangle using ½ab sin C
+2|trigonometry|Arc length and sector area in radians
+3|differentiation trigonometry|Differentiate 4x + sin 8x and find where the gradient is zero
+4|sampling-data|Cumulative frequency diagram: median and quartiles
+5|sequences-series|Arithmetic series: number of terms and their sum
+6|sequences-series|Binomial expansion with a non-integer power, and its validity
+7|probability|P(A), P(B) and a combined probability: intersection, conditional, independence
+8|sampling-data|Retirement ages: sampling method, summary statistics and outliers
+9|hypothesis-testing normal|How long businesses keep computers: hypothesis test for a mean
+10|trigonometry|Small-angle approximations to find a limit (detailed reasoning)
+11|sampling-data|Large data set (house prices): time series graphs
+12|binomial probability|A five-sided spinner model: probabilities and repeated spins (detailed reasoning)
+13|sampling-data hypothesis-testing|Large data set: recycling rate scatter diagram and correlation
+14|trigonometry integration|Area between two trig curves (detailed reasoning)
+15|functions|Composite function with a square root: expression, domain and range

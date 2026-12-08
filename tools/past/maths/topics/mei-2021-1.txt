@@ -1,0 +1,13 @@
+1|proof|Disprove a claim about squares of real numbers with a counter-example
+2|forces-newton|Weight of a spacecraft on Mars from its weight on Earth
+3|integration|Area between a line and a quadratic curve
+4|sequences-series|A periodic sequence and the sum of 200 terms; another sequence
+5|moments|Forces along the sides of a rectangular lamina: resultant and moment
+6|trigonometry differentiation|Graph of cosec x: asymptotes and a tangent
+7|coordinate-geometry|Circle from the ends of a diameter: equation, and a tangent or chord (detailed reasoning)
+8|numerical-methods|Table of values: change of sign, and why it can miss or mislead about roots
+9|forces-newton|Toy caterpillar pulled along: tensions in the connecting ribbons
+10|models-kinematics|Ball thrown upwards: time to the top, velocity–time graph, distances
+11|differentiation integration|Inflating a balloon: connected rates of change
+12|forces-newton|Box sliding down a rough slope: deceleration and distance
+13|models-kinematics vectors|Velocity vector with t²: position, direction and when it is at a point

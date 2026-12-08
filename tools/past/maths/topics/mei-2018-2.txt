@@ -1,0 +1,17 @@
+1|algebra|Simplify a sum of surds into the form a√b
+2|algebra|Solve an inequality
+3|probability|A football team’s chance of winning: probabilities over several matches
+4|sampling-data|Cars per household: mean and standard deviation from a frequency table
+5|exp-log graphs functions|Sketch y = 3ˣ, then the inverse function by reflecting in y = x
+6|trigonometry|Write 7 cos x − 24 sin x as R cos(x + α) and find a range of values
+7|integration|Integrate an expression with powers of x
+8|binomial|Games of chess: binomial probabilities for wins over a week
+9|sampling-data|Test marks for a science set: box plots, outliers and comparing classes
+10|normal|Calculator screenshot of a Normal distribution: find μ and σ
+11|binomial|Discrete distribution given by a formula: find k and use it
+12|probability|GCSE maths and English results: conditional probability (detailed reasoning)
+13|normal|Journey times to work modelled by a Normal distribution
+14|sampling-data|Large data set (unemployment rates): sample and interpret
+15|differentiation|Implicit differentiation: gradient where y = 1 (detailed reasoning)
+16|sampling-data hypothesis-testing|Revision hours and test marks: scatter diagram, correlation and a test
+17|algebra integration|Partial fractions with a repeated factor, then solve a differential equation

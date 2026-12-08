@@ -1,0 +1,16 @@
+1|trigonometry|Write cos θ + √3 sin θ as R cos(θ − α) with exact values
+2|sequences-series|Sum to infinity of a geometric series
+3|exp-log graphs|Sketch an exponential decay curve and solve an equation with logs
+4|probability|Students with jobs and sport: Venn diagram and probabilities
+5|proof|Find a counter-example to a conjecture about primes
+6|normal|Shade a region under a Normal curve that matches a probability statement
+7|sampling-data|Histogram of tomato masses: frequency density
+8|sampling-data|Grouped cycling distances: averages and why an estimate is limited
+9|sampling-data|Summary statistics for assessment marks: mean, standard deviation and outliers
+10|coordinate-geometry|Parametric equations of a circle: Cartesian form and a related tangent or point
+11|binomial probability|Biased 12-sided die: probability distribution and repeated rolls
+12|normal hypothesis-testing|Bags of flour: hypothesis test for a Normal mean
+13|hypothesis-testing binomial|Babies born without wisdom teeth: one-tailed binomial test
+14|numerical-methods integration|Rectangles under a curve: upper and lower bounds for an area
+15|sampling-data|Large data set (life expectancy for Liberia): interpreting a graph
+16|differentiation|Stationary points of a quartic and their nature (detailed reasoning)

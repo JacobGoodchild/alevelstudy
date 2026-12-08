@@ -1,0 +1,14 @@
+1|algebra|Factor theorem: show (x − 2) is a factor of a cubic
+2|numerical-methods|Change of sign to show a root lies between 0 and 1
+3|trigonometry|Solve an equation in sec² and tan using an identity (detailed reasoning)
+4|forces-newton models-kinematics|Pushing a box across a rough floor: the force needed for a given acceleration
+5|models-kinematics vectors|Position vector in t: velocity, and when the particle moves in a given direction
+6|sequences-series|Two people saving with arithmetic series: totals and who saves more
+7|moments|Rod held by horizontal forces: find the missing force and where it acts
+8|trigonometry integration|Use double angles to rewrite sin²2x cos²2x, then integrate it
+9|projectiles|Pebble thrown horizontally from a window over a fence
+10|integration|Area between y = (k − x) ln x and the x-axis, by parts
+11|forces-newton|Two blocks connected over a pulley, one on a smooth slope
+12|coordinate-geometry|Circle, a tangent and a line: intersection points and lengths
+13|numerical-methods differentiation|Newton–Raphson on a calculator table: why it fails near a stationary point
+14|models-kinematics integration|Two models for a car’s acceleration: compare velocities and distances

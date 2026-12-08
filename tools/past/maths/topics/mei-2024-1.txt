@@ -1,0 +1,16 @@
+1|proof|Use a counter-example to disprove an inequality
+2|forces-newton|Car towing a trailer: force diagram and acceleration of the connected system
+3|forces-newton|Particle on a string held by a horizontal force: resolve to find the force and the mass
+4|vectors|Find two constants from a vector equation in i and j
+5|exp-log graphs|Rearrange a log equation to make y the subject, then sketch the graph
+6|differentiation|Differentiate a quadratic from first principles
+7|moments|Five forces on a book: show the resultant is zero, find the total moment, describe the motion
+8|trigonometry integration|Small-angle approximation of a trig curve, then use it to estimate an area (detailed reasoning)
+9|models-kinematics forces-newton|Pebble thrown down onto sand: impact speed, then the resistance of the sand
+10|exp-log|Growth of bacteria: compare a linear model with an exponential model
+11|sequences-series|Geometric sequence with terms in k: find k, then the sum of 20 terms
+12|models-kinematics vectors|Velocity as a vector in t: integrate to find position
+13|differentiation|Find constants from a stationary point, then use the second derivative to classify it
+14|models-kinematics|A runner and a dropped object from a bridge: when and where they meet
+15|coordinate-geometry proof|Circle and a line meeting at A and B: prove triangle ABC is right-angled
+16|forces-newton|Block on rough ground pulled by an angled force: friction and limiting equilibrium

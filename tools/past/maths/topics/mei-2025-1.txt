@@ -1,0 +1,14 @@
+1|graphs algebra|Sketch a modulus graph, then solve an equation involving it (detailed reasoning)
+2|algebra|Partial fractions with a repeated factor
+3|sequences-series|Evaluate a sigma sum, then write another series in sigma notation
+4|trigonometry|Area of a shaded segment of a circle, using radians
+5|moments|Uniform rectangular lamina held by a hinge: take moments to find a force
+6|models-kinematics|Velocity–time graph of a car: acceleration and distance travelled
+7|integration|Area enclosed between two quadratic curves (detailed reasoning)
+8|algebra coordinate-geometry|Find k so a line is a tangent to a curve (discriminant), then use the two curves
+9|exp-log|Data on Jupiter’s moons: use logs to fit a power-law model
+10|differentiation|Differentiate a function given on a graph and find where its gradient has a given property
+11|differentiation coordinate-geometry|Implicit differentiation, then the equation of a normal
+12|projectiles|A ball thrown on the Moon: projectile motion with a different g
+13|models-kinematics vectors|Parachutist’s displacement vector with an exponential term: velocity and acceleration by calculus
+14|forces-newton vectors|Particle on a rough shelf with forces in i, j form: friction, motion and Newton’s second law

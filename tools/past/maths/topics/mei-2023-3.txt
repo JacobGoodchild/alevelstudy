@@ -1,0 +1,15 @@
+1|trigonometry|Exact value of cos θ for an obtuse angle from sin θ (detailed reasoning)
+2|graphs algebra|Sketch a modulus graph and solve an inequality with it
+3|algebra|Rationalise surd fractions to find an exact constant (detailed reasoning)
+4|algebra|Factorise a cubic to find where it crosses the x-axis (detailed reasoning)
+5|differentiation integration|Tangent to a cubic, then the area between curve and tangent (detailed reasoning)
+6|coordinate-geometry|Quadrilateral from coordinates: midpoints, gradients and what shape it is
+7|trigonometry differentiation|Wire bent into a sector: maximise the area (radians)
+8|trigonometry|Two intersecting circles: find the possible lengths using the area of a quadrilateral
+9|exp-log|Solar electricity production: fit and use an exponential model
+10|trigonometry proof|Prove an identity for sin⁶θ + cos⁶θ, then use it
+11|sequences-series|Comprehension: sum of squares and Euler’s approximate formula
+12|integration|Comprehension: areas of three triangles used in the article’s argument
+13|sequences-series proof|Comprehension: prove Euler’s formula gives the exact sum of squares
+14|sequences-series algebra|Comprehension: simplify an expression for the harmonic sum
+15|sequences-series|Comprehension: show the error in an approximation is under 1.5%

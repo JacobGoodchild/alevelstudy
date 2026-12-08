@@ -65,3 +65,10 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 ## Command words
 - `content/command-words.js` holds `window.ATLAS_COMMAND_WORDS` (maths, cs, physics; further-maths reuses maths). Page at `#/<subject>/command-words`.
 - Sources: Maths = OCR MEI H640 spec section 2d; CS = AQA 7516/7517 command words page; Physics = Ofqual common meanings as listed by AQA Physics (Eduqas publishes no list of its own, so the page says so).
+
+## Real past papers (index only)
+- `content/past/<subject>.js` pushes into `window.ATLAS_PAST`: papers (series, name, code, official QP/MS/ER URLs) and rows `[paperId, q, marks, qpPage, msPage, 'topic ids', 'description']`.
+- Nothing from the papers is copied (board copyright): descriptions are our own words; links open the board's PDFs at `#page=N`.
+- Topic tab `past` ("Real past papers") and subject page `#/<subject>/past-papers`. Self-marks use ids `pp:<paperId>/<q>` so they don't affect example counts.
+- Tooling in `tools/past/`: `qx.py QP.pdf MS.pdf` extracts question numbers, marks, pages; `buildpast.py config.json extracted/ topics/ out.js` builds the file. Topic files are `q|topics|description`, written by hand.
+- Maths: all 24 OCR MEI H640 papers, June 2018 – June 2025 (incl. Oct 2020/2021), 363 questions. Checked: each paper's marks total 100/100/75; 40 random links spot-checked.

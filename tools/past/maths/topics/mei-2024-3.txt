@@ -1,0 +1,18 @@
+1|algebra|Solve an inequality with x in a fraction
+2|functions|Inverse of a function and its domain; why another function has no inverse
+3|integration|Area under y = x⁵ compared with a square (detailed reasoning)
+4|algebra|Rationalise and add fractions with surds to get an exact value (detailed reasoning)
+5|integration|Definite integral by substitution to find an unknown limit (detailed reasoning)
+6|trigonometry|Solve an equation in tan x and cot x (detailed reasoning)
+7|trigonometry proof|Prove an identity using double-angle formulae
+8|trigonometry|Write a cos x + b sin x in R sin(x + α) form and use it (detailed reasoning)
+9|numerical-methods|Show a root lies in an interval, then iterate to find it
+10|differentiation graphs|Sketch the gradient function from the graph of a curve
+11|differentiation trigonometry|x sin x + cos x and its gradient function: stationary points and features
+12|coordinate-geometry differentiation|Parametric curve with trig: gradient and points where the tangent is special (detailed reasoning)
+13|coordinate-geometry|Comprehension: check a formula for where two tangents meet
+14|coordinate-geometry|Comprehension: check a second formula for the intersection of tangents
+15|differentiation coordinate-geometry|Comprehension: tangent to a quadratic at a general point
+16|algebra|Comprehension: show two algebraic expressions are equivalent
+17|differentiation coordinate-geometry|Comprehension: equation of the normal to y = x² at a general point
+18|coordinate-geometry|Comprehension: a student’s investigation of where tangents to a quadratic meet
