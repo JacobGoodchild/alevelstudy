@@ -99,7 +99,14 @@
         a:`<p><b>(a)</b> $\\Delta E = -1.51 - (-3.40) = 1.89\\text{ eV} = 1.89 \\times 1.60 \\times 10^{-19} = 3.02 \\times 10^{-19}\\text{ J}$.</p>
         <p>$\\lambda = \\dfrac{hc}{\\Delta E} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^8}{3.02 \\times 10^{-19}} = 6.6 \\times 10^{-7}\\text{ m}$ (red light).</p>
         <p><b>(b)</b> 13.6 eV: the energy needed to lift an electron from the ground state (−13.6 eV) to 0.</p>`,
-        tip:'Convert eV to J (× $1.60 \\times 10^{-19}$) before using $E = hc/\\lambda$. Energy levels are negative because 0 is the free (ionised) electron.' }
+        tip:'Convert eV to J (× $1.60 \\times 10^{-19}$) before using $E = hc/\\lambda$. Energy levels are negative because 0 is the free (ionised) electron.' },
+{ title:'Electrons as waves', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>Electrons are accelerated from rest through a p.d. of $150\\text{ V}$. (a) Calculate their de Broglie wavelength. [3] (b) Explain why a beam of these electrons is diffracted by a thin layer of graphite, where atoms are about $10^{-10}\\text{ m}$ apart. [1]</p>`,
+        a:`<p>(a) Kinetic energy gained $= eV$, and $E_k = \\dfrac{p^2}{2m}$, so $p = \\sqrt{2meV}$.</p>
+        <p>$p = \\sqrt{2 \\times 9.11\\times10^{-31} \\times 1.60\\times10^{-19} \\times 150} = 6.61\\times10^{-24}\\text{ kg m s}^{-1}$.</p>
+        <p>$\\lambda = \\dfrac{h}{p} = \\dfrac{6.63\\times10^{-34}}{6.61\\times10^{-24}} = 1.0\\times10^{-10}\\text{ m}$.</p>
+        <p>(b) The wavelength is about the same as the gap between the atoms, and diffraction is strongest when the gap is similar to the wavelength.</p>`,
+        tip:'Raising the p.d. speeds the electrons up, which shortens the wavelength, so the diffraction rings get smaller.' }
     ], // end examples
   });
 })();

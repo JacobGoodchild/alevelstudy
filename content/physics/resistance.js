@@ -94,7 +94,13 @@
         q:`<p>(a) State what is meant by a superconductor. [1] (b) Sketch a graph of resistance against temperature for a superconducting metal and label its key feature. [2]</p>`,
         a:`<p><b>(a)</b> A material whose resistance becomes <b>exactly zero</b> below a certain temperature (its critical temperature, $T_c$).</p>
         <p><b>(b)</b> Resistance falls gradually as temperature falls (like any metal), then drops <b>suddenly to zero</b> at $T_c$ and stays at zero below it. Label $T_c$ on the temperature axis.</p>`,
-        tip:'The drop is vertical at $T_c$ — not a smooth curve to zero. Uses: MRI magnets, particle accelerators, lossless power cables.' }
+        tip:'The drop is vertical at $T_c$ — not a smooth curve to zero. Uses: MRI magnets, particle accelerators, lossless power cables.' },
+{ title:'Designing a heater element', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>A heater must give $1000\\text{ W}$ on the $230\\text{ V}$ mains. It is made from nichrome wire of diameter $0.40\\text{ mm}$ and resistivity $1.1\\times10^{-6}\\text{ Ω m}$. Calculate the length of wire needed.</p>`,
+        a:`<p>Resistance needed: $P = \\dfrac{V^2}{R} \\Rightarrow R = \\dfrac{230^2}{1000} = 52.9\\text{ Ω}$.</p>
+        <p>Cross-sectional area: $A = \\pi r^2 = \\pi(0.20\\times10^{-3})^2 = 1.26\\times10^{-7}\\text{ m}^2$.</p>
+        <p>$R = \\dfrac{\\rho l}{A} \\Rightarrow l = \\dfrac{RA}{\\rho} = \\dfrac{52.9 \\times 1.26\\times10^{-7}}{1.1\\times10^{-6}} = 6.0\\text{ m}$.</p>`,
+        tip:'Halve the diameter to get the radius, and turn mm into m before squaring. Both slips are very common.' }
     ], // end examples
   });
 })();

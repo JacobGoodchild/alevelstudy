@@ -79,7 +79,13 @@
         <li>A student says that however many resistors are added in parallel, the current can never exceed $3.0\\text{ A}$. Discuss whether this is correct. [2]</li></ol>`,
         a:`<p><b>(a)</b> Total resistance $= \\dfrac{12}{2.0} = 6.0\\text{ Ω}$, so the parallel group is $6.0 - 4.0 = 2.0\\text{ Ω}$. $N$ identical resistors in parallel: $\\dfrac{24}{N} = 2.0 \\Rightarrow N = 12$.</p>
         <p><b>(b)</b> Correct. Adding more parallel resistors makes the group’s resistance tend to zero, but the $4.0\\text{ Ω}$ series resistor is always there. The current tends to $\\dfrac{12}{4.0} = 3.0\\text{ A}$ but never quite reaches it.</p>`,
-        tip:'$N$ identical resistors $R$ in parallel give $R/N$ — quicker than adding reciprocals.' }
+        tip:'$N$ identical resistors $R$ in parallel give $R/N$ — quicker than adding reciprocals.' },
+{ title:'A voltmeter that changes the reading', marks:4, source:'In the style of Eduqas Component 2',
+        q:`<p>Two $10\\text{ kΩ}$ resistors are in series across a $12\\text{ V}$ supply of negligible internal resistance. A voltmeter of resistance $10\\text{ kΩ}$ is connected across one of them. (a) Calculate the voltmeter reading. [3] (b) Explain why a good voltmeter should have a very high resistance. [1]</p>`,
+        a:`<p>(a) The voltmeter and the resistor it is across are in parallel: $\\left(\\dfrac1{10} + \\dfrac1{10}\\right)^{-1} = 5.0\\text{ kΩ}$.</p>
+        <p>The circuit is now 10 kΩ in series with 5.0 kΩ, so the reading is $12 \\times \\dfrac{5.0}{10 + 5.0} = 4.0\\text{ V}$ (not the 6.0 V there was before the meter was connected).</p>
+        <p>(b) A very high resistance draws almost no current, so the parallel combination is almost unchanged and the meter barely disturbs the p.d. it is measuring.</p>`,
+        tip:'Any meter becomes part of the circuit. Redraw the circuit with the meter as a resistor and work it out from there.' }
     ], // end examples
   });
 })();

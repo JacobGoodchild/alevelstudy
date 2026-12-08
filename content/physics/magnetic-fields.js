@@ -82,7 +82,13 @@
         q:`<p>(a) Explain how a Hall voltage is set up across a thin slice of semiconductor carrying a current in a magnetic field. [3] (b) Explain why the Hall voltage is proportional to $B$ if the current is kept constant. [1]</p>`,
         a:`<p><b>(a)</b> The charge carriers move along the slice. The magnetic field exerts a force $Bqv$ on them at right angles to their motion (Fleming’s left-hand rule), pushing them to one side. Charge builds up on that side (and the opposite charge on the other side), creating a p.d. and an electric field across the slice. This builds up until the electric force $qE$ balances the magnetic force: a steady Hall voltage.</p>
         <p><b>(b)</b> At balance $qV_H/d = Bqv$, so $V_H = Bvd$. With constant current the drift velocity $v$ is constant, so $V_H \\propto B$.</p>`,
-        tip:'Semiconductors are used because they have far fewer charge carriers (small $n$), so $v$ and $V_H$ are much bigger than in a metal.' }
+        tip:'Semiconductors are used because they have far fewer charge carriers (small $n$), so $v$ and $V_H$ are much bigger than in a metal.' },
+{ title:'Force between two parallel wires', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>Two long, straight, parallel wires are $5.0\\text{ cm}$ apart in air. One carries $4.0\\text{ A}$ and the other $6.0\\text{ A}$, in the same direction. ($\\mu_0 = 4\\pi\\times10^{-7}\\text{ H m}^{-1}$) Calculate the force on each metre of the second wire, and state whether the wires attract or repel.</p>`,
+        a:`<p>Field of the first wire at the second: $B = \\dfrac{\\mu_0 I}{2\\pi a} = \\dfrac{4\\pi\\times10^{-7} \\times 4.0}{2\\pi \\times 0.050} = 1.6\\times10^{-5}\\text{ T}$.</p>
+        <p>Force per metre on the second wire: $\\dfrac{F}{l} = BI = 1.6\\times10^{-5} \\times 6.0 = 9.6\\times10^{-5}\\text{ N m}^{-1}$.</p>
+        <p>Currents in the same direction attract.</p>`,
+        tip:'By Newton’s third law the first wire feels exactly the same size of force, even though the currents are different.' }
     ], // end examples
   });
 })();
