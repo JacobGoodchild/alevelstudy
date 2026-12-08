@@ -1,5 +1,5 @@
-1|hardware-software|Classifying types of software; operating systems and translators
-2|representing-data|Sampled sound: finding the sample resolution; Nyquist and MIDI
+1|hardware-software|Classifying types of software; the OS allocating I/O devices; low-level vs high-level languages
+2|representing-data|Sampled sound: sample resolution; how an ADC works; sound file quality; MIDI vs sampled sound
 3|assembly-io|How an optical disk works, and why modern computers rarely have one (extended answer)
 4|consequences|Why laws about computer use are hard to write and enforce
 5|communication|Why client-server suits a school better than peer-to-peer
@@ -8,7 +8,7 @@
 8|internet|IPv4 address shortage: public and private addresses, NAT and DHCP
 9|logic coding|Logic circuit working on the ASCII code of a character
 10|representing-data|Why data is compressed; run length encoding vs dictionary-based methods
-11|functional|Fibonacci sequence written as a function in a functional language
+11|functional|Fibonacci as a function in a functional language: function types, why the recursion is slow, partial function application
 12|binary|Normalised floating point with an 8-bit mantissa and 6-bit exponent
 13|logic|Simplifying a Boolean expression using Boolean algebra
 14|assembly-io|Assembly language program that controls a robot using bitwise operations

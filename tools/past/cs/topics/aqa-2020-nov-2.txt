@@ -1,11 +1,11 @@
 1|representing-data|Sampled sound: working out the storage needed from sample rate and resolution
-2|binary|Fixed point vs floating point; normalised floating point with a 7-bit mantissa and 5-bit exponent
-3|organisation|Von Neumann architecture: labelling the components and buses inside a computer
+2|binary|Fixed vs floating point; normalised floating point with a 7-bit mantissa and 5-bit exponent: convert, range and rounding
+3|organisation hardware-software|Von Neumann components and buses; addressable memory; Harvard architecture; the fetch stage; interrupts; hardware vs software
 4|databases internet|Estate agency website: CRUD and REST, JSON vs XML, composite keys and an SQL query
 5|internet communication|Two LANs linked over the Internet: subnets, IP addresses, routing and an email server
-6|logic|Identifying logic gates from truth tables; drawing and simplifying circuits
+6|logic|Logic gates from truth tables; completing a circuit’s truth table; simplifying with Boolean algebra
 7|number-systems|Number sets: integers, rationals, reals, irrationals and naturals
 8|assembly-io databases|Warehouse stock: RFID tags vs barcodes, and updating the stock database with SQL
-9|assembly-io organisation|Machine code instruction format: addressable memory and addressing modes
+9|assembly-io organisation representing-data|Machine code instruction format and addressing modes; then the Vernam and Caesar ciphers
 10|consequences|Social media using algorithms to choose news stories: moral, ethical and legal issues (essay)
-11|functional|Lists in functional programming: head and tail, and tracing a recursive function
+11|functional|Functional programming: head and tail of a list, tracing a recursive function, and higher-order functions

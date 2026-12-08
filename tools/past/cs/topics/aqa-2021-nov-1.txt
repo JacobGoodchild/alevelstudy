@@ -1,12 +1,12 @@
 1|algorithms|Bubble sort: showing the list after each of three passes
-2|graphs-trees data-structures|Binary tree stored in three arrays: definitions and traversals
+2|graphs-trees data-structures programming|Binary tree stored in three arrays: definition, a traversal, and a recursive subroutine (base case, iterative version)
 3|abstraction|What procedural decomposition means
 4|graphs-trees|Steps for adding a record to a hash table
 5|algorithms data-structures|Reverse Polish Notation: advantages, and evaluating it with a stack
-6|fsm-languages|Finite state machine: completing a state transition table
+6|fsm-languages|Finite state machine: state transition table, then a matching regular expression
 7|programming|Write a program: Harshad numbers (divisible by the sum of their digits)
 8|programming|Skeleton Program: using coordinates instead of a list index to choose a tile
-9|oop programming|Skeleton Program: piece classes, attribute access and game rules
+9|oop programming|Skeleton Program: piece classes, private attributes, game rules, and what polymorphism means
 10|programming|Skeleton Program: exception handling in the LoadGame subroutine
 11|programming|Skeleton Program: how GetDistanceToTileT works out distances
 12|programming|Skeleton Program: changing the victory point scoring

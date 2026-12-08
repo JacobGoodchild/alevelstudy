@@ -1,10 +1,10 @@
 1|complexity|Big-O time complexity of common searching and sorting algorithms
-2|data-structures|Circular queue in an array: removing an item, and static vs dynamic structures
+2|data-structures|Circular queue in an array; static vs dynamic structures; stack peek and pop; reversing a queue with a stack
 3|abstraction|Logic puzzle: working out which statement is true
-4|algorithms complexity|Dijkstra’s algorithm: true/false statements and tracing it on a graph
+4|algorithms complexity graphs-trees programming|Dijkstra true/false statements; tracing a recursive graph traversal subroutine and saying what it does
 5|programming|Write a program: swap the order of the vowels in a string
-6|oop|Skeleton Program: reading a class diagram (relationships and identifiers)
-7|oop programming|Skeleton Program: the Shuffle subroutine in CardCollection
+6|oop|Skeleton Program: class diagram relationships, private vs protected attributes, and overriding
+7|oop programming graphs-trees|Skeleton Program: the Shuffle subroutine; why not a set; using a hash table or dictionary instead of a list
 8|programming abstraction|Skeleton Program: hierarchy chart and named constants
 9|programming|Skeleton Program: subroutines that use external data files
 10|fsm-languages|Writing a regular expression that matches D or P

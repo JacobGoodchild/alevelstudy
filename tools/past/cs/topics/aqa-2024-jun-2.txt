@@ -1,11 +1,11 @@
 1|consequences hardware-software|Measures to reduce the threat from viruses
 2|representing-data number-systems|Digital camera images: file size, storage, analogue-to-digital, run length encoding
-3|organisation communication|Buses inside a computer, synchronous transmission and peripherals
+3|organisation communication|Address, data and control buses; synchronous transmission; USB and peripherals; memory addressable by a 36-line bus
 4|binary|Fixed and floating point: true statements, conversions, normalisation and range
 5|assembly-io internet|File server: how a hard disk stores data and how TCP/IP layers send it (extended answer)
-6|logic|Drawing a logic circuit from a Boolean expression; the D-type flip-flop
-7|internet communication|A home web server: URLs, DNS, ports, IP addresses and Wi-Fi security
-8|databases|Shop database: relations, SQL queries and client-server transactions
+6|logic|Drawing a logic circuit from a Boolean expression; the D-type flip-flop; simplifying with Boolean algebra
+7|internet communication|A home web server: URLs and domain names, port forwarding, NAT and IPv6, client–server communication
+8|databases|Shop database: SQL insert and update queries, concurrent access by many users, and normalisation
 9|consequences|Using AI to diagnose medical conditions: moral, ethical and legal issues (essay)
-10|assembly-io|Tracing an assembly language program written in the AQA instruction set
+10|assembly-io hardware-software|Tracing an AQA assembly language program; advantages of assembly language; imperative high-level languages
 11|functional big-data|Function types (co-domain) and why functional code suits distributed processing

@@ -135,7 +135,7 @@
 2,
 0,
 "hardware-software",
-"Classifying types of software; operating systems and translators"
+"Classifying types of software; the OS allocating I/O devices; low-level vs high-level languages"
 ],
 [
 "aqa-2025-jun-2",
@@ -144,7 +144,7 @@
 5,
 0,
 "representing-data",
-"Sampled sound: finding the sample resolution; Nyquist and MIDI"
+"Sampled sound: sample resolution; how an ADC works; sound file quality; MIDI vs sampled sound"
 ],
 [
 "aqa-2025-jun-2",
@@ -225,7 +225,7 @@
 28,
 0,
 "functional",
-"Fibonacci sequence written as a function in a functional language"
+"Fibonacci as a function in a functional language: function types, why the recursion is slow, partial function application"
 ],
 [
 "aqa-2025-jun-2",
@@ -279,7 +279,7 @@
 7,
 10,
 "organisation communication",
-"Buses inside a computer, synchronous transmission and peripherals"
+"Address, data and control buses; synchronous transmission; USB and peripherals; memory addressable by a 36-line bus"
 ],
 [
 "aqa-2024-jun-2",
@@ -306,7 +306,7 @@
 18,
 19,
 "logic",
-"Drawing a logic circuit from a Boolean expression; the D-type flip-flop"
+"Drawing a logic circuit from a Boolean expression; the D-type flip-flop; simplifying with Boolean algebra"
 ],
 [
 "aqa-2024-jun-2",
@@ -315,7 +315,7 @@
 21,
 22,
 "internet communication",
-"A home web server: URLs, DNS, ports, IP addresses and Wi-Fi security"
+"A home web server: URLs and domain names, port forwarding, NAT and IPv6, client–server communication"
 ],
 [
 "aqa-2024-jun-2",
@@ -324,7 +324,7 @@
 26,
 27,
 "databases",
-"Shop database: relations, SQL queries and client-server transactions"
+"Shop database: SQL insert and update queries, concurrent access by many users, and normalisation"
 ],
 [
 "aqa-2024-jun-2",
@@ -341,8 +341,8 @@
 11,
 34,
 33,
-"assembly-io",
-"Tracing an assembly language program written in the AQA instruction set"
+"assembly-io hardware-software",
+"Tracing an AQA assembly language program; advantages of assembly language; imperative high-level languages"
 ],
 [
 "aqa-2024-jun-2",
@@ -369,7 +369,7 @@
 3,
 7,
 "data-structures",
-"Circular queue in an array: removing an item, and static vs dynamic structures"
+"Circular queue in an array; static vs dynamic structures; stack peek and pop; reversing a queue with a stack"
 ],
 [
 "aqa-2022-jun-1",
@@ -386,8 +386,8 @@
 15,
 5,
 10,
-"algorithms complexity",
-"Dijkstra’s algorithm: true/false statements and tracing it on a graph"
+"algorithms complexity graphs-trees programming",
+"Dijkstra true/false statements; tracing a recursive graph traversal subroutine and saying what it does"
 ],
 [
 "aqa-2022-jun-1",
@@ -405,7 +405,7 @@
 12,
 17,
 "oop",
-"Skeleton Program: reading a class diagram (relationships and identifiers)"
+"Skeleton Program: class diagram relationships, private vs protected attributes, and overriding"
 ],
 [
 "aqa-2022-jun-1",
@@ -413,8 +413,8 @@
 6,
 14,
 18,
-"oop programming",
-"Skeleton Program: the Shuffle subroutine in CardCollection"
+"oop programming graphs-trees",
+"Skeleton Program: the Shuffle subroutine; why not a set; using a hash table or dictionary instead of a list"
 ],
 [
 "aqa-2022-jun-1",
@@ -494,8 +494,8 @@
 15,
 4,
 7,
-"graphs-trees data-structures",
-"Binary tree stored in three arrays: definitions and traversals"
+"graphs-trees data-structures programming",
+"Binary tree stored in three arrays: definition, a traversal, and a recursive subroutine (base case, iterative version)"
 ],
 [
 "aqa-2021-nov-1",
@@ -531,7 +531,7 @@
 8,
 11,
 "fsm-languages",
-"Finite state machine: completing a state transition table"
+"Finite state machine: state transition table, then a matching regular expression"
 ],
 [
 "aqa-2021-nov-1",
@@ -558,7 +558,7 @@
 11,
 15,
 "oop programming",
-"Skeleton Program: piece classes, attribute access and game rules"
+"Skeleton Program: piece classes, private attributes, game rules, and what polymorphism means"
 ],
 [
 "aqa-2021-nov-1",
@@ -630,7 +630,7 @@
 3,
 0,
 "binary",
-"Fixed point vs floating point; normalised floating point with a 7-bit mantissa and 5-bit exponent"
+"Fixed vs floating point; normalised floating point with a 7-bit mantissa and 5-bit exponent: convert, range and rounding"
 ],
 [
 "aqa-2020-nov-2",
@@ -638,8 +638,8 @@
 12,
 6,
 0,
-"organisation",
-"Von Neumann architecture: labelling the components and buses inside a computer"
+"organisation hardware-software",
+"Von Neumann components and buses; addressable memory; Harvard architecture; the fetch stage; interrupts; hardware vs software"
 ],
 [
 "aqa-2020-nov-2",
@@ -666,7 +666,7 @@
 18,
 0,
 "logic",
-"Identifying logic gates from truth tables; drawing and simplifying circuits"
+"Logic gates from truth tables; completing a circuit’s truth table; simplifying with Boolean algebra"
 ],
 [
 "aqa-2020-nov-2",
@@ -692,8 +692,8 @@
 8,
 27,
 0,
-"assembly-io organisation",
-"Machine code instruction format: addressable memory and addressing modes"
+"assembly-io organisation representing-data",
+"Machine code instruction format and addressing modes; then the Vernam and Caesar ciphers"
 ],
 [
 "aqa-2020-nov-2",
@@ -711,7 +711,7 @@
 34,
 0,
 "functional",
-"Lists in functional programming: head and tail, and tracing a recursive function"
+"Functional programming: head and tail of a list, tracing a recursive function, and higher-order functions"
 ]
 ]
 });
