@@ -1,11 +1,11 @@
 1|representing-data|Sampled sound: working out the storage needed from sample rate and resolution
 2|binary|Fixed point vs floating point; normalised floating point with a 7-bit mantissa and 5-bit exponent
 3|organisation|Von Neumann architecture: labelling the components and buses inside a computer
-4|databases consequences|Estate agency website built on a relational database: SQL and dynamic web pages
+4|databases internet|Estate agency website: CRUD and REST, JSON vs XML, composite keys and an SQL query
 5|internet communication|Two LANs linked over the Internet: subnets, IP addresses, routing and an email server
 6|logic|Identifying logic gates from truth tables; drawing and simplifying circuits
 7|number-systems|Number sets: integers, rationals, reals, irrationals and naturals
-8|assembly-io|Warehouse pallets: choosing how to label and track products (barcodes, RFID and similar)
+8|assembly-io databases|Warehouse stock: RFID tags vs barcodes, and updating the stock database with SQL
 9|assembly-io organisation|Machine code instruction format: addressable memory and addressing modes
 10|consequences|Social media using algorithms to choose news stories: moral, ethical and legal issues (essay)
 11|functional|Lists in functional programming: head and tail, and tracing a recursive function

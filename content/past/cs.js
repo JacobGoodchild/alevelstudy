@@ -647,8 +647,8 @@
 10,
 10,
 0,
-"databases consequences",
-"Estate agency website built on a relational database: SQL and dynamic web pages"
+"databases internet",
+"Estate agency website: CRUD and REST, JSON vs XML, composite keys and an SQL query"
 ],
 [
 "aqa-2020-nov-2",
@@ -683,8 +683,8 @@
 10,
 24,
 0,
-"assembly-io",
-"Warehouse pallets: choosing how to label and track products (barcodes, RFID and similar)"
+"assembly-io databases",
+"Warehouse stock: RFID tags vs barcodes, and updating the stock database with SQL"
 ],
 [
 "aqa-2020-nov-2",
