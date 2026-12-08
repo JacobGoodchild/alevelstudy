@@ -89,7 +89,14 @@
         a:`<p><b>Thinking distance</b> (constant speed): $20 \\times 0.70 = 14\\text{ m}$.</p>
         <p><b>Braking distance</b>: $v^2 = u^2 + 2ax \\Rightarrow 0 = 20^2 - 2(6.5)x \\Rightarrow x = \\dfrac{400}{13} = 30.8\\text{ m}$.</p>
         <p>Total $= 14 + 30.8 = 45\\text{ m}$.</p>`,
-        tip:'Split the motion into stages. suvat only works while the acceleration is constant, and it is zero during the reaction time.' }
+        tip:'Split the motion into stages. suvat only works while the acceleration is constant, and it is zero during the reaction time.' },
+{ title:'Catching up', marks:4, source:'In the style of Eduqas Component 1',
+        q:`<p>Car A passes a parked car B at a steady $15\\text{ m s}^{-1}$. At that instant B sets off from rest with a uniform acceleration of $2.5\\text{ m s}^{-2}$. Calculate (a) the time B takes to catch A [3] (b) B’s speed when it does. [1]</p>`,
+        a:`<p>(a) When B catches A they have gone the same distance in the same time $t$.</p>
+        <p>A: $s = 15t$. B: $s = \\tfrac12(2.5)t^2 = 1.25t^2$.</p>
+        <p>$15t = 1.25t^2 \\Rightarrow t = \\dfrac{15}{1.25} = 12\\text{ s}$ (the other root, $t = 0$, is the start). They meet $15 \\times 12 = 180\\text{ m}$ on.</p>
+        <p>(b) $v = u + at = 0 + 2.5 \\times 12 = 30\\text{ m s}^{-1}$.</p>`,
+        tip:'Write one distance equation for each object, using the same $t$, and set them equal. B is going twice as fast as A when it catches up: worth remembering as a check.' }
     ], // end examples
   });
 })();

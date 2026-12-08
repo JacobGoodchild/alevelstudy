@@ -107,7 +107,13 @@
         a:`<p>$\\dfrac1C = \\dfrac14 + \\dfrac16 = \\dfrac5{12} \\Rightarrow C = 2.4\\text{ μF}$.</p>
         <p>In series every capacitor has the <b>same</b> charge: $Q = CV = 2.4\\times10^{-6}\\times12 = 28.8\\text{ μC} \\approx 29\\text{ μC}$.</p>
         <p>$V_4 = \\dfrac{28.8}{4.0} = 7.2\\text{ V}$, $V_6 = \\dfrac{28.8}{6.0} = 4.8\\text{ V}$ (they add to 12 V ✓).</p>`,
-        tip:'Capacitors combine the opposite way to resistors. The smaller capacitor gets the bigger p.d.' }
+        tip:'Capacitors combine the opposite way to resistors. The smaller capacitor gets the bigger p.d.' },
+{ title:'Finding C from a discharge', marks:5, source:'In the style of Eduqas Component 2',
+        q:`<p>A capacitor discharges through a $100\\text{ kΩ}$ resistor. The p.d. across it falls from $9.0\\text{ V}$ to $3.0\\text{ V}$ in $20\\text{ s}$. Calculate (a) the capacitance [3] (b) the energy the capacitor loses in this time. [2]</p>`,
+        a:`<p>(a) $V = V_0e^{-t/RC}$, so $\\ln\\dfrac{V_0}{V} = \\dfrac{t}{RC}$.</p>
+        <p>$RC = \\dfrac{20}{\\ln(9.0/3.0)} = \\dfrac{20}{1.099} = 18.2\\text{ s}$, so $C = \\dfrac{18.2}{1.00\\times10^{5}} = 1.8\\times10^{-4}\\text{ F}$ ($180\\text{ μF}$).</p>
+        <p>(b) $\\Delta U = \\tfrac12C(V_0^2 - V^2) = \\tfrac12(1.82\\times10^{-4})(81 - 9) = 6.6\\times10^{-3}\\text{ J}$.</p>`,
+        tip:'Energy goes with $V^2$: the p.d. fell to a third, so the energy left is only a ninth of what it started with.' }
     ], // end examples
   });
 })();

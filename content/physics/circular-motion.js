@@ -74,7 +74,13 @@
         <p><b>(b)</b> Radius $r = 0.80\\sin30^\\circ = 0.40\\text{ m}$. The horizontal part of the tension provides the centripetal force:</p>
         <p>$T\\sin30^\\circ = m\\omega^2 r \\Rightarrow \\omega^2 = \\dfrac{1.70 \\times 0.5}{0.15 \\times 0.40} = 14.2 \\Rightarrow \\omega = 3.76\\text{ rad s}^{-1}$.</p>
         <p>Period $= \\dfrac{2\\pi}{\\omega} = 1.67\\text{ s}$.</p>`,
-        tip:'The radius of the circle is $L\\sin\\theta$, not the string length. Using $L$ as the radius is the most common slip.' }
+        tip:'The radius of the circle is $L\\sin\\theta$, not the string length. Using $L$ as the radius is the most common slip.' },
+{ title:'Swinging a bucket over your head', marks:3, source:'In the style of Eduqas Component 1',
+        q:`<p>A bucket of water is swung in a vertical circle of radius $0.90\\text{ m}$. Explain why the water stays in at the top if the bucket moves fast enough, and calculate the minimum speed at the top.</p>`,
+        a:`<p>At the top, the resultant force must point down, towards the centre, and equal $\\dfrac{mv^2}{r}$. Weight provides some or all of it; the bucket pushes down on the water for the rest.</p>
+        <p>At the minimum speed the bucket pushes with zero force, so weight alone is enough: $mg = \\dfrac{mv^2}{r}$.</p>
+        <p>$v = \\sqrt{gr} = \\sqrt{9.81 \\times 0.90} = 3.0\\text{ m s}^{-1}$. Any slower and gravity pulls the water into a tighter curve than the bucket follows, so it falls out.</p>`,
+        tip:'The mass cancels, so the answer is the same for a full or half-full bucket.' }
     ], // end examples
   });
 })();

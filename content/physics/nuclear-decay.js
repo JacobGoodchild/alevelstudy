@@ -88,7 +88,13 @@
       { title:'Radon in homes', marks:3, source:'In the style of Eduqas Component 3 (evaluate/risk)',
         q:`<p>Radon gas is an alpha emitter that seeps into some houses. Explain why radon is more dangerous when breathed in than an alpha source outside the body.</p>`,
         a:`<p>Alpha particles are strongly ionising but have a very short range (a few cm of air) and are stopped by the dead outer layer of skin — so outside the body they do little harm. Breathed in, the radon decays <b>inside</b> the lungs, right next to living cells; all the ionising energy is deposited there, damaging DNA and raising the risk of cancer.</p>`,
-        tip:'Ionising power and penetration are opposite: alpha is the most dangerous inside, the least dangerous outside.' }
+        tip:'Ionising power and penetration are opposite: alpha is the most dangerous inside, the least dangerous outside.' },
+{ title:'Activity from a mass', marks:4, source:'In the style of Eduqas Component 3',
+        q:`<p>A hospital sample contains $1.0\\text{ μg}$ of iodine-131 (half-life $8.02$ days). Calculate its activity. ($1\\text{ u} = 1.66\\times10^{-27}\\text{ kg}$)</p>`,
+        a:`<p>Number of nuclei: $N = \\dfrac{1.0\\times10^{-9}\\text{ kg}}{131 \\times 1.66\\times10^{-27}\\text{ kg}} = 4.6\\times10^{15}$.</p>
+        <p>Decay constant: $\\lambda = \\dfrac{\\ln 2}{T_{1/2}} = \\dfrac{0.693}{8.02 \\times 86\\,400\\text{ s}} = 1.0\\times10^{-6}\\text{ s}^{-1}$.</p>
+        <p>$A = \\lambda N = 1.0\\times10^{-6} \\times 4.6\\times10^{15} = 4.6\\times10^{9}\\text{ Bq}$.</p>`,
+        tip:'Put the half-life in seconds before working out $\\lambda$, or the activity comes out per day, not in becquerels.' }
     ], // end examples
   });
 })();
