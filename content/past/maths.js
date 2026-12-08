@@ -278,7 +278,7 @@
 4,
 4,
 4,
-14,
+15,
 "trigonometry",
 "Area of a shaded segment of a circle, using radians"
 ],
@@ -287,7 +287,7 @@
 5,
 3,
 5,
-14,
+16,
 "moments",
 "Uniform rectangular lamina held by a hinge: take moments to find a force"
 ],
@@ -935,7 +935,7 @@
 16,
 12,
 11,
-24,
+30,
 "integration",
 "Separate variables and use partial fractions to solve a differential equation (detailed reasoning)"
 ],
@@ -1079,7 +1079,7 @@
 16,
 2,
 11,
-24,
+25,
 "algebra",
 "Comprehension: show two algebraic expressions are equivalent"
 ],
@@ -1088,7 +1088,7 @@
 17,
 3,
 11,
-24,
+26,
 "differentiation coordinate-geometry",
 "Comprehension: equation of the normal to y = x² at a general point"
 ],
@@ -1097,7 +1097,7 @@
 18,
 2,
 11,
-24,
+26,
 "coordinate-geometry",
 "Comprehension: a student’s investigation of where tangents to a quadratic meet"
 ],
@@ -1160,7 +1160,7 @@
 7,
 7,
 6,
-14,
+15,
 "coordinate-geometry algebra",
 "A line meeting a quadratic curve: exact distance between the two points"
 ],
@@ -1457,7 +1457,7 @@
 7,
 6,
 7,
-15,
+18,
 "trigonometry differentiation",
 "Wire bent into a sector: maximise the area (radians)"
 ],
@@ -1511,7 +1511,7 @@
 13,
 4,
 10,
-23,
+24,
 "sequences-series proof",
 "Comprehension: prove Euler’s formula gives the exact sum of squares"
 ],
@@ -1529,7 +1529,7 @@
 15,
 2,
 10,
-25,
+26,
 "sequences-series",
 "Comprehension: show the error in an approximation is under 1.5%"
 ],
@@ -1565,7 +1565,7 @@
 4,
 4,
 4,
-8,
+10,
 "sequences-series",
 "Binomial expansion of a fraction for small x"
 ],
@@ -1619,7 +1619,7 @@
 10,
 8,
 8,
-16,
+17,
 "trigonometry",
 "Triangle of hinged rods and elastic: cosine rule and the area as θ changes"
 ],
@@ -1880,7 +1880,7 @@
 9,
 2,
 8,
-15,
+17,
 "differentiation",
 "Comprehension: show two curves have the same gradient at the origin"
 ],
@@ -1889,7 +1889,7 @@
 10,
 5,
 8,
-15,
+17,
 "differentiation numerical-methods",
 "Comprehension: a stationary point near x = 3 (detailed reasoning)"
 ],
@@ -2096,7 +2096,7 @@
 8,
 4,
 5,
-8,
+9,
 "normal",
 "A linear transformation of a Normal variable: new mean and variance"
 ],
@@ -2231,7 +2231,7 @@
 7,
 3,
 6,
-10,
+11,
 "integration",
 "Integration by parts: x cos 2x"
 ],
@@ -2303,7 +2303,7 @@
 15,
 4,
 8,
-16,
+17,
 "trigonometry proof",
 "Comprehension: prove arctan 1 + arctan 2 + arctan 3 = π"
 ],
@@ -2339,7 +2339,7 @@
 4,
 5,
 4,
-7,
+8,
 "differentiation",
 "Find a second derivative"
 ],
@@ -2564,7 +2564,7 @@
 14,
 8,
 16,
-15,
+17,
 "trigonometry integration",
 "Area between two trig curves (detailed reasoning)"
 ],
@@ -2717,7 +2717,7 @@
 4,
 3,
 4,
-7,
+8,
 "moments",
 "Beam resting on two supports: can a person stand at the end without it tipping?"
 ],
@@ -3050,7 +3050,7 @@
 10,
 4,
 7,
-14,
+15,
 "differentiation exp-log",
 "Show a function with eˣ is increasing for all x"
 ],
@@ -3059,7 +3059,7 @@
 11,
 6,
 7,
-14,
+16,
 "integration",
 "Integrate using the substitution u = 1 + √x"
 ],
@@ -3185,7 +3185,7 @@
 10,
 8,
 6,
-11,
+12,
 "integration",
 "Area between y = (k − x) ln x and the x-axis, by parts"
 ],

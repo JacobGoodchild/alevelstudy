@@ -279,7 +279,7 @@
 5,
 6,
 12,
-10,
+12,
 "photons practical-skills",
 "Using LEDs to measure the Planck constant (6-mark extended answer)"
 ],
@@ -531,7 +531,7 @@
 6,
 5,
 14,
-10,
+11,
 "particles",
 "Electron capture in aluminium-26: which force, and conservation laws"
 ],

@@ -302,7 +302,7 @@
 3,
 5,
 2,
-12,
+13,
 "series",
 "Standard sums: show Σ r(r + 2) has a given form"
 ],
@@ -617,7 +617,7 @@
 4,
 4,
 2,
-12,
+13,
 "calculus",
 "Volume of revolution of a region under a curve about the x-axis"
 ],
@@ -1031,7 +1031,7 @@
 16,
 10,
 6,
-25,
+26,
 "vectors-3d",
 "Point equidistant from a plane and a line: find an unknown"
 ],
@@ -1256,7 +1256,7 @@
 7,
 9,
 3,
-9,
+10,
 "calculus algebra-roots",
 "Partial fractions then an integral equal to ln 2 (detailed reasoning)"
 ],
@@ -1553,7 +1553,7 @@
 7,
 6,
 3,
-10,
+11,
 "proof series",
 "Induction on a sum involving powers of 2"
 ],
@@ -1598,7 +1598,7 @@
 12,
 4,
 4,
-16,
+17,
 "complex-basics proof",
 "Rhombus on an Argand diagram: prove a result about arguments"
 ],
@@ -1607,7 +1607,7 @@
 13,
 7,
 4,
-16,
+17,
 "differential-equations",
 "Second-order differential equation with an exponential right-hand side"
 ],
@@ -1625,7 +1625,7 @@
 15,
 6,
 5,
-18,
+20,
 "matrices vectors-3d",
 "Three planes forming a sheaf: find two constants"
 ],
@@ -1661,7 +1661,7 @@
 2,
 7,
 3,
-4,
+5,
 "fm-forces",
 "Ladder-type beam against a smooth wall on rough ground: limiting friction"
 ],
@@ -1922,7 +1922,7 @@
 14,
 11,
 6,
-13,
+15,
 "differential-equations",
 "Simultaneous first-order differential equations"
 ],
@@ -1967,7 +1967,7 @@
 3,
 9,
 3,
-7,
+8,
 "fm-forces work-energy-power",
 "Magnitude of a resultant vector force; a car slowing under a resistance of that size: possible values of c, then power"
 ],
@@ -1985,7 +1985,7 @@
 5,
 13,
 4,
-8,
+9,
 "fm-forces centre-of-mass",
 "Rod resting on rough ground with a mass at one end: equilibrium and friction"
 ],
@@ -1994,7 +1994,7 @@
 6,
 17,
 5,
-8,
+11,
 "momentum-impulse",
 "Curling stones on ice: collisions and coefficient of restitution"
 ],
@@ -2057,7 +2057,7 @@
 2,
 5,
 2,
-7,
+8,
 "recurrence",
 "Verify the particular solution of a non-linear recurrence relation"
 ],

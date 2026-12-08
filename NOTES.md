@@ -86,3 +86,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - Physics: all 77 descriptions checked part by part against the papers and rewritten to mention every part (many only described part (a)). Topic tags widened where a later part covers another topic.
 - Spot-checks: 12 Further Maths (1 wrong: 2020 CP Q9, fixed), 12 Maths (1 wording slip, fixed), 2 CS (topic tags widened).
 - Further Maths: all 236 checked against the papers (12 descriptions corrected). Maths: all 363 checked against the papers (8 descriptions corrected). Maths, Further Maths and Physics have now had a full description check and so has CS (18 descriptions widened to cover every part); `tools/past/ocr_parts.py` prints each question beside its description for future checks. `tools/past/fixdesc.py <topics file>` replaces lines by question number from stdin, keeping any marks override.
+
+### Mark-scheme page check (8 Dec 2026)
+- `tools/past/msaudit.py <subject> <papers.json> <pdf dir> [--fix]` checks that each question's mark-scheme page shows that question number, and with `--fix` moves it to the first page that does.
+- Fixed 39 wrong mark-scheme pages (Maths 23, Further Maths 14, Physics 2); these were mostly questions whose page had fallen back to the previous question's page. CS pages all correct. All now pass.
