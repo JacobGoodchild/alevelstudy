@@ -373,6 +373,9 @@ html[data-theme="dark"] .pbtns .btn:not(.primary){color:var(--ink);border-color:
 .pq{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:14px 16px}
 .pq[data-mark="got"]{border-left-color:var(--good)}
 .pq[data-mark="again"]{border-left-color:var(--warn)}
+.pq.picked{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#2b6b6b) 45%,transparent);transition:box-shadow .3s}
+.pq-filter .chip.pick{margin-left:auto}
+@media (max-width:600px){.pq-filter .chip.pick{margin-left:0}}
 .pq-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:15px}
 .pq-h .mk{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--soft);white-space:nowrap}
 .pq-what{margin:8px 0 10px;line-height:1.5}

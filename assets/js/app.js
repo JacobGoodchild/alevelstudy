@@ -414,14 +414,24 @@
         <p class="pq-what">${x.what}</p>
         <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${pastLink(p.qp,x.page)}">Question · page ${x.page} ↗</a><a class="btn" target="_blank" rel="noopener" href="${p.msLabel?p.ms:pastLink(p.ms,x.ms)}">${p.msLabel||'Mark scheme'}${x.ms&&!p.msLabel?' · page '+x.ms:''} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}${p.extra||''}</div>
         ${markBar(id)}</div>`; };
-    const chips = names.length>1 || sorted.length>6 ? `<div class="chips pq-filter" role="group" aria-label="Filter questions"><button type="button" class="chip on" data-f="">All ${sorted.length}</button>${names.map(n=>`<button type="button" class="chip" data-f="${n}">${n}</button>`).join('')}<button type="button" class="chip" data-f="todo">Not done yet</button></div>` : '';
+    const chips = names.length>1 || sorted.length>6 ? `<div class="chips pq-filter" role="group" aria-label="Filter questions"><button type="button" class="chip on" data-f="">All ${sorted.length}</button>${names.map(n=>`<button type="button" class="chip" data-f="${n}">${n}</button>`).join('')}<button type="button" class="chip" data-f="todo">Not got yet</button><button type="button" class="chip" data-f="again">To redo</button><button type="button" class="chip pick" data-pick="1">🎲 Pick one for me</button></div>` : '';
     return `${chips}<div class="past">${groups.map(g=>`<div class="pq-group"><h3 class="pq-yr">${g.series}</h3>${g.items.map(card).join('')}</div>`).join('')}</div>`;
   }
   document.addEventListener('click', e=>{
     const c = e.target.closest('.pq-filter .chip'); if (!c) return;
     const bar = c.parentNode, f = c.dataset.f, root = bar.nextElementSibling;
-    bar.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on', x===c));
-    root.querySelectorAll('.pq').forEach(el=>{ el.hidden = f==='todo' ? el.dataset.mark==='got' : (f && el.dataset.paper!==f); });
+    if (c.dataset.pick){
+      // Random question you haven't marked "got it" yet (any if all are done), among those the filter shows
+      const all = [...root.querySelectorAll('.pq:not([hidden])')], pool = all.filter(el=>el.dataset.mark!=='got');
+      const list = pool.length ? pool : all; if (!list.length) return;
+      const el = list[Math.floor(Math.random()*list.length)];
+      root.querySelectorAll('.pq.picked').forEach(x=>x.classList.remove('picked'));
+      el.classList.add('picked'); el.scrollIntoView({behavior:'smooth', block:'center'});
+      const a = el.querySelector('.pq-links a'); if (a) a.focus({preventScroll:true});
+      return;
+    }
+    bar.querySelectorAll('.chip:not(.pick)').forEach(x=>x.classList.toggle('on', x===c));
+    root.querySelectorAll('.pq').forEach(el=>{ el.hidden = f==='todo' ? el.dataset.mark==='got' : f==='again' ? el.dataset.mark!=='again' : (f && el.dataset.paper!==f); });
     root.querySelectorAll('.pq-group').forEach(g=>{ g.hidden = !g.querySelector('.pq:not([hidden])'); });
   });
   function pastPapers(s){
