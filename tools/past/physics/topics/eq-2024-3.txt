@@ -1,9 +1,9 @@
 1|wave-properties|School railings as a diffraction grating for sound waves
-2|wave-properties|Stationary sound waves between a loudspeaker and a wall
+2|wave-properties|Stationary sound waves between a loudspeaker and a wall: nodes, wavelength, and how stationary and progressive waves differ
 3|refraction|Refraction in a water droplet; a ray entering an optical fibre (critical angle and cladding)
-4|photons|Photocell current and light intensity: the photon explanation
-5|nuclear-decay practical-skills|Modelling radioactive decay by throwing coins: decay constant and half-life
+4|photons|Photocell current and light intensity; work function and the number of photons; photoelectric effect vs Young’s wave evidence
+5|nuclear-decay practical-skills|Modelling radioactive decay by throwing coins: decay constant, half-life, log graphs and error bars
 6|particles|Electron capture in aluminium-26: which force, and conservation laws
-7|magnetic-fields|Field inside a long solenoid; forces on moving charges
-8|induction|Magnet falling slowly through a copper tube: eddy currents and Lenz’s law
-12|energy-environment|Option D: Archimedes’ principle and floating icebergs; wind turbine power output against wind speed
+7|magnetic-fields|Flux density inside a long solenoid; how the Hall voltage arises in a Hall probe, and why a measured value is lower
+8|induction thermal-physics|Magnet falling slowly through a copper tube: eddy currents and Lenz’s law, then the heating of the tube
+12|energy-environment|Option D: Archimedes’ principle and icebergs; wind turbine efficiency; JET fusion output and its difficulties; plasterboard insulation

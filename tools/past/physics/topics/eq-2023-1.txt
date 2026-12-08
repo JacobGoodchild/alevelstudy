@@ -1,8 +1,8 @@
-1|dynamics practical-skills|Finding the weight of a metre ruler using moments: method and uncertainty
-2|resistance energy-concepts|Nichrome heating coil: resistance and power
-3|kinematics dynamics|Skydiver’s velocity–time graph: acceleration, distance and forces
-4|thermal-physics|First law of thermodynamics: correct a student’s definitions and apply it
-5|energy-concepts|Define power; pumping water up a garden water feature
-6|vibrations|Simple pendulum: show it moves with SHM, then energy and damping
-7|kinetic-theory|Why a gas exerts pressure, using momentum; kinetic theory calculations
+1|dynamics practical-skills|Weighing a metre ruler using moments: centre of gravity, principle of moments, then analysing results and uncertainty
+2|resistance energy-concepts thermal-physics|Nichrome heating coil: resistance and power; then measuring specific heat capacity and heat lost to the room
+3|kinematics dynamics|Skydiver near terminal velocity: velocity–time graph, forces; then a discussion of parachutes for spacecraft and aircraft
+4|thermal-physics|First law of thermodynamics: correct a statement, then an isothermal change and work done round a p–V cycle
+5|energy-concepts|Define power; a pump lifting water in a garden water feature: rate of gaining energy, kinetic energy and efficiency
+6|vibrations|Simple pendulum: show it is SHM, use a velocity–time graph for length and energy; describe a forced oscillations investigation
+7|kinetic-theory|Why a gas exerts pressure (momentum); rms speed of three molecules; link the speed of sound to rms speed in nitrogen
 8|orbits gravitational-fields|Comprehension (supermassive black holes article): orbits, dark matter and the Doppler effect|20

@@ -1,8 +1,8 @@
-1|dc-circuits|Define potential difference; a control circuit for a water feature
-2|conduction resistance|How resistance arises; a copper wire: drift velocity and resistance
-3|capacitance practical-skills|Capacitor discharging through 6.8 kΩ: find the capacitance from data
-4|solids-under-stress|Pre-stressed concrete beam: stress, strain and material behaviour
-5|gravitational-fields|Gravitational potential between the Earth and the Moon
-6|electric-fields|Four point charges around a circle: resultant field and potential at the centre
-7|stars|Absorption spectrum of a star: Doppler shift and the star’s speed
-8|orbits|Critical density of the universe: derive it from energy conservation, and the Hubble constant
+1|dc-circuits|Define potential difference; a light-sensing potential divider controlling a water feature
+2|conduction resistance|What decides the current in a wire; copper wire drift velocity; comparing a longer wire; benefits of room-temperature superconductors
+3|capacitance practical-skills|Capacitor discharging through 6.8 kΩ: method, log graph with max/min gradients, then capacitance and supply pd with uncertainties
+4|solids-under-stress|Pre-stressed concrete beam; stress–strain curves for three steels; a tug’s towing cable: extension and energy stored
+5|gravitational-fields|Combined gravitational potential of the Earth and Moon; a rocket leaving Mars: launch speed and orbit
+6|electric-fields|Four point charges around a circle: resultant field and potential at the centre; an electron moving between potentials
+7|stars|Star’s absorption spectrum; a Cepheid variable: Wien’s law and luminosity; how temperature changes as a star swells
+8|orbits|Derive the critical density of the universe; Hubble’s law for the Comet galaxy and its redshift; why use the Hubble space telescope

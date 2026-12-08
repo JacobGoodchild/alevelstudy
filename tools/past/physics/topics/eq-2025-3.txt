@@ -1,9 +1,9 @@
-1|nature-of-waves|Transverse and longitudinal waves, polarisation and wave calculations
-2|wave-properties|White light through a diffraction grating: why the first order is a spectrum
-3|refraction|Light in an optical fibre with cladding: angles and total internal reflection
-4|photons|Photoelectric effect results: work function and the Planck constant
-5|nuclear-decay|Activity and the becquerel; an experiment to measure a half-life
-6|induction|Faraday’s and Lenz’s laws; induced emf in a rotating coil
-7|lasers|How a 3-level laser works (6-mark extended answer)
-8|particles|Δ⁻ decay: identify the particle using quarks and conservation laws
-12|energy-environment|Option D: renewable energy, fusion in the Sun and solar power
+1|nature-of-waves|Transverse and longitudinal waves and polarisation; ripple tank wavelength and phase; using the wave equation y = A sin(…)
+2|wave-properties|White light through a diffraction grating: why n = 0 is white and n = 1 is a spectrum; where orders start to overlap
+3|refraction|Optical fibre with cladding: angles, total internal reflection, and the time for light to travel along it
+4|photons practical-skills|Photoelectric effect results: how they were obtained, the Planck constant from a graph, and which metal was used
+5|nuclear-decay practical-skills|Activity and the becquerel; testing the inverse square law for gamma rays: background count, graph with error bars, source activity
+6|induction|Faraday’s and Lenz’s laws; explaining the emf in a coil rotating in a magnetic field
+7|lasers|How a 3-level laser works (6-mark extended answer); why semiconductor lasers are so widely used
+8|particles|Δ⁻ decay: identify X with conservation laws, quark make-up, quark numbers, mass–energy; how science should respond to the muon magnetic moment result
+12|energy-environment|Option D: renewable energy; fusion in the Sun and the solar constant; wind turbine and an underwater turbine claim; hydrogen fuel cells

@@ -1,11 +1,11 @@
-1|nature-of-waves|Wavelength and wave speed: explain c = λ/T, then calculations
-2|wave-properties|Diffraction through a slit, and why a grating is really an interference grating
+1|nature-of-waves|Wavelength and wave speed: explain c = λ/T, then measuring the speed of sound and checking frequency with a stroboscope
+2|wave-properties|Diffraction through a slit; why a grating is ‘really’ an interference grating; measuring lines per cm; grating vs double slit for a laser
 3|refraction practical-skills|Measuring the refractive index of a perspex block: method and graph
-4|nature-of-waves photons|Typical wavelengths of the electromagnetic spectrum; photon energies
+4|nature-of-waves photons|Typical wavelengths of microwaves and UV; work function and the photoelectric effect with gold
 5|photons practical-skills|Using LEDs to measure the Planck constant (6-mark extended answer)
 6|lasers|Metastable energy levels and pumping rate in a laser
-7|nuclear-decay|Uranium decay chain: alpha and beta decays and the age of the Earth
-8|particles|Proton–proton collision: identify X with conservation of baryon number, charge and lepton number
-9|magnetic-fields|Alpha particles in a synchrotron: magnetic force and circular paths
-10|induction|Conductor sliding in the Earth’s magnetic field: induced emf
-14|energy-environment|Option D: solar radiation reaching the Earth, the greenhouse effect and temperature
+7|nuclear-decay|Uranium decay chains and the age of the Earth; radon gas in buildings: is a pump system justified?
+8|particles|Proton–proton collision: identify X using conservation laws, then its mass from the two gamma photons it decays into
+9|magnetic-fields|Alpha particles in a synchrotron: direction, flux density, pd frequency and how their energy grows
+10|induction|Conductor sliding on rails in the Earth’s magnetic field: induced emf and current, and whether the current grows
+14|energy-environment|Option D: solar radiation and the greenhouse effect; efficiency of a solar panel; U-values and insulating a wall

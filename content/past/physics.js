@@ -101,7 +101,7 @@
 3,
 5,
 "dynamics practical-skills",
-"Finding the weight of a metre ruler using moments: method and uncertainty"
+"Weighing a metre ruler using moments: centre of gravity, principle of moments, then analysing results and uncertainty"
 ],
 [
 "eq-2023-1",
@@ -109,8 +109,8 @@
 11,
 6,
 7,
-"resistance energy-concepts",
-"Nichrome heating coil: resistance and power"
+"resistance energy-concepts thermal-physics",
+"Nichrome heating coil: resistance and power; then measuring specific heat capacity and heat lost to the room"
 ],
 [
 "eq-2023-1",
@@ -119,7 +119,7 @@
 8,
 8,
 "kinematics dynamics",
-"Skydiver’s velocity–time graph: acceleration, distance and forces"
+"Skydiver near terminal velocity: velocity–time graph, forces; then a discussion of parachutes for spacecraft and aircraft"
 ],
 [
 "eq-2023-1",
@@ -128,7 +128,7 @@
 10,
 9,
 "thermal-physics",
-"First law of thermodynamics: correct a student’s definitions and apply it"
+"First law of thermodynamics: correct a statement, then an isothermal change and work done round a p–V cycle"
 ],
 [
 "eq-2023-1",
@@ -137,7 +137,7 @@
 12,
 10,
 "energy-concepts",
-"Define power; pumping water up a garden water feature"
+"Define power; a pump lifting water in a garden water feature: rate of gaining energy, kinetic energy and efficiency"
 ],
 [
 "eq-2023-1",
@@ -146,7 +146,7 @@
 15,
 11,
 "vibrations",
-"Simple pendulum: show it moves with SHM, then energy and damping"
+"Simple pendulum: show it is SHM, use a velocity–time graph for length and energy; describe a forced oscillations investigation"
 ],
 [
 "eq-2023-1",
@@ -155,7 +155,7 @@
 20,
 14,
 "kinetic-theory",
-"Why a gas exerts pressure, using momentum; kinetic theory calculations"
+"Why a gas exerts pressure (momentum); rms speed of three molecules; link the speed of sound to rms speed in nitrogen"
 ],
 [
 "eq-2023-1",
@@ -173,7 +173,7 @@
 2,
 5,
 "dc-circuits",
-"Define potential difference; a control circuit for a water feature"
+"Define potential difference; a light-sensing potential divider controlling a water feature"
 ],
 [
 "eq-2023-2",
@@ -182,7 +182,7 @@
 4,
 9,
 "conduction resistance",
-"How resistance arises; a copper wire: drift velocity and resistance"
+"What decides the current in a wire; copper wire drift velocity; comparing a longer wire; benefits of room-temperature superconductors"
 ],
 [
 "eq-2023-2",
@@ -191,7 +191,7 @@
 6,
 11,
 "capacitance practical-skills",
-"Capacitor discharging through 6.8 kΩ: find the capacitance from data"
+"Capacitor discharging through 6.8 kΩ: method, log graph with max/min gradients, then capacitance and supply pd with uncertainties"
 ],
 [
 "eq-2023-2",
@@ -200,7 +200,7 @@
 9,
 14,
 "solids-under-stress",
-"Pre-stressed concrete beam: stress, strain and material behaviour"
+"Pre-stressed concrete beam; stress–strain curves for three steels; a tug’s towing cable: extension and energy stored"
 ],
 [
 "eq-2023-2",
@@ -209,7 +209,7 @@
 13,
 16,
 "gravitational-fields",
-"Gravitational potential between the Earth and the Moon"
+"Combined gravitational potential of the Earth and Moon; a rocket leaving Mars: launch speed and orbit"
 ],
 [
 "eq-2023-2",
@@ -218,7 +218,7 @@
 16,
 19,
 "electric-fields",
-"Four point charges around a circle: resultant field and potential at the centre"
+"Four point charges around a circle: resultant field and potential at the centre; an electron moving between potentials"
 ],
 [
 "eq-2023-2",
@@ -227,7 +227,7 @@
 18,
 20,
 "stars",
-"Absorption spectrum of a star: Doppler shift and the star’s speed"
+"Star’s absorption spectrum; a Cepheid variable: Wien’s law and luminosity; how temperature changes as a star swells"
 ],
 [
 "eq-2023-2",
@@ -236,7 +236,7 @@
 20,
 21,
 "orbits",
-"Critical density of the universe: derive it from energy conservation, and the Hubble constant"
+"Derive the critical density of the universe; Hubble’s law for the Comet galaxy and its redshift; why use the Hubble space telescope"
 ],
 [
 "eq-2023-3",
@@ -245,7 +245,7 @@
 2,
 5,
 "nature-of-waves",
-"Wavelength and wave speed: explain c = λ/T, then calculations"
+"Wavelength and wave speed: explain c = λ/T, then measuring the speed of sound and checking frequency with a stroboscope"
 ],
 [
 "eq-2023-3",
@@ -254,7 +254,7 @@
 4,
 7,
 "wave-properties",
-"Diffraction through a slit, and why a grating is really an interference grating"
+"Diffraction through a slit; why a grating is ‘really’ an interference grating; measuring lines per cm; grating vs double slit for a laser"
 ],
 [
 "eq-2023-3",
@@ -272,7 +272,7 @@
 11,
 10,
 "nature-of-waves photons",
-"Typical wavelengths of the electromagnetic spectrum; photon energies"
+"Typical wavelengths of microwaves and UV; work function and the photoelectric effect with gold"
 ],
 [
 "eq-2023-3",
@@ -299,7 +299,7 @@
 14,
 15,
 "nuclear-decay",
-"Uranium decay chain: alpha and beta decays and the age of the Earth"
+"Uranium decay chains and the age of the Earth; radon gas in buildings: is a pump system justified?"
 ],
 [
 "eq-2023-3",
@@ -308,7 +308,7 @@
 17,
 17,
 "particles",
-"Proton–proton collision: identify X with conservation of baryon number, charge and lepton number"
+"Proton–proton collision: identify X using conservation laws, then its mass from the two gamma photons it decays into"
 ],
 [
 "eq-2023-3",
@@ -317,7 +317,7 @@
 18,
 18,
 "magnetic-fields",
-"Alpha particles in a synchrotron: magnetic force and circular paths"
+"Alpha particles in a synchrotron: direction, flux density, pd frequency and how their energy grows"
 ],
 [
 "eq-2023-3",
@@ -326,7 +326,7 @@
 20,
 19,
 "induction",
-"Conductor sliding in the Earth’s magnetic field: induced emf"
+"Conductor sliding on rails in the Earth’s magnetic field: induced emf and current, and whether the current grows"
 ],
 [
 "eq-2023-3",
@@ -335,7 +335,7 @@
 37,
 26,
 "energy-environment",
-"Option D: solar radiation reaching the Earth, the greenhouse effect and temperature"
+"Option D: solar radiation and the greenhouse effect; efficiency of a solar panel; U-values and insulating a wall"
 ],
 [
 "eq-2024-1",
@@ -344,7 +344,7 @@
 2,
 5,
 "basic-physics practical-skills",
-"Density of a glass marble: measurements, uncertainties and percentage errors"
+"Density of a glass marble: instrument resolution, percentage uncertainties, and measuring five marbles with a ruler"
 ],
 [
 "eq-2024-1",
@@ -353,7 +353,7 @@
 4,
 7,
 "kinematics",
-"Electric scooter journey: acceleration, constant speed and braking"
+"Electric scooter journey: equations of motion, mean speed, a velocity–time graph for the return trip; one benefit and one risk of e-scooters"
 ],
 [
 "eq-2024-1",
@@ -362,7 +362,7 @@
 6,
 8,
 "energy-concepts dynamics",
-"Work done dragging a boulder up a rough 25° ramp"
+"Define work; dragging a boulder up a rough 25° ramp: free-body diagram, work done, friction and efficiency"
 ],
 [
 "eq-2024-1",
@@ -379,8 +379,8 @@
 16,
 11,
 10,
-"vibrations",
-"Block on a spring in simple harmonic motion: frequency, energy and graphs"
+"vibrations practical-skills",
+"Block on a spring in SHM: amplitude, displacement–time graphs; describe measuring g with a simple pendulum (6-mark extended answer)"
 ],
 [
 "eq-2024-1",
@@ -389,7 +389,7 @@
 16,
 13,
 "kinetic-theory",
-"Define the mole; show the total kinetic energy of one mole is (3/2)RT"
+"Define the mole; show the total kinetic energy of one mole is (3/2)RT; mean square speeds in a monatomic gas"
 ],
 [
 "eq-2024-1",
@@ -397,8 +397,8 @@
 15,
 18,
 14,
-"thermal-physics",
-"Gas taken through a cycle on a p–V graph: work done and the first law"
+"thermal-physics kinetic-theory",
+"Gas taken round a cycle on a p–V graph: isothermal check, internal energy, work done and the first law"
 ],
 [
 "eq-2024-1",
@@ -415,8 +415,8 @@
 16,
 2,
 5,
-"resistance",
-"Ohm’s law; I–V characteristic of a filament lamp"
+"resistance dc-circuits conduction",
+"Ohm’s law and a filament lamp’s I–V graph; internal resistance of the cells; what superconductivity is"
 ],
 [
 "eq-2024-2",
@@ -425,7 +425,7 @@
 6,
 8,
 "dc-circuits",
-"Circuit with a switch: series and parallel resistors, ammeter readings"
+"Circuit with a switch: series and parallel resistors, ammeter readings, and checking a student’s claim"
 ],
 [
 "eq-2024-2",
@@ -452,7 +452,7 @@
 12,
 14,
 "electric-fields gravitational-fields",
-"Comparing gravitational and electric fields; field and potential calculations"
+"Comparing gravitational and electric fields; a charged sphere hanging between plates: field strength, forces and its charge"
 ],
 [
 "eq-2024-2",
@@ -470,7 +470,7 @@
 18,
 20,
 "orbits",
-"Elliptical orbits and Kepler’s laws; orbital calculations"
+"Kepler’s laws: elliptical orbits and Jupiter’s moons (mass of Jupiter); galaxy rotation speeds, dark matter and a galaxy without it"
 ],
 [
 "eq-2024-2",
@@ -479,7 +479,7 @@
 22,
 22,
 "orbits stars",
-"A rocky exoplanet orbiting a red dwarf: gravity, temperature and habitability"
+"A planet orbiting a red dwarf: centre of mass and Doppler shift; the star’s luminosity, intensity at the planet, and why the star looks red"
 ],
 [
 "eq-2024-3",
@@ -497,7 +497,7 @@
 4,
 6,
 "wave-properties",
-"Stationary sound waves between a loudspeaker and a wall"
+"Stationary sound waves between a loudspeaker and a wall: nodes, wavelength, and how stationary and progressive waves differ"
 ],
 [
 "eq-2024-3",
@@ -515,7 +515,7 @@
 8,
 9,
 "photons",
-"Photocell current and light intensity: the photon explanation"
+"Photocell current and light intensity; work function and the number of photons; photoelectric effect vs Young’s wave evidence"
 ],
 [
 "eq-2024-3",
@@ -524,7 +524,7 @@
 10,
 10,
 "nuclear-decay practical-skills",
-"Modelling radioactive decay by throwing coins: decay constant and half-life"
+"Modelling radioactive decay by throwing coins: decay constant, half-life, log graphs and error bars"
 ],
 [
 "eq-2024-3",
@@ -542,7 +542,7 @@
 16,
 12,
 "magnetic-fields",
-"Field inside a long solenoid; forces on moving charges"
+"Flux density inside a long solenoid; how the Hall voltage arises in a Hall probe, and why a measured value is lower"
 ],
 [
 "eq-2024-3",
@@ -550,8 +550,8 @@
 11,
 18,
 13,
-"induction",
-"Magnet falling slowly through a copper tube: eddy currents and Lenz’s law"
+"induction thermal-physics",
+"Magnet falling slowly through a copper tube: eddy currents and Lenz’s law, then the heating of the tube"
 ],
 [
 "eq-2024-3",
@@ -560,7 +560,7 @@
 34,
 21,
 "energy-environment",
-"Option D: Archimedes’ principle and floating icebergs; wind turbine power output against wind speed"
+"Option D: Archimedes’ principle and icebergs; wind turbine efficiency; JET fusion output and its difficulties; plasterboard insulation"
 ],
 [
 "eq-2025-1",
@@ -578,7 +578,7 @@
 4,
 5,
 "dynamics energy-concepts",
-"Sledging down an 18° slope: forces, friction and energy"
+"Sledging down an 18° slope: work–energy and friction; define momentum, Newton’s second law, and the mean force in a collision"
 ],
 [
 "eq-2025-1",
@@ -595,8 +595,8 @@
 14,
 10,
 7,
-"circular-motion",
-"Washing machine drum: angular velocity and centripetal force"
+"circular-motion vibrations",
+"Washing machine drum: angular velocity, centripetal force on a wet sock, and the springs and shock absorbers that damp its vibrations"
 ],
 [
 "eq-2025-1",
@@ -604,8 +604,8 @@
 16,
 12,
 9,
-"vibrations",
-"Floating test tube bobbing in water: simple harmonic motion"
+"vibrations gravitational-fields basic-physics",
+"Test tube bobbing in water: SHM graphs and velocity; checking an equation with base units; repeating it on the Moon"
 ],
 [
 "eq-2025-1",
@@ -614,7 +614,7 @@
 16,
 11,
 "kinetic-theory",
-"Argon gas: mean kinetic energy and rms speed of the molecules"
+"Argon gas: mean kinetic energy and rms speed of the molecules; comparing with neon"
 ],
 [
 "eq-2025-1",
@@ -622,8 +622,8 @@
 9,
 18,
 12,
-"thermal-physics",
-"Hot aluminium and brass blocks in contact: specific heat capacity and final temperature"
+"thermal-physics energy-environment",
+"Hot aluminium and brass blocks in contact: final temperature; plant-based (hemp) insulation and building carbon emissions"
 ],
 [
 "eq-2025-1",
@@ -640,8 +640,8 @@
 12,
 2,
 4,
-"conduction",
-"Copper as a conductor: derive I = nAve and drift velocity"
+"conduction dc-circuits",
+"Why copper conducts; derive I = nAve and compare drift velocities; a torch battery’s emf and internal resistance"
 ],
 [
 "eq-2025-2",
@@ -650,7 +650,7 @@
 4,
 7,
 "resistance practical-skills",
-"Filament lamp I–V investigation: circuit, results and why resistance changes"
+"Filament lamp I–V investigation: circuit, finding k and n in I = kVⁿ, judging the readings; three lamps together"
 ],
 [
 "eq-2025-2",
@@ -659,7 +659,7 @@
 7,
 10,
 "resistance dc-circuits",
-"Units of resistance, then a circuit investigation with components"
+"Showing the ohm in base units; an LDR circuit in the dark and adding a component; winding a resistor from wire"
 ],
 [
 "eq-2025-2",
@@ -667,8 +667,8 @@
 13,
 10,
 13,
-"capacitance",
-"Charging a capacitor through a resistor: charge, current and time constant"
+"capacitance practical-skills",
+"Charging a capacitor through a resistor; two methods for finding the speed of an air rifle pellet, one using a capacitor discharging"
 ],
 [
 "eq-2025-2",
@@ -677,7 +677,7 @@
 14,
 16,
 "solids-under-stress practical-skills",
-"Force–extension of a rubber band: method and hysteresis"
+"Force–extension of a rubber band: method, Hooke’s law region, molecular changes, and hysteresis in car tyres"
 ],
 [
 "eq-2025-2",
@@ -686,7 +686,7 @@
 16,
 18,
 "electric-fields",
-"Correcting a student’s definition of electric potential, then a field calculation"
+"Correcting a student’s definition of electric potential; two point charges: field, equipotentials and work done moving a proton"
 ],
 [
 "eq-2025-2",
@@ -695,7 +695,7 @@
 18,
 20,
 "orbits",
-"Exoplanet found from the Doppler shift of its star’s spectrum: orbital speed and mass"
+"Exoplanet found from its star’s Doppler shift: the star’s orbital speed and radius, the planet’s mass, and is it a gas giant?"
 ],
 [
 "eq-2025-2",
@@ -704,7 +704,7 @@
 22,
 23,
 "stars",
-"Data about a star: luminosity from intensity and distance, temperature and size"
+"Textbook data about a star: black bodies, checking the figures; multiwavelength astronomy and choosing telescopes"
 ],
 [
 "eq-2025-3",
@@ -713,7 +713,7 @@
 2,
 4,
 "nature-of-waves",
-"Transverse and longitudinal waves, polarisation and wave calculations"
+"Transverse and longitudinal waves and polarisation; ripple tank wavelength and phase; using the wave equation y = A sin(…)"
 ],
 [
 "eq-2025-3",
@@ -722,7 +722,7 @@
 5,
 7,
 "wave-properties",
-"White light through a diffraction grating: why the first order is a spectrum"
+"White light through a diffraction grating: why n = 0 is white and n = 1 is a spectrum; where orders start to overlap"
 ],
 [
 "eq-2025-3",
@@ -731,7 +731,7 @@
 6,
 8,
 "refraction",
-"Light in an optical fibre with cladding: angles and total internal reflection"
+"Optical fibre with cladding: angles, total internal reflection, and the time for light to travel along it"
 ],
 [
 "eq-2025-3",
@@ -739,8 +739,8 @@
 11,
 8,
 9,
-"photons",
-"Photoelectric effect results: work function and the Planck constant"
+"photons practical-skills",
+"Photoelectric effect results: how they were obtained, the Planck constant from a graph, and which metal was used"
 ],
 [
 "eq-2025-3",
@@ -748,8 +748,8 @@
 17,
 12,
 10,
-"nuclear-decay",
-"Activity and the becquerel; an experiment to measure a half-life"
+"nuclear-decay practical-skills",
+"Activity and the becquerel; testing the inverse square law for gamma rays: background count, graph with error bars, source activity"
 ],
 [
 "eq-2025-3",
@@ -758,7 +758,7 @@
 15,
 12,
 "induction",
-"Faraday’s and Lenz’s laws; induced emf in a rotating coil"
+"Faraday’s and Lenz’s laws; explaining the emf in a coil rotating in a magnetic field"
 ],
 [
 "eq-2025-3",
@@ -767,7 +767,7 @@
 16,
 13,
 "lasers",
-"How a 3-level laser works (6-mark extended answer)"
+"How a 3-level laser works (6-mark extended answer); why semiconductor lasers are so widely used"
 ],
 [
 "eq-2025-3",
@@ -776,7 +776,7 @@
 18,
 15,
 "particles",
-"Δ⁻ decay: identify the particle using quarks and conservation laws"
+"Δ⁻ decay: identify X with conservation laws, quark make-up, quark numbers, mass–energy; how science should respond to the muon magnetic moment result"
 ],
 [
 "eq-2025-3",
@@ -785,7 +785,7 @@
 31,
 22,
 "energy-environment",
-"Option D: renewable energy, fusion in the Sun and solar power"
+"Option D: renewable energy; fusion in the Sun and the solar constant; wind turbine and an underwater turbine claim; hydrogen fuel cells"
 ]
 ]
 });

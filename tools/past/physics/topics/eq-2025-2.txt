@@ -1,8 +1,8 @@
-1|conduction|Copper as a conductor: derive I = nAve and drift velocity
-2|resistance practical-skills|Filament lamp I–V investigation: circuit, results and why resistance changes
-3|resistance dc-circuits|Units of resistance, then a circuit investigation with components
-4|capacitance|Charging a capacitor through a resistor: charge, current and time constant
-5|solids-under-stress practical-skills|Force–extension of a rubber band: method and hysteresis
-6|electric-fields|Correcting a student’s definition of electric potential, then a field calculation
-7|orbits|Exoplanet found from the Doppler shift of its star’s spectrum: orbital speed and mass
-8|stars|Data about a star: luminosity from intensity and distance, temperature and size
+1|conduction dc-circuits|Why copper conducts; derive I = nAve and compare drift velocities; a torch battery’s emf and internal resistance
+2|resistance practical-skills|Filament lamp I–V investigation: circuit, finding k and n in I = kVⁿ, judging the readings; three lamps together
+3|resistance dc-circuits|Showing the ohm in base units; an LDR circuit in the dark and adding a component; winding a resistor from wire
+4|capacitance practical-skills|Charging a capacitor through a resistor; two methods for finding the speed of an air rifle pellet, one using a capacitor discharging
+5|solids-under-stress practical-skills|Force–extension of a rubber band: method, Hooke’s law region, molecular changes, and hysteresis in car tyres
+6|electric-fields|Correcting a student’s definition of electric potential; two point charges: field, equipotentials and work done moving a proton
+7|orbits|Exoplanet found from its star’s Doppler shift: the star’s orbital speed and radius, the planet’s mass, and is it a gas giant?
+8|stars|Textbook data about a star: black bodies, checking the figures; multiwavelength astronomy and choosing telescopes
