@@ -160,7 +160,13 @@
       { title:'Evaluate Reverse Polish', marks:2, source:'In the style of AQA 7517/1',
         q:`<p>Use a stack to evaluate <code>3 4 + 2 * 5 -</code>, showing the stack after each step.</p>`,
         a:`<p>3 → [3]; 4 → [3, 4]; + → [7]; 2 → [7, 2]; * → [14]; 5 → [14, 5]; − → [9]. Result 9 (infix: $(3 + 4)\\times2 - 5$).</p>`,
-        tip:'For − and ÷ the order matters: pop the right operand first.' }
+        tip:'For − and ÷ the order matters: pop the right operand first.' },
+{ title:'Stack with a top pointer', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A stack is stored in an array of size 5 (indexes 0–4), with top = −1 when empty. These operations run in order: Push(7), Push(3), Pop, Push(9), Push(4). (a) Give the value of top and the contents of the stack. [2] (b) What must Push check first, and what happens if the check fails? [2]</p>`,
+        a:`<p>(a) Push 7 → top 0. Push 3 → top 1. Pop returns 3 → top 0. Push 9 → top 1 (9 overwrites 3 at index 1). Push 4 → top 2.</p>
+        <p>top = 2; index 0 = 7, index 1 = 9, index 2 = 4 (4 is at the top).</p>
+        <p>(b) Check whether the stack is full: top = 4 (max − 1). If it is, report stack overflow and do not add the item.</p>`,
+        tip:'Pop does not wipe the array cell; it just moves top down. The old value is overwritten by the next push.' }
     ], // end examples
   });
 })();

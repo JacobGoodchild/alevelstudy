@@ -113,7 +113,13 @@
         q:`<p>A graph is stored as an adjacency list: A: B, C &nbsp;·&nbsp; B: A, D &nbsp;·&nbsp; C: A, D, E &nbsp;·&nbsp; D: B, C &nbsp;·&nbsp; E: C. Starting at A and visiting neighbours in the order listed, give the order nodes are visited in (a) a breadth-first traversal [2] (b) a depth-first traversal. [2]</p>`,
         a:`<p><b>(a)</b> Breadth-first (uses a <b>queue</b>): visit all of A’s neighbours first, then theirs. <b>A, B, C, D, E</b>.</p>
         <p><b>(b)</b> Depth-first (uses a <b>stack</b> or recursion): go as deep as possible before backtracking. A → B → D → C → E: <b>A, B, D, C, E</b>.</p>`,
-        tip:'Breadth-first finds the shortest path in an unweighted graph. Depth-first is used for things like navigating a maze.' }
+        tip:'Breadth-first finds the shortest path in an unweighted graph. Depth-first is used for things like navigating a maze.' },
+{ title:'Expression trees and Reverse Polish', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>Describe the expression tree for (3 + 4) × (5 − 1). Give its post-order and in-order traversals, and explain why the in-order output is a problem.</p>`,
+        a:`<p>Root ×; left child + (with leaves 3 and 4); right child − (with leaves 5 and 1).</p>
+        <p>Post-order: 3 4 + 5 1 − × — this is Reverse Polish, and it evaluates to 7 × 4 = 28.</p>
+        <p>In-order: 3 + 4 × 5 − 1. The brackets are lost, so read with normal precedence it gives 3 + 20 − 1 = 22, not 28.</p>`,
+        tip:'Post-order gives Reverse Polish, which never needs brackets. In-order only works if you add a bracket round every operator.' }
     ], // end examples
   });
 })();

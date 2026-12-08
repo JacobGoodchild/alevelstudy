@@ -110,7 +110,13 @@
         <p><b>(b)</b> The fraction bits are worth $\\tfrac12, \\tfrac14, \\tfrac18, \\tfrac1{16}$. The nearest value to 0.1 is <code>0000.0010</code> = 0.125 (0.0625 is further away).</p>
         <p>Absolute error $= 0.125 - 0.1 = 0.025$. Relative error $= \\dfrac{0.025}{0.1} = 0.25$ (25%).</p>
         <p><b>(c)</b> <code>1111.1111</code> $= 15.9375$.</p>`,
-        tip:'Relative error = absolute error ÷ the value you meant to store. Small numbers suffer the biggest relative errors in fixed point.' }
+        tip:'Relative error = absolute error ÷ the value you meant to store. Small numbers suffer the biggest relative errors in fixed point.' },
+{ title:'One byte, three meanings', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>A byte holds 1011 0110. Give its value (a) in hexadecimal [1] (b) as an unsigned binary integer [1] (c) as a two’s complement integer. [1]</p>`,
+        a:`<p>(a) 1011 = B, 0110 = 6, so B6.</p>
+        <p>(b) 128 + 32 + 16 + 4 + 2 = 182.</p>
+        <p>(c) The top bit is worth −128: −128 + 32 + 16 + 4 + 2 = −74. (Check: 182 − 256 = −74.)</p>`,
+        tip:'Same bits, different answers: the meaning depends on the data type, not the bits.' }
     ], // end examples
   });
 })();

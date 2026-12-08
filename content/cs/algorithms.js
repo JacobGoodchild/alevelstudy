@@ -142,7 +142,14 @@
       { title:'Merge sort', marks:3, source:'In the style of AQA 7517/1',
         q:`<p>State the time complexity of merge sort and bubble sort, and explain why merge sort is better for large lists.</p>`,
         a:`<p>Merge sort $O(n\\log n)$; bubble sort $O(n^2)$. The list is halved $\\log n$ times and each level does about $n$ work merging, so time grows much more slowly than $n^2$ as $n$ grows. (Merge sort needs extra memory for the merged lists.)</p>`,
-        tip:'Give the complexity <i>and</i> the reason in terms of how the work grows.' }
+        tip:'Give the complexity <i>and</i> the reason in terms of how the work grows.' },
+{ title:'Bubble sort with a swapped flag', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A bubble sort that stops when a pass makes no swaps is used on [5, 1, 4, 2, 8]. Give the list after each pass, and say how many passes are made in total.</p>`,
+        a:`<p>Pass 1: 5↔1, 5↔4, 5↔2, (5, 8 fine) → [1, 4, 2, 5, 8]. 3 swaps.</p>
+        <p>Pass 2: (1, 4 fine), 4↔2, rest fine → [1, 2, 4, 5, 8]. 1 swap.</p>
+        <p>Pass 3: no swaps, so the flag stays false and the sort stops.</p>
+        <p>3 passes in total. The list was sorted after pass 2, but the computer only knows that once a pass makes no swaps.</p>`,
+        tip:'After each pass the largest remaining item has bubbled to the end, so the sorted part grows from the right.' }
     ], // end examples
   });
 })();
