@@ -1,0 +1,14 @@
+1|hardware-software|Classifying types of software; operating systems and translators
+2|representing-data|Sampled sound: finding the sample resolution; Nyquist and MIDI
+3|assembly-io|How an optical disk works, and why modern computers rarely have one (extended answer)
+4|consequences|Why laws about computer use are hard to write and enforce
+5|communication|Why client-server suits a school better than peer-to-peer
+6|databases|School merits database: entity relationships, normalisation and SQL
+7|organisation assembly-io|Stored program concept; processor components; instruction format
+8|internet|IPv4 address shortage: public and private addresses, NAT and DHCP
+9|logic coding|Logic circuit working on the ASCII code of a character
+10|representing-data|Why data is compressed; run length encoding vs dictionary-based methods
+11|functional|Fibonacci sequence written as a function in a functional language
+12|binary|Normalised floating point with an 8-bit mantissa and 6-bit exponent
+13|logic|Simplifying a Boolean expression using Boolean algebra
+14|assembly-io|Assembly language program that controls a robot using bitwise operations

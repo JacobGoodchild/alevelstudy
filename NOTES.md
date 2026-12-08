@@ -75,3 +75,9 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - Physics: Eduqas A420 June 2023–2025 (Eduqas only publishes the last three years of question papers; older years only have mark schemes). Component 3 lists Section A plus Option D only. 77 questions.
 - Further Maths: OCR MEI H645 Y420, Y431, Y433, Y435, June 2019 – June 2025 (incl. Oct 2020/21), 236 questions. OCR has not published the June 2023 Y433 mark scheme, so that paper links its examiners' report (`msLabel`).
 - Mark-scheme pages: exact where the question row was found; otherwise the previous question's page (just before the right one).
+
+### Computer Science (AQA 7517)
+- 12 papers listed (Paper 1 and 2: Nov 2020, Nov 2021, June 2022–2025), with examiners' reports and Paper 1 preliminary material.
+- 5 papers broken down by question (65 questions): 2020-nov-2, 2021-nov-1, 2022-jun-1, 2024-jun-2, 2025-jun-2. Every one sums to 100 marks.
+- AQA's site refuses many automated downloads (HTTP 403), so the other 7 are whole-paper links only. Don't try to get round the block; re-try plain downloads another day.
+- Extractor: `tools/past/aqax.py` (AQA numbers look like `0 2 . 1`; mark-scheme rows look like `02   1   ... AO1`). Mark-scheme page missing for 2020-nov-2 and 2025-jun-2, so those buttons open the mark scheme at page 1.

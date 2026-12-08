@@ -4,8 +4,8 @@ cfg=json.load(open(sys.argv[1])); out,cls,dest=sys.argv[2],sys.argv[3],sys.argv[
 rows=[]; papers={}
 for pid,p in cfg['papers'].items():
     cf=os.path.join(cls,pid+'.txt')
-    if not os.path.exists(cf): continue
     papers[pid]=p
+    if not os.path.exists(cf): continue
     Q={q['q']:q for q in map(json.loads,open(os.path.join(out,pid+'.jsonl')))}
     prevms=None
     for line in open(cf,encoding='utf8'):

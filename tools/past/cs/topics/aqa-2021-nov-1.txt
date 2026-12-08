@@ -1,0 +1,15 @@
+1|algorithms|Bubble sort: showing the list after each of three passes
+2|graphs-trees data-structures|Binary tree stored in three arrays: definitions and traversals
+3|abstraction|What procedural decomposition means
+4|graphs-trees|Steps for adding a record to a hash table
+5|algorithms data-structures|Reverse Polish Notation: advantages, and evaluating it with a stack
+6|fsm-languages|Finite state machine: completing a state transition table
+7|programming|Write a program: Harshad numbers (divisible by the sum of their digits)
+8|programming|Skeleton Program: using coordinates instead of a list index to choose a tile
+9|oop programming|Skeleton Program: piece classes, attribute access and game rules
+10|programming|Skeleton Program: exception handling in the LoadGame subroutine
+11|programming|Skeleton Program: how GetDistanceToTileT works out distances
+12|programming|Skeleton Program: changing the victory point scoring
+13|oop programming|Skeleton Program: adding a new ranger piece that moves differently
+14|programming|Skeleton Program: adding a new burn command
+15|programming oop|Skeleton Program: adding a ‘fog of war’ feature
