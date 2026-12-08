@@ -56,7 +56,7 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - CS `as` flags checked against the AS (section 3) part of the AQA spec.
 
 ## Flagged for checking (search for `CHECK(`)
-- physics/capacitance — energy-stored practical method.
+- (cleared) physics/capacitance — energy-stored practical method confirmed in the Eduqas teacher handbook (joulemeter, U against V²): https://www.eduqas.co.uk/media/y1uorwga/alevel-physics-teacher-handbook.pdf
 - (cleared) physics/photons — spec 3.4(f) only needs orders of magnitude; table checked with E = hc/λ.
 - physics/practical-skills — definitions not in the Eduqas glossary.
 - physics/energy-environment — two slips in the Eduqas glossary noted in `defsHint`.

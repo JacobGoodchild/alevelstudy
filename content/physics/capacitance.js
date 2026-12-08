@@ -81,7 +81,7 @@
     extras:[
       { title:'Specified practicals', html:`<div class="cards2">
         <div class="mini"><h3>Charging and discharging</h3><p>Record $V$ (or $I$) at regular times. Plot $\\ln V$ against $t$; gradient $=-1/RC$. Or read off the time to fall to 37%.</p></div>
-        <div class="mini"><h3>Energy stored</h3><p>Charge the capacitor to a measured p.d. $V$, then discharge it through something that measures the energy released (commonly a joulemeter), waiting until it has fully discharged. Repeat for several p.d.s. Plot $U$ against $V^2$: a straight line through the origin with gradient $\\frac12 C$. ${Atlas.CHECK('The Eduqas spec names this practical but not the apparatus. A joulemeter is the usual method; ask which kit your school used.')}</p></div>
+        <div class="mini"><h3>Energy stored</h3><p>Charge the capacitor to a measured p.d. $V$, then discharge it through something that measures the energy released (commonly a joulemeter), waiting until it has fully discharged. Repeat for several p.d.s. Plot $U$ against $V^2$: a straight line through the origin with gradient $\\frac12 C$, so you can also find $C$. Eduqas’s own teacher guidance uses exactly this method: a digital joulemeter, an electrolytic capacitor of about $1000$ to $2200\\text{ μF}$ (connect it the right way round), and a two-way switch to charge it, then discharge it through the meter.</p></div>
       </div>` }
     ],
     examples:[
