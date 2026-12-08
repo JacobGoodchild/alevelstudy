@@ -1,0 +1,17 @@
+1|complex-basics|Conjugates and real parts; divide complex numbers (detailed reasoning)
+2|vectors-3d|Angle between a vector and a plane (detailed reasoning)
+3|series algebra-roots|Partial fractions and the method of differences for Σ 1/(r(r + 2))
+4|series|Maclaurin series for √(1 + 2x) from derivatives, then an approximation
+5|complex-demoivre|Sixth roots of −64 in polar form, shown on an Argand diagram (detailed reasoning)
+6|matrices|Do two matrices commute? Transformations they represent (detailed reasoning)
+7|polar|Polar curve r = a(1 − 2 sin θ): where it crosses the initial line, and an area
+8|proof|Induction: 8ⁿ − 3ⁿ is divisible by 5
+9|calculus|RMS value of an alternating current as a mean value of a function
+10|algebra-roots|Cubic whose third root is the sum of the other two: find the roots and c
+11|differential-equations hyperbolic|First-order differential equation with cosh and sinh, using an integrating factor
+12|complex-demoivre|Express sin⁵θ in terms of multiple angles using de Moivre
+13|complex-basics|Loci: a disc and a half-plane on an Argand diagram, and a unique point
+14|matrices vectors-3d|Three planes with a parameter k: use a determinant to classify them
+15|calculus|Integral giving an inverse sine after completing the square (detailed reasoning)
+16|vectors-3d|Point equidistant from a plane and a line: find an unknown
+17|differential-equations|Competing species of mammal: coupled differential equations

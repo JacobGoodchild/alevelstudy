@@ -1,0 +1,6 @@
+1|algorithms|First fit packing of suitcases, and first fit decreasing
+2|networks|Road distances between eight towns: minimum spanning tree and shortest routes
+3|networks linear-programming|Directed pipe network: maximum flow and minimum cut
+4|linear-programming|Constraints on the angles of a triangle: formulate and solve an LP
+5|networks|Activity network from a table of predecessors: critical path
+6|linear-programming|Simplex tableau after one iteration: continue and interpret

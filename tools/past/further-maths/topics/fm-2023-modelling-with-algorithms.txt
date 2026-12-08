@@ -1,0 +1,6 @@
+1|algorithms|Packing suitcases into containers: bin packing and lower bounds
+2|networks|Activity network: earliest and latest times and the critical path
+3|linear-programming networks|LP formulation for a shortest path in a directed network
+4|linear-programming|Graphical LP with a parameter k: where the optimum lies
+5|networks linear-programming|Pipe network: flows, cuts and maximum flow
+6|linear-programming|Simplex tableau with an unknown: carry out iterations and interpret

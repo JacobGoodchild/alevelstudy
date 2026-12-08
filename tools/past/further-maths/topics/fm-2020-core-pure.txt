@@ -1,0 +1,16 @@
+1|series|Standard sums for the series 1×2×4 + 2×3×5 + …
+2|matrices|Find unknowns so MN = I; is N the inverse of M?
+3|calculus|Integral giving an inverse sine in terms of π (detailed reasoning)
+4|algebra-roots|Roots of a cubic: sum of reciprocals and a transformed equation
+5|polar|Limaçon r = a(3 + 2 cos θ): points and area
+6|complex-basics|Solve an equation with z² and the conjugate z*
+7|proof|Induction: Σ r × r! = (n + 1)! − 1
+8|vectors-3d|Two lines that meet: find k, then the angle or plane (detailed reasoning)
+9|matrices|Matrix with a parameter: when the transformation preserves orientation or area
+10|hyperbolic calculus|Volume of revolution using y = cosh(x²/2) (detailed reasoning)
+11|complex-demoivre|Sixth roots of 64 on an Argand diagram and a hexagon of midpoints (detailed reasoning)
+12|complex-demoivre|zⁿ ± 1/zⁿ in trig form, then express a power of sin or cos in multiple angles
+13|hyperbolic series|Prove sinh 2x = 2 cosh x sinh x; a Maclaurin series for sinh²x
+14|differential-equations|Simultaneous first-order differential equations
+15|matrices vectors-3d|Three planes with a parameter m: unique point or not
+16|differential-equations|Population density of a bacterium: forming and solving a differential equation model

@@ -1,0 +1,5 @@
+1|multivariable|Stationary points of a surface z = 3x³ + 6xy + y²
+2|recurrence|First-order recurrence with a linear right-hand side: solve and use
+3|multivariable|Normal line and tangent plane to a surface g(x, y, z) = 0
+4|groups matrices|2×2 matrices with determinant 1 form a group; subgroups
+5|fm-eigen|Matrix with a parameter: angle between eigenvectors, diagonalisation

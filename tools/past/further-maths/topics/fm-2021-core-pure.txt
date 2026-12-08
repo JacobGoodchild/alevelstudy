@@ -1,0 +1,17 @@
+1|series algebra-roots|Partial fractions and the method of differences for Σ 1/((2r − 1)(2r + 1))
+2|calculus|Gradient of y = 6 arcsin 2x at a point (detailed reasoning)
+3|complex-basics|Modulus and argument of a product and quotient (detailed reasoning)
+4|calculus|Mean value of 1/(1 + 4x²) over an interval (detailed reasoning)
+5|series|Maclaurin approximation for ln(1 + 2x) and its percentage error
+6|matrices|Invariant lines y = mx of a matrix transformation
+7|proof series|Induction on a sum involving powers of 2
+8|algebra-roots|Quartic with roots α, −α, β and 1/β: find the roots and coefficients
+9|matrices|Image of the unit square under a matrix: area and the transformation
+10|complex-demoivre|Cube roots of unity; solve z³ = 1 + √3 i
+11|vectors-3d|Scalar and vector products with a parameter: angles and perpendicular vectors
+12|complex-basics proof|Rhombus on an Argand diagram: prove a result about arguments
+13|differential-equations|Second-order differential equation with an exponential right-hand side
+14|polar|Polar curve r = a(cos θ + 2 sin θ): furthest point and the area
+15|matrices vectors-3d|Three planes forming a sheaf: find two constants
+16|hyperbolic calculus|Prove cosh 2u = 1 + 2 sinh²u, then use it in an integral
+17|differential-equations|Chemical flowing into a vessel of water: mixing model

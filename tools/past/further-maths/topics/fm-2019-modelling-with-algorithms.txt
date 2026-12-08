@@ -1,0 +1,5 @@
+1|networks|Dijkstra’s algorithm on a network, then a related route problem
+2|networks|Critical path analysis: activity network, float and the critical path
+3|networks linear-programming|Flow through a system of pipes: cuts and maximum flow
+4|linear-programming|Transporting goods from suppliers to depots: formulate as an LP
+5|linear-programming|Two-stage simplex: interpret and iterate a tableau

@@ -1,0 +1,17 @@
+1|series|Method of differences: sum of 1/((r + 1)(r + 2))
+2|complex-basics|Arithmetic with two complex numbers, modulus and argument (detailed reasoning)
+3|algebra-roots|Sum of squares of the roots of a cubic
+4|calculus|Volume of revolution of a region under a curve about the x-axis
+5|vectors-3d|Vector product: find unknowns, then the angle between two vectors
+6|complex-basics|Sketch loci on Argand diagrams: a disc and a half-line
+7|calculus|Improper integral: explain why, then evaluate with a limit (detailed reasoning)
+8|matrices|Shear matrix: describe the transformation, determinant and what it preserves
+9|polar|Rose curve r = a sin 3θ: sketch and area enclosed
+10|series|Maclaurin series for ln(1 + x³) used to approximate a log
+11|vectors-3d|Point, plane and line: shortest distance, intersection and angle
+12|hyperbolic coordinate-geometry|Parametric curve with cosh and sinh: crossings and features
+13|complex-demoivre|Points zⁿ on an Argand diagram spiralling in: modulus, argument and distances
+14|differential-equations|Second-order differential equation with conditions as x → ∞
+15|matrices vectors-3d|Three planes with a parameter k: when they meet at a point, and the other case
+16|calculus|Integral giving a log after completing the square (detailed reasoning)
+17|differential-equations|Mixing problem: liquid flowing in and out of a container, modelled by a differential equation

@@ -1,0 +1,6 @@
+1|fm-eigen|Reflection matrix: eigenvalues, eigenvectors and the mirror line
+2|multivariable|Surface z = f(x, y): the only stationary point and contour sections
+3|fm-eigen|Use the Cayley–Hamilton theorem to find an inverse matrix
+4|groups|A group on {1, 2, 3, 4} where a • a = 2: identity and the table
+5|recurrence|Loan repayment modelled by a first-order recurrence relation
+6|groups proof|Numbers a + b√7: prove a result, then show the set forms a group

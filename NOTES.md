@@ -72,3 +72,6 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - Topic tab `past` ("Real past papers") and subject page `#/<subject>/past-papers`. Self-marks use ids `pp:<paperId>/<q>` so they don't affect example counts.
 - Tooling in `tools/past/`: `qx.py QP.pdf MS.pdf` extracts question numbers, marks, pages; `buildpast.py config.json extracted/ topics/ out.js` builds the file. Topic files are `q|topics|description`, written by hand.
 - Maths: all 24 OCR MEI H640 papers, June 2018 – June 2025 (incl. Oct 2020/2021), 363 questions. Checked: each paper's marks total 100/100/75; 40 random links spot-checked.
+- Physics: Eduqas A420 June 2023–2025 (Eduqas only publishes the last three years of question papers; older years only have mark schemes). Component 3 lists Section A plus Option D only. 77 questions.
+- Further Maths: OCR MEI H645 Y420, Y431, Y433, Y435, June 2019 – June 2025 (incl. Oct 2020/21), 236 questions. OCR has not published the June 2023 Y433 mark scheme, so that paper links its examiners' report (`msLabel`).
+- Mark-scheme pages: exact where the question row was found; otherwise the previous question's page (just before the right one).

@@ -1,0 +1,17 @@
+1|complex-basics|Solve an equation with z and its conjugate z* for x and y
+2|vectors-3d|Acute angle between two planes (detailed reasoning)
+3|series|Standard sums: show Σ r(r + 2) has a given form
+4|matrices|Inverse of a product of matrices: state and verify the rule
+5|algebra-roots|Cubic whose roots are a linear transformation of another cubic’s roots
+6|polar|Convert a Cartesian curve to polar form, sketch it and find its area
+7|calculus algebra-roots|Partial fractions then an integral giving a log (detailed reasoning)
+8|proof|Induction: the nth derivative of ln(1 + x)
+9|complex-demoivre|Regular pentagon on an Argand diagram: fifth roots of unity
+10|calculus|Integral needing completing the square and inverse trig (detailed reasoning)
+11|vectors-3d|Two lines with unknown constants: when they meet, are parallel or skew
+12|algebra-roots complex-basics|Quartic with repeated and opposite roots: find the roots (detailed reasoning)
+13|differential-equations|First-order linear differential equation with an integrating factor
+14|hyperbolic matrices|Prove a cosh/sinh identity, then a matrix transformation of a hyperbola
+15|complex-demoivre series|Sum infinite series of cos and sin using complex exponentials
+16|calculus|Region under a curve: area and volume with inverse trig and logs (detailed reasoning)
+17|differential-equations|Modelling the height of a tree with a differential equation

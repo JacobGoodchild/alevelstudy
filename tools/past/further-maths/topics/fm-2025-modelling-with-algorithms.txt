@@ -1,0 +1,6 @@
+1|linear-programming|Assigning workers to tasks: formulate as an LP
+2|algorithms|Trace an iterative algorithm and say what it does
+3|networks|Project activities and durations: activity network and critical path
+4|linear-programming|LP with a parameter k: simplex method
+5|networks|Network with arcs of unknown length x: shortest paths depending on x
+6|linear-programming|Two-stage simplex: complete and use the initial tableau

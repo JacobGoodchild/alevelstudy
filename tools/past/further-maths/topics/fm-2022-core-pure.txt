@@ -1,0 +1,15 @@
+1|series|Method of differences with (r + 1)³ − r³, then Σ r(r + 1)
+2|calculus|Exact value of an integral after completing the square (detailed reasoning)
+3|hyperbolic|Solve 3 cosh x = 2 sinh 2x in exact log form (detailed reasoning)
+4|matrices|3×3 matrix mapping a cube into a plane: singular matrix; another transformation
+5|polar|Cardioid r = a(1 − cos θ): sketch and exact area
+6|proof matrices|Induction on a power of a matrix
+7|calculus algebra-roots|Partial fractions then an integral equal to ln 2 (detailed reasoning)
+8|complex-basics|Loci: a half-line and a circle that meet; find the point
+9|hyperbolic calculus|f(x) = ln(1 + sinh x): domain, derivatives and a series
+10|algebra-roots|Quartic with related roots: find all roots and the coefficients
+11|complex-demoivre|Rotating a complex number by e^(iπ/3): triangle on an Argand diagram
+12|differential-equations|First-order differential equation solved with an integrating factor
+13|vectors-3d|Points and two planes: angles, line of intersection and distances
+14|complex-demoivre series|Sum an infinite series of sines using complex exponentials
+15|differential-equations|Oscillating particle: second-order differential equation with damping

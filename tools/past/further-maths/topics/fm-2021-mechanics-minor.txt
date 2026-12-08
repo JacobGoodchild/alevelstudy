@@ -1,0 +1,6 @@
+1|dimensional-analysis|Dimensions of force; check a formula for a car on a circular track
+2|fm-forces|Ladder-type beam against a smooth wall on rough ground: limiting friction
+3|fm-forces work-energy-power|Electric winch raising two crates: tensions and power
+4|work-energy-power|Ball thrown upwards: energy methods, then with air resistance
+5|centre-of-mass|L-shaped solid ornament: centre of mass in three dimensions and toppling
+6|work-energy-power|Block sliding on a rough surface: stopping distance by the work–energy principle

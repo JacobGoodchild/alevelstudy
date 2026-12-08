@@ -1,0 +1,7 @@
+1|networks linear-programming|Pipe network with three sources: super-source and maximum flow
+2|algorithms|Flow chart for an iterative algorithm that approximates a root
+3|networks|Activity network: independent float and the critical path
+4|algorithms|Quick sort: number of comparisons as a measure of efficiency (order of the algorithm)
+5|linear-programming|LP problem that the simplex method cannot be used on directly: rewrite it
+6|networks|Dijkstra’s algorithm on a weighted graph
+7|linear-programming|Model cars of three sizes: formulate an LP for maximum profit

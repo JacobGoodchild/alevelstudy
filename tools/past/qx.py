@@ -1,5 +1,5 @@
 # usage: python3 -I qx.py QP.pdf MS.pdf  -> JSON lines: q, marks, page, mspage, snippet
-import sys,re,subprocess,json
+import sys,re,subprocess,json,os
 def pages(pdf):
     t=subprocess.run(['pdftotext','-layout',pdf,'-'],capture_output=True,text=True).stdout
     return t.split('\f')
@@ -8,7 +8,7 @@ P=pages(qp); M=pages(ms) if ms!='-' else []
 qs=[]; cur=None; started=False
 for i,pg in enumerate(P,1):
     for line in pg.split('\n'):
-        if not started and (re.match(r'^\s{0,3}1\.?\s+\S',line) or re.search(r'Section A\b',line,re.I)): started=True
+        if not started and (re.match(r'^\s{0,3}1\.?\s+\S' if not os.environ.get('BARE1') else r'^\s{0,3}1\.?(\s+\S.*)?$',line) or re.search(r'Section A\b',line,re.I)): started=True
         if not started: continue
         if re.search(r'END OF (QUESTION )?PAPER',line): started=False; break
         m=re.match(r'^ {0,3}(\d{1,2})\.?(\s+.*|)$',line)

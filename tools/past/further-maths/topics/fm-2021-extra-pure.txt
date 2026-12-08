@@ -1,0 +1,6 @@
+1|multivariable|Surface z = x³ + x²y − 2y²: sections and stationary points (detailed reasoning)
+2|groups|Group of order 8: Lagrange’s theorem and a cyclic group’s subgroups
+3|fm-eigen|3×3 matrix: characteristic equation, eigenvalues and eigenvectors, diagonalise
+4|recurrence|Second-order recurrence with a linear right-hand side: general and particular solution
+5|multivariable|Tangent planes to a surface meeting the x–y plane at a given angle
+6|recurrence series|A series bounded using a geometric series; irrationality argument

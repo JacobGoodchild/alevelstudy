@@ -1,0 +1,5 @@
+1|groups|Binary operation a ○ b = 3ab: associativity, identity and inverses
+2|recurrence|Second-order recurrence with a constant term, used in a business model
+3|groups|Addition modulo 9: identity, orders and subgroups
+4|multivariable|Surface z = x³ − 12xy² + 96y² + 30: classify stationary points
+5|fm-eigen matrices|Rotation-type 3×3 matrix: eigenvalues and what it represents (detailed reasoning)

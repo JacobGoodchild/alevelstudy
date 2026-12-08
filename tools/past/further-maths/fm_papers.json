@@ -1,0 +1,279 @@
+{
+ "subject": "further-maths",
+ "board": "OCR",
+ "note": "Questions from OCR’s published Further Mathematics B (MEI) H645 papers for your four modules: Core Pure (Y420), Mechanics Minor (Y431), Modelling with Algorithms (Y433) and Extra Pure (Y435), June 2019 to June 2025. Links open the official PDFs on ocr.org.uk.",
+ "papers": {
+  "fm-2025-core-pure": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/752310-question-paper-core-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/752035-examiners-report-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752461-mark-scheme-core-pure.pdf"
+  },
+  "fm-2025-mechanics-minor": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/752316-question-paper-mechanics-minor.pdf",
+   "er": "https://www.ocr.org.uk/Images/752032-examiners-report-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752464-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2025-modelling-with-algorithms": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/752320-question-paper-modelling-with-algorithms.pdf",
+   "er": "https://www.ocr.org.uk/Images/752030-examiners-report-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752539-mark-scheme-modelling-with-algorithms.pdf"
+  },
+  "fm-2025-extra-pure": {
+   "series": "June 2025",
+   "sort": "2025-06",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/752324-question-paper-extra-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/752028-examiners-report-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/752467-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2024-core-pure": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/726635-question-paper-core-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/726356-examiners-report-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726787-mark-scheme-core-pure.pdf"
+  },
+  "fm-2024-mechanics-minor": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/726641-question-paper-mechanics-minor.pdf",
+   "er": "https://www.ocr.org.uk/Images/726353-examiners-report-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726790-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2024-modelling-with-algorithms": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/726645-question-paper-modelling-with-algorithms.pdf",
+   "er": "https://www.ocr.org.uk/Images/726351-examiners-report-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726871-mark-scheme-modelling-with-algorithms.pdf"
+  },
+  "fm-2024-extra-pure": {
+   "series": "June 2024",
+   "sort": "2024-06",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/726649-question-paper-extra-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/726349-examiners-report-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/726793-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2023-core-pure": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/703847-question-paper-core-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/703570-examiners-report-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/703999-mark-scheme-core-pure.pdf"
+  },
+  "fm-2023-mechanics-minor": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/703853-question-paper-mechanics-minor.pdf",
+   "er": "https://www.ocr.org.uk/Images/703567-examiners-report-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/704002-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2023-modelling-with-algorithms": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/703857-question-paper-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/703565-examiners-report-modelling-with-algorithms.pdf",
+   "msLabel": "Examiners’ report (OCR has not published this mark scheme)"
+  },
+  "fm-2023-extra-pure": {
+   "series": "June 2023",
+   "sort": "2023-06",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/703861-question-paper-extra-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/703563-examiners-report-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/704006-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2022-core-pure": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/676826-question-paper-core-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/687991-examiners-report-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/676996-mark-scheme-core-pure.pdf"
+  },
+  "fm-2022-mechanics-minor": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/676832-question-paper-mechanics-minor.pdf",
+   "er": "https://www.ocr.org.uk/Images/687988-examiners-report-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/676999-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2022-modelling-with-algorithms": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/676836-question-paper-modelling-with-algorithms.pdf",
+   "er": "https://www.ocr.org.uk/Images/687986-examiners-report-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/677001-mark-scheme-modelling-and-algorithms.pdf"
+  },
+  "fm-2022-extra-pure": {
+   "series": "June 2022",
+   "sort": "2022-06",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/676840-question-paper-extra-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/687984-examiners-report-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/677003-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2021-core-pure": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/666988-question-paper-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667005-mark-scheme-core-pure.pdf"
+  },
+  "fm-2021-mechanics-minor": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/666994-question-paper-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667008-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2021-modelling-with-algorithms": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/666998-question-paper-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667010-mark-scheme-modelling-with-algorithms.pdf"
+  },
+  "fm-2021-extra-pure": {
+   "series": "October 2021",
+   "sort": "2021-10",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/667002-question-paper-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/667012-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2020-core-pure": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/643227-question-paper-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643244-mark-scheme-core-pure.pdf"
+  },
+  "fm-2020-mechanics-minor": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/643233-question-paper-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643247-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2020-modelling-with-algorithms": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/643237-question-paper-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643249-mark-scheme-modelling-with-algorithms.pdf"
+  },
+  "fm-2020-extra-pure": {
+   "series": "October 2020",
+   "sort": "2020-10",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/643241-question-paper-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/643251-mark-scheme-extra-pure.pdf"
+  },
+  "fm-2019-core-pure": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Core Pure",
+   "title": "Core Pure",
+   "code": "Y420/01",
+   "qp": "https://www.ocr.org.uk/Images/621178-question-paper-core-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/622821-examiners-report-core-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621378-mark-scheme-core-pure.pdf"
+  },
+  "fm-2019-mechanics-minor": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor",
+   "code": "Y431/01",
+   "qp": "https://www.ocr.org.uk/Images/621184-question-paper-mechanics-minor.pdf",
+   "er": "https://www.ocr.org.uk/Images/622824-examiners-report-mechanics-minor.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621381-mark-scheme-mechanics-minor.pdf"
+  },
+  "fm-2019-modelling-with-algorithms": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms",
+   "code": "Y433/01",
+   "qp": "https://www.ocr.org.uk/Images/621188-question-paper-modelling-with-algorithms.pdf",
+   "er": "https://www.ocr.org.uk/Images/622826-examiners-report-modelling-with-algorithms.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621383-mark-scheme-modelling-and-algorithms.pdf"
+  },
+  "fm-2019-extra-pure": {
+   "series": "June 2019",
+   "sort": "2019-06",
+   "name": "Extra Pure",
+   "title": "Extra Pure",
+   "code": "Y435/01",
+   "qp": "https://www.ocr.org.uk/Images/621192-question-paper-extra-pure.pdf",
+   "er": "https://www.ocr.org.uk/Images/622828-examiners-report-extra-pure.pdf",
+   "ms": "https://www.ocr.org.uk/Images/621385-mark-scheme-extra-pure.pdf"
+  }
+ }
+}

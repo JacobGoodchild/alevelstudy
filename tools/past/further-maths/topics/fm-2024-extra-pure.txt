@@ -1,0 +1,5 @@
+1|multivariable|Surface z = 12x − 30y + 6xy: stationary points, contours and sections
+2|recurrence|Second-order recurrence: homogeneous solution, then a non-homogeneous one
+3|groups|Symmetries of an equilateral triangle: the group, its table and subgroups
+4|fm-eigen|3×3 matrix: characteristic equation, eigenvectors and diagonalisation
+5|groups proof|Prove an impossibility using prime powers

@@ -1,0 +1,17 @@
+1|series|Find a sum using the standard summation formulae
+2|vectors-3d|Two perpendicular planes: find the unknown c
+3|matrices|Verify (AB)⁻¹ = B⁻¹A⁻¹ and investigate when matrices commute
+4|calculus|Area under y = sec(x/2) (detailed reasoning)
+5|series|Maclaurin series of cos 2x to approximate sin²x
+6|calculus|Integral giving an inverse tan (detailed reasoning)
+7|polar|Convert a Cartesian curve to polar form, sketch r = ±c sin 2θ, and an area
+8|algebra-roots|Cubic with roots α, 1/α and β: exact roots (detailed reasoning)
+9|proof|Induction: 5ⁿ + 2 × 11ⁿ is divisible by 3
+10|complex-demoivre|−1 + i is a cube root of a + bi: find a, b and the other roots (detailed reasoning)
+11|matrices|Describe a rotation and a reflection matrix; find a mirror line
+12|vectors-3d|Area of the triangle made by three intersecting lines
+13|hyperbolic calculus|Derivative of arcosh x from its log form, then integrate arcosh x
+14|matrices vectors-3d|Three planes that do not meet at a point: find the constants
+15|calculus|Integral after completing the square, giving logs (detailed reasoning)
+16|complex-demoivre series|Sum finite series C and S using complex exponentials
+17|differential-equations|Cyclist accelerating then braking: a differential equation model

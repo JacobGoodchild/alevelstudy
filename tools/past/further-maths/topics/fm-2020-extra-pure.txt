@@ -1,0 +1,6 @@
+1|fm-eigen|Eigenvalues and eigenvectors of a 2×2 matrix
+2|recurrence|Verify the particular solution of a non-linear recurrence relation
+3|recurrence complex-demoivre|Second-order recurrence with complex roots: exact real form
+4|groups|Which group axioms hold for several sets and operations
+5|fm-eigen|3×3 matrix and a vector: eigenvector and powers of the matrix (detailed reasoning)
+6|multivariable|Surface z = 4x⁴ + 4y⁴ − 17x²y²: stationary point and its nature

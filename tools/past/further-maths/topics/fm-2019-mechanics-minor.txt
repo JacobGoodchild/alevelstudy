@@ -1,0 +1,6 @@
+1|work-energy-power|Running up a staircase: work done and power for two students
+2|dimensional-analysis|Dimensions of pressure, converting units, and checking a formula
+3|centre-of-mass|Two rectangular laminas joined together: centre of mass and hanging
+4|momentum-impulse|Two model railway trucks colliding: restitution and impulse
+5|work-energy-power fm-forces|Pulling a boat along a canal with two ropes: forces, work and power
+6|centre-of-mass fm-forces|Solid cylinder on a rough slope: does it slide or topple first?

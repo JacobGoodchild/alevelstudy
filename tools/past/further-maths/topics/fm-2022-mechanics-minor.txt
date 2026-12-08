@@ -1,0 +1,6 @@
+1|dimensional-analysis|Dimensions of G; check the escape velocity formula
+2|centre-of-mass fm-forces|Uniform block on a slope: will it slide or topple?
+3|fm-forces|Bead on a rough circular hoop: friction and equilibrium
+4|fm-forces|Beam on smooth ground against a smooth wall, held by a string: forces
+5|momentum-impulse work-energy-power|Two particles projected towards each other vertically: collision and energy
+6|centre-of-mass|Light rod with three particles: centre of mass and hanging angle

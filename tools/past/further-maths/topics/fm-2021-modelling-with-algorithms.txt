@@ -1,0 +1,5 @@
+1|algorithms|Bin packing: first fit and first fit decreasing
+2|networks|Activity network with a missing duration: critical path and float
+3|networks|Odd vertices: why there is always an even number, and route inspection
+4|networks linear-programming|Pipe network with two cuts: capacities and maximum flow
+5|linear-programming|Maths competition revision plan: formulate and solve an LP

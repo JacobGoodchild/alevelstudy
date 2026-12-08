@@ -1745,7 +1745,7 @@
 10,
 7,
 7,
-11,
+13,
 "coordinate-geometry",
 "Parametric equations of a circle: Cartesian form and a related tangent or point"
 ],
@@ -1772,7 +1772,7 @@
 13,
 8,
 9,
-16,
+18,
 "hypothesis-testing binomial",
 "Babies born without wisdom teeth: one-tailed binomial test"
 ],
