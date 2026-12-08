@@ -430,16 +430,20 @@
     if (!set){ app.innerHTML = `<div class="kicker">${s.code}</div><h1>Real past papers</h1><p class="note">The real past paper index for this subject is still being built. Check back soon.</p>`; return; }
     const P = set.papers, ids = Object.keys(P).sort((a,b)=>P[b].sort.localeCompare(P[a].sort)||P[a].name.localeCompare(P[b].name));
     const nq = id => set.q.filter(r=>r[0]===id).length;
-    const ts = allTopics(s).map(t=>({t, n:(PAST.byTopic[s.id+'/'+t.id]||[]).length})).filter(x=>x.n);
+    const M = Marks.all(), got = list => list.filter(x=>M['pp:'+x.pid+'/'+x.q]==='got').length;
+    const ts = allTopics(s).map(t=>{ const l = PAST.byTopic[s.id+'/'+t.id]||[]; return {t, n:l.length, g:got(l)}; }).filter(x=>x.n);
+    const allQ = set.q.map(r=>({pid:r[0], q:r[1]})), gAll = got(allQ);
+    const gp = id => got(allQ.filter(x=>x.pid===id));
     let last='';
     app.innerHTML = `<div class="kicker">${s.code}</div><h1>Real past papers</h1>
-      <p class="lede">Every question from ${set.board}’s published past papers, sorted by topic. Open a topic to see its questions, or use a whole paper as a timed mock.</p>
+      <p class="lede">Real questions from ${set.board}’s published past papers, sorted by topic. Open a topic to see its questions, or use a whole paper as a timed mock.</p>
+      <p class="pp-prog"><b>${gAll}</b> of ${allQ.length} questions marked “Got it”<span class="pp-bar"><i style="width:${allQ.length?Math.round(100*gAll/allQ.length):0}%"></i></span></p>
       <p class="note">${set.note}</p>
       <h2 class="pp-h">By topic</h2>
-      <div class="pp-topics">${ts.map(x=>`<a href="#/${s.id}/${x.t.id}/past"><span>${esc(x.t.title)}</span><b>${x.n}</b></a>`).join('')}</div>
+      <div class="pp-topics">${ts.map(x=>`<a href="#/${s.id}/${x.t.id}/past"><span>${esc(x.t.title)}</span><b>${x.g?`<em>${x.g}/</em>`:''}${x.n}</b>${x.g?`<span class="pp-bar"><i style="width:${Math.round(100*x.g/x.n)}%"></i></span>`:''}</a>`).join('')}</div>
       <h2 class="pp-h">Whole papers</h2>
       <div class="pp-papers">${ids.map(id=>{ const p=P[id]; const yr = p.series!==last?`<h3 class="pq-yr">${p.series}</h3>`:''; last=p.series;
-        return yr+`<div class="pp-row"><div><b>${p.name}</b>: ${p.title} <span class="pp-code">${p.code}</span><small>${nq(id)} questions indexed</small></div>
+        return yr+`<div class="pp-row"><div><b>${p.name}</b>: ${p.title} <span class="pp-code">${p.code}</span><small>${nq(id)?`${nq(id)} questions indexed${gp(id)?` · ${gp(id)} got`:''}`:'Whole paper only: not yet split into questions'}</small></div>
         <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${p.qp}">Question paper ↗</a><a class="btn" target="_blank" rel="noopener" href="${p.ms}">${p.msLabel||'Mark scheme'} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}${p.extra||''}</div></div>`; }).join('')}</div>`;
   }
 
