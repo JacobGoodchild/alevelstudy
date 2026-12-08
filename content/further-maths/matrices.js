@@ -81,7 +81,14 @@
         <p>(b) When $k = 4$, a triangle of area 5 is transformed by $\\mathbf{M}$. Find the area of its image. [2]</p>`,
         a:`<p><b>(a)</b> $\\det\\mathbf{M} = k(k - 1) - 6 = k^2 - k - 6 = (k - 3)(k + 2) = 0 \\Rightarrow k = 3$ or $k = -2$.</p>
         <p><b>(b)</b> $\\det\\mathbf{M} = 16 - 4 - 6 = 6$. The determinant is the area scale factor, so the image has area $5 \\times 6 = 30$.</p>`,
-        tip:'Singular means determinant 0 (no inverse). A negative determinant means the orientation is reversed; the area factor is its size.' }
+        tip:'Singular means determinant 0 (no inverse). A negative determinant means the orientation is reversed; the area factor is its size.' },
+{ title:'Invariant points and invariant lines', marks:6, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>$\\mathbf{M} = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$. (a) Find the line of invariant points of the transformation given by $\\mathbf M$. [2] (b) Find the invariant lines through the origin, and say which is not a line of invariant points. [4]</p>`,
+        a:`<p>(a) Need $\\mathbf M\\begin{pmatrix}x\\\\y\\end{pmatrix} = \\begin{pmatrix}x\\\\y\\end{pmatrix}$: $2x + y = x$ and $x + 2y = y$. Both give $x + y = 0$, so every point on $y = -x$ stays where it is.</p>
+        <p>(b) Take a point $(x, mx)$ on $y = mx$. Its image is $(2x + mx,\\ x + 2mx)$. For the image to be on the same line: $x + 2mx = m(2x + mx)$.</p>
+        <p>Divide by $x$: $1 + 2m = 2m + m^2$, so $m^2 = 1$ and $m = \\pm1$.</p>
+        <p>The invariant lines are $y = x$ and $y = -x$. On $y = x$, $(1, 1) \\mapsto (3, 3)$: points move along the line, so it is invariant but not a line of invariant points.</p>`,
+        tip:'Invariant <i>points</i> do not move at all. An invariant <i>line</i> only has to map onto itself: points may slide along it.' }
     ], // end examples
   });
 })();

@@ -74,6 +74,11 @@
         <p><b>(b)</b> Momentum: $3(4) = 5v \\Rightarrow v = 2.4\\text{ m s}^{-1}$.</p>
         <p>KE before $= \\tfrac12(3)(16) = 24\\text{ J}$; after $= \\tfrac12(5)(2.4)^2 = 14.4\\text{ J}$; lost $= 9.6\\text{ J}$.</p>`,
         tip:'Choose a positive direction and stick to it: the ball’s velocity changes sign, which is why the impulse is so large.' },
+{ title:'An explosion', marks:4, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A shell of mass 3 kg at rest explodes into two pieces. The 1 kg piece moves off at 12 m s⁻¹. Find (a) the velocity of the 2 kg piece [2] (b) the kinetic energy released by the explosion. [2]</p>`,
+        a:`<p>(a) Momentum before is 0, so momentum after is 0: $1 \\times 12 + 2v = 0$, so $v = -6$. The 2 kg piece moves at 6 m s⁻¹ in the opposite direction.</p>
+        <p>(b) KE after $= \\tfrac12(1)(12^2) + \\tfrac12(2)(6^2) = 72 + 36 = 108\\text{ J}$. KE before was 0, so 108 J was released (from chemical energy).</p>`,
+        tip:'Momentum is conserved in an explosion, but kinetic energy is not: it goes up. The lighter piece always gets more of the energy.' },
     ], // end examples
   });
 })();

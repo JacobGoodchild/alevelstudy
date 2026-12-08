@@ -69,7 +69,14 @@
         <p>$D = 400 + 1200(9.8)\\left(\\tfrac1{20}\\right) = 400 + 588 = 988\\text{ N}$.</p>
         <p>$P = Dv = 988 \\times 15 = 14\\,820\\text{ W} \\approx 14.8\\text{ kW}$.</p>
         <p><b>(b)</b> On level ground, at top speed $D = 400$ N: $v = \\dfrac{14\\,820}{400} = 37.1\\text{ m s}^{-1}$.</p>`,
-        tip:'Power = driving force × speed. "Greatest constant speed" means no acceleration, so the driving force just balances the resistance.' }
+        tip:'Power = driving force × speed. "Greatest constant speed" means no acceleration, so the driving force just balances the resistance.' },
+{ title:'Power of a pump', marks:4, source:'In the style of OCR MEI Further Maths Y431 Mechanics Minor',
+        q:`<p>A pump lifts 50 kg of water each minute from a well 12 m deep and delivers it at the surface with speed 4 m s⁻¹. Take $g = 9.8$. Find the useful power of the pump.</p>`,
+        a:`<p>Energy given to each minute’s water:</p>
+        <p>GPE gained $= mgh = 50 \\times 9.8 \\times 12 = 5880\\text{ J}$.</p>
+        <p>KE gained $= \\tfrac12mv^2 = \\tfrac12 \\times 50 \\times 4^2 = 400\\text{ J}$.</p>
+        <p>Power $= \\dfrac{5880 + 400}{60} = 105\\text{ W}$ (3 s.f.).</p>`,
+        tip:'Power is energy per second: find the total energy for the stated time, then divide by that time in seconds. Do not forget the kinetic energy.' }
     ], // end examples
   });
 })();

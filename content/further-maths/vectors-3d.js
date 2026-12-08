@@ -69,7 +69,14 @@
         a:`<p><b>(a)</b> A general point is $(1 + 2t, t, 2 - t)$. Substitute: $(1 + 2t) + 2t + (2 - t) = 9 \\Rightarrow 3 + 3t = 9 \\Rightarrow t = 2$. Point $(5, 2, 0)$.</p>
         <p><b>(b)</b> $\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix} \\times \\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix} = \\begin{pmatrix}1(1) - (-1)(2)\\\\(-1)(1) - 2(1)\\\\2(2) - 1(1)\\end{pmatrix} = \\begin{pmatrix}3\\\\-3\\\\3\\end{pmatrix}$, or $\\begin{pmatrix}1\\\\-1\\\\1\\end{pmatrix}$.</p>
         <p>Check with dot products: $2 - 1 - 1 = 0$ ✓ and $1 - 2 + 1 = 0$ ✓.</p>`,
-        tip:'Always check a vector product by dotting it with both original vectors: each answer should be 0.' }
+        tip:'Always check a vector product by dotting it with both original vectors: each answer should be 0.' },
+{ title:'Do the lines meet? (skew lines)', marks:4, source:'In the style of OCR MEI Further Maths Y420',
+        q:`<p>Show that the lines $\\mathbf r = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix} + s\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$ and $\\mathbf r = \\begin{pmatrix}2\\\\1\\\\0\\end{pmatrix} + t\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}$ are skew.</p>`,
+        a:`<p><b>Not parallel:</b> $\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$ is not a multiple of $\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}$ (the first has $y$-part 0 but the second does not).</p>
+        <p><b>Do not meet:</b> set the lines equal. $x$: $1 + s = 2$, so $s = 1$. $y$: $2 = 1 + t$, so $t = 1$.</p>
+        <p>Check $z$: $3 + s = 4$ but $2t = 2$. $4 \\ne 2$, so there is no point on both lines.</p>
+        <p>The lines are not parallel and do not intersect, so they are skew.</p>`,
+        tip:'Use two equations to find $s$ and $t$, then test them in the third. Skew needs both facts: not parallel <i>and</i> no meeting point.' }
     ], // end examples
   });
 })();
