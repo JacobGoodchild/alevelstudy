@@ -274,6 +274,46 @@
    "qp": "https://www.ocr.org.uk/Images/621192-question-paper-extra-pure.pdf",
    "er": "https://www.ocr.org.uk/Images/622828-examiners-report-extra-pure.pdf",
    "ms": "https://www.ocr.org.uk/Images/621385-mark-scheme-extra-pure.pdf"
+  },
+  "fm-sam-core-pure": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Core Pure",
+   "title": "Core Pure (OCR sample paper, mark scheme at the back)",
+   "code": "Y420",
+   "qp": "https://www.ocr.org.uk/Images/308770-unit-y420-core-pure-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308770-unit-y420-core-pure-sample-assessment-material.pdf",
+   "msFrom": 9
+  },
+  "fm-sam-mechanics-minor": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Mechanics Minor",
+   "title": "Mechanics Minor (OCR sample paper, mark scheme at the back)",
+   "code": "Y431",
+   "qp": "https://www.ocr.org.uk/Images/308772-unit-y431-mechanics-minor-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308772-unit-y431-mechanics-minor-sample-assessment-material.pdf",
+   "msFrom": 9
+  },
+  "fm-sam-modelling-with-algorithms": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Modelling with Algorithms",
+   "title": "Modelling with Algorithms (OCR sample paper, mark scheme at the back)",
+   "code": "Y433",
+   "qp": "https://www.ocr.org.uk/Images/308775-unit-y433-modelling-with-algorithms-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308775-unit-y433-modelling-with-algorithms-sample-assessment-material.pdf",
+   "msFrom": 13
+  },
+  "fm-sam-extra-pure": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Extra Pure",
+   "title": "Extra Pure (OCR sample paper, mark scheme at the back)",
+   "code": "Y435",
+   "qp": "https://www.ocr.org.uk/Images/308777-unit-y435-extra-pure-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308777-unit-y435-extra-pure-sample-assessment-material.pdf",
+   "msFrom": 5
   }
  }
 }

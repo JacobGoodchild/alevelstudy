@@ -1,0 +1,7 @@
+1|momentum-impulse|Particle given an impulse as a vector: new velocity and speed
+2|work-energy-power|Car with a given power: driving force, resistance and acceleration
+3|dimensional-analysis|Dimensions of density and pressure; frequency of an air horn by dimensional analysis
+4|fm-forces centre-of-mass|Non-uniform plank resting on rough ground: equilibrium and friction
+5|work-energy-power|Man on a trapeze: energy model, speed and tension
+6|momentum-impulse work-energy-power|Cat jumping onto a sledge on ice: momentum and energy
+7|centre-of-mass|Cylindrical flower container: centre of mass of a shell with a base, then with water

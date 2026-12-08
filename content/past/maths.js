@@ -243,6 +243,36 @@
 "qp": "https://www.ocr.org.uk/Images/535678-question-paper-pure-mathematics-and-comprehension.pdf",
 "ms": "https://www.ocr.org.uk/Images/535687-mark-scheme-pure-mathematics-and-comprehension.pdf",
 "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/535680-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+},
+"mei-sam-1": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Paper 1",
+"title": "Pure Mathematics and Mechanics (OCR sample paper, mark scheme at the back)",
+"code": "H640/01",
+"qp": "https://www.ocr.org.uk/Images/308741-unit-h640-01-pure-mathematics-and-mechanics-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308741-unit-h640-01-pure-mathematics-and-mechanics-sample-assessment-material.pdf",
+"msFrom": 13
+},
+"mei-sam-2": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Paper 2",
+"title": "Pure Mathematics and Statistics (OCR sample paper, mark scheme at the back)",
+"code": "H640/02",
+"qp": "https://www.ocr.org.uk/Images/308742-unit-h640-02-pure-mathematics-and-statistics-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308742-unit-h640-02-pure-mathematics-and-statistics-sample-assessment-material.pdf",
+"msFrom": 17
+},
+"mei-sam-3": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Paper 3",
+"title": "Pure Mathematics and Comprehension (OCR sample paper: article insert at the front, mark scheme at the back)",
+"code": "H640/03",
+"qp": "https://www.ocr.org.uk/Images/308746-unit-h640-03-pure-mathematics-and-comprehension-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308746-unit-h640-03-pure-mathematics-and-comprehension-sample-assessment-material.pdf",
+"msFrom": 17
 }
 },
 "q": [
@@ -3512,6 +3542,429 @@
 14,
 "proof",
 "Comprehension: proof by contradiction about rectangles"
+],
+[
+"mei-sam-1",
+1,
+2,
+4,
+17,
+"trigonometry",
+"Sector area given: find the angle in radians"
+],
+[
+"mei-sam-1",
+2,
+3,
+4,
+17,
+"sequences-series",
+"Geometric series: find the common ratio from the sum to infinity"
+],
+[
+"mei-sam-1",
+3,
+4,
+4,
+17,
+"algebra",
+"Solve an inequality"
+],
+[
+"mei-sam-1",
+4,
+6,
+4,
+18,
+"differentiation",
+"Differentiate two expressions with powers and a root"
+],
+[
+"mei-sam-1",
+5,
+4,
+5,
+18,
+"forces-newton",
+"Pulling a sledge with a rope at an angle: friction and acceleration"
+],
+[
+"mei-sam-1",
+6,
+4,
+6,
+19,
+"numerical-methods integration",
+"Spreadsheet using the trapezium rule to estimate an integral of √(1 + sin x)"
+],
+[
+"mei-sam-1",
+7,
+10,
+7,
+19,
+"projectiles",
+"Stone projected at 26 m/s: path, greatest height and range (g = 10)"
+],
+[
+"mei-sam-1",
+8,
+7,
+8,
+20,
+"integration",
+"Integrate x²e²ˣ by parts twice"
+],
+[
+"mei-sam-1",
+9,
+8,
+8,
+21,
+"models-kinematics forces-newton",
+"Box hit across a floor: linking stopping distance and time, then the friction acting"
+],
+[
+"mei-sam-1",
+10,
+15,
+9,
+21,
+"exp-log differentiation",
+"Grey and red squirrel populations: exponential models, rates and when they are equal"
+],
+[
+"mei-sam-1",
+11,
+9,
+10,
+23,
+"coordinate-geometry differentiation",
+"Ellipse in parametric form: tangent at a point and the triangle it makes with the axes"
+],
+[
+"mei-sam-1",
+12,
+9,
+10,
+24,
+"models-kinematics vectors",
+"Model boat with velocity in i and j: show it is never at rest, then find its position"
+],
+[
+"mei-sam-1",
+13,
+4,
+10,
+25,
+"algebra",
+"When part of a quadratic’s graph dips below the x-axis: discriminant (detailed reasoning)"
+],
+[
+"mei-sam-1",
+14,
+9,
+11,
+26,
+"forces-newton",
+"Two blocks joined by a rigid bar on a rough surface: friction, tension or thrust in the bar"
+],
+[
+"mei-sam-1",
+15,
+6,
+11,
+27,
+"moments",
+"Uniform shelf on two supports: where a heavy point load can go without the shelf tipping"
+],
+[
+"mei-sam-2",
+1,
+5,
+4,
+21,
+"algebra coordinate-geometry",
+"Where a line meets the curve y = x² + x (detailed reasoning)"
+],
+[
+"mei-sam-2",
+2,
+4,
+4,
+21,
+"graphs",
+"Two transformations mapping y = x³ onto y = 2x³ − 1"
+],
+[
+"mei-sam-2",
+3,
+3,
+4,
+22,
+"integration trigonometry",
+"Evaluate a definite integral of cos 3x exactly"
+],
+[
+"mei-sam-2",
+4,
+5,
+4,
+22,
+"functions",
+"Inverse of a cubic on a restricted domain: domain and range"
+],
+[
+"mei-sam-2",
+5,
+2,
+4,
+22,
+"binomial",
+"Blue eyes: binomial probability for a sample of 20"
+],
+[
+"mei-sam-2",
+6,
+4,
+5,
+22,
+"normal",
+"Maximum October temperatures: a Normal model"
+],
+[
+"mei-sam-2",
+7,
+4,
+6,
+23,
+"probability",
+"Two events: find a conditional probability"
+],
+[
+"mei-sam-2",
+8,
+3,
+6,
+23,
+"sampling-data",
+"Distances between men’s eyes: mean, standard deviation and outliers"
+],
+[
+"mei-sam-2",
+9,
+4,
+6,
+23,
+"sampling-data hypothesis-testing",
+"Geyser eruption durations and waiting times: scatter diagram and correlation"
+],
+[
+"mei-sam-2",
+10,
+3,
+7,
+24,
+"sampling-data",
+"Choosing a sampling method to survey internet use in a town"
+],
+[
+"mei-sam-2",
+11,
+4,
+8,
+24,
+"proof",
+"Prove by contradiction that irrational plus rational is irrational"
+],
+[
+"mei-sam-2",
+12,
+6,
+8,
+24,
+"differentiation",
+"Implicit differentiation on the curve 2x³ + y³ = 5y"
+],
+[
+"mei-sam-2",
+13,
+6,
+8,
+25,
+"integration",
+"Definite integral giving a + b ln c (by substitution)"
+],
+[
+"mei-sam-2",
+14,
+12,
+9,
+26,
+"integration algebra",
+"Mass in a chemical reaction: partial fractions and a separable differential equation"
+],
+[
+"mei-sam-2",
+15,
+15,
+9,
+27,
+"sampling-data normal hypothesis-testing",
+"Battery lifetimes: summary statistics, a Normal model and a hypothesis test"
+],
+[
+"mei-sam-2",
+16,
+20,
+12,
+29,
+"sampling-data",
+"Large data set (life expectancy): histograms and comparing distributions"
+],
+[
+"mei-sam-3",
+1,
+2,
+8,
+21,
+"algebra",
+"Write the sum of two fractions as a single fraction"
+],
+[
+"mei-sam-3",
+2,
+4,
+8,
+21,
+"sequences-series",
+"Binomial expansion of a negative power and when it is valid"
+],
+[
+"mei-sam-3",
+3,
+4,
+8,
+22,
+"vectors",
+"Show that three points in 3D are collinear"
+],
+[
+"mei-sam-3",
+4,
+3,
+8,
+22,
+"sequences-series exp-log",
+"Sum of logs that telescopes to −ln 5"
+],
+[
+"mei-sam-3",
+5,
+5,
+9,
+23,
+"coordinate-geometry trigonometry",
+"Circle through (1, 0) and (7, 0): area of the part below the x-axis (detailed reasoning)"
+],
+[
+"mei-sam-3",
+6,
+5,
+10,
+23,
+"differentiation",
+"Points of inflection of a quartic"
+],
+[
+"mei-sam-3",
+7,
+2,
+10,
+23,
+"proof",
+"Disprove a statement about reciprocals with a counter-example"
+],
+[
+"mei-sam-3",
+8,
+8,
+11,
+24,
+"trigonometry",
+"Bent rod rotating about the origin: height of its end in terms of θ, and its greatest value"
+],
+[
+"mei-sam-3",
+9,
+7,
+12,
+26,
+"trigonometry functions",
+"Write cos θ + 2 sin θ as R cos(θ − α), then find a constant from the maximum of a related function"
+],
+[
+"mei-sam-3",
+10,
+10,
+12,
+26,
+"numerical-methods algebra",
+"Quartic: show a root, locate another by sign change, then Newton–Raphson"
+],
+[
+"mei-sam-3",
+11,
+10,
+13,
+28,
+"differentiation exp-log sequences-series",
+"Stationary points of e⁻ˣ sin x: x-values form an arithmetic sequence, y-values a geometric one"
+],
+[
+"mei-sam-3",
+12,
+1,
+14,
+28,
+"trigonometry",
+"Comprehension: perimeter of the smaller hexagon around a circle"
+],
+[
+"mei-sam-3",
+13,
+3,
+14,
+29,
+"trigonometry",
+"Comprehension: perimeter of the larger hexagon"
+],
+[
+"mei-sam-3",
+14,
+3,
+14,
+29,
+"algebra",
+"Comprehension: show two expressions are equivalent"
+],
+[
+"mei-sam-3",
+15,
+5,
+15,
+30,
+"trigonometry",
+"Comprehension: perimeter of a 12-sided polygon around a unit circle using tan 15°"
+],
+[
+"mei-sam-3",
+16,
+3,
+15,
+30,
+"trigonometry",
+"Comprehension: bounds for π from 12-sided polygons"
 ]
 ]
 });

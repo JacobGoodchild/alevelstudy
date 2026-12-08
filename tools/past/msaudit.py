@@ -18,11 +18,14 @@ for pid in sorted(P):
         ms=q.get('ms') or prev; prev=ms
         if q['q'] not in topics: continue
         tot+=1
-        if not ms: print(pid,q['q'],'NO PAGE'); bad+=1; continue
-        pg=pages[ms-1] if ms<=len(pages) else ''
+        if not ms or ms<P[pid].get('msFrom',0): ms=0
+        if not ms: pg=''
+        else: pg=None
+        if pg is None: pg=pages[ms-1] if ms<=len(pages) else ''
         if not re.search(r'(?m)^\s{0,8}%d\s*(\.|\(|\s{2,}|$)'%q['q'],pg):
             # find first page that does
-            cand=[i+1 for i,p in enumerate(pages) if i>1 and re.search(r'(?m)^\s{0,8}%d\s*(\(|\s{2,})\S'%q['q'],p)]
+            lo=P[pid].get('msFrom',2)-1
+            cand=[i+1 for i,p in enumerate(pages) if i>=max(lo,2) and re.search(r'(?m)^\s{0,8}%d\s*(\(|\s{2,})\S'%q['q'],p)]
             print(pid,q['q'],'page',ms,'-> candidates',cand[:4]); bad+=1
             if cand: FIX.setdefault(pid,{})[q['q']]=cand[0]
 print(subj,'checked',tot,'suspect',bad)

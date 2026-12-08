@@ -1,0 +1,16 @@
+1|vectors-3d|Acute angle between two lines in vector form
+2|complex-basics|Loci on an Argand diagram: a half-line and a circle touching an axis
+3|matrices|Image of the unit square under a matrix, then an invariant line through the origin
+4|algebra-roots complex-basics|Cubic with a complex root 1 + 2i: find the other roots and the coefficient
+5|series algebra-roots|Partial fractions, then the method of differences for a sum
+6|hyperbolic|Parametric curve with cosh and sinh: show it is xy = 1, then a geometric property of a point on it
+7|series|Maclaurin series for ln(1 + x): approximate ln 1.5, its error and limits, then a cubic approximation for ln((1 + x)/(1 − x))
+8|vectors-3d|Cartesian equation of the plane through three points
+9|polar|Rose curve r = a sin 3θ: sketch and area of a loop (detailed reasoning)
+10|differential-equations|First-order differential equation with an integrating factor; show y decreases
+11|proof series|Conjecture about a sum with factorials: find the constants, then prove by induction
+12|calculus|Derivative of arctan x; mean value of 1/(1 + x²) and a volume of revolution (detailed reasoning)
+13|matrices vectors-3d|3×3 matrix with a parameter k: determinant, solving equations, and three planes
+14|complex-demoivre|De Moivre’s theorem: prove it, then express powers of cos in multiple angles
+15|calculus hyperbolic|Integrate arsinh 2x to get an exact log answer (detailed reasoning)
+16|differential-equations|Object on a spring: second-order differential equation model of oscillations

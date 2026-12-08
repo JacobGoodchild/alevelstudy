@@ -1,0 +1,15 @@
+1|trigonometry|Sector area given: find the angle in radians
+2|sequences-series|Geometric series: find the common ratio from the sum to infinity
+3|algebra|Solve an inequality
+4|differentiation|Differentiate two expressions with powers and a root
+5|forces-newton|Pulling a sledge with a rope at an angle: friction and acceleration
+6|numerical-methods integration|Spreadsheet using the trapezium rule to estimate an integral of √(1 + sin x)
+7|projectiles|Stone projected at 26 m/s: path, greatest height and range (g = 10)
+8|integration|Integrate x²e²ˣ by parts twice
+9|models-kinematics forces-newton|Box hit across a floor: linking stopping distance and time, then the friction acting
+10|exp-log differentiation|Grey and red squirrel populations: exponential models, rates and when they are equal
+11|coordinate-geometry differentiation|Ellipse in parametric form: tangent at a point and the triangle it makes with the axes
+12|models-kinematics vectors|Model boat with velocity in i and j: show it is never at rest, then find its position
+13|algebra|When part of a quadratic’s graph dips below the x-axis: discriminant (detailed reasoning)
+14|forces-newton|Two blocks joined by a rigid bar on a rough surface: friction, tension or thrust in the bar
+15|moments|Uniform shelf on two supports: where a heavy point load can go without the shelf tipping

@@ -276,6 +276,46 @@
 "qp": "https://www.ocr.org.uk/Images/621192-question-paper-extra-pure.pdf",
 "er": "https://www.ocr.org.uk/Images/622828-examiners-report-extra-pure.pdf",
 "ms": "https://www.ocr.org.uk/Images/621385-mark-scheme-extra-pure.pdf"
+},
+"fm-sam-core-pure": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Core Pure",
+"title": "Core Pure (OCR sample paper, mark scheme at the back)",
+"code": "Y420",
+"qp": "https://www.ocr.org.uk/Images/308770-unit-y420-core-pure-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308770-unit-y420-core-pure-sample-assessment-material.pdf",
+"msFrom": 9
+},
+"fm-sam-mechanics-minor": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Mechanics Minor",
+"title": "Mechanics Minor (OCR sample paper, mark scheme at the back)",
+"code": "Y431",
+"qp": "https://www.ocr.org.uk/Images/308772-unit-y431-mechanics-minor-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308772-unit-y431-mechanics-minor-sample-assessment-material.pdf",
+"msFrom": 9
+},
+"fm-sam-modelling-with-algorithms": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Modelling with Algorithms",
+"title": "Modelling with Algorithms (OCR sample paper, mark scheme at the back)",
+"code": "Y433",
+"qp": "https://www.ocr.org.uk/Images/308775-unit-y433-modelling-with-algorithms-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308775-unit-y433-modelling-with-algorithms-sample-assessment-material.pdf",
+"msFrom": 13
+},
+"fm-sam-extra-pure": {
+"series": "Sample paper",
+"sort": "2017-00",
+"name": "Extra Pure",
+"title": "Extra Pure (OCR sample paper, mark scheme at the back)",
+"code": "Y435",
+"qp": "https://www.ocr.org.uk/Images/308777-unit-y435-extra-pure-sample-assessment-material.pdf",
+"ms": "https://www.ocr.org.uk/Images/308777-unit-y435-extra-pure-sample-assessment-material.pdf",
+"msFrom": 5
 }
 },
 "q": [
@@ -2402,6 +2442,321 @@
 14,
 "groups proof",
 "Numbers a + b√7: prove a result, then show the set forms a group"
+],
+[
+"fm-sam-core-pure",
+1,
+3,
+2,
+13,
+"vectors-3d",
+"Acute angle between two lines in vector form"
+],
+[
+"fm-sam-core-pure",
+2,
+6,
+2,
+13,
+"complex-basics",
+"Loci on an Argand diagram: a half-line and a circle touching an axis"
+],
+[
+"fm-sam-core-pure",
+3,
+6,
+2,
+14,
+"matrices",
+"Image of the unit square under a matrix, then an invariant line through the origin"
+],
+[
+"fm-sam-core-pure",
+4,
+5,
+2,
+14,
+"algebra-roots complex-basics",
+"Cubic with a complex root 1 + 2i: find the other roots and the coefficient"
+],
+[
+"fm-sam-core-pure",
+5,
+7,
+2,
+15,
+"series algebra-roots",
+"Partial fractions, then the method of differences for a sum"
+],
+[
+"fm-sam-core-pure",
+6,
+6,
+3,
+17,
+"hyperbolic",
+"Parametric curve with cosh and sinh: show it is xy = 1, then a geometric property of a point on it"
+],
+[
+"fm-sam-core-pure",
+7,
+11,
+4,
+17,
+"series",
+"Maclaurin series for ln(1 + x): approximate ln 1.5, its error and limits, then a cubic approximation for ln((1 + x)/(1 − x))"
+],
+[
+"fm-sam-core-pure",
+8,
+5,
+4,
+19,
+"vectors-3d",
+"Cartesian equation of the plane through three points"
+],
+[
+"fm-sam-core-pure",
+9,
+7,
+4,
+20,
+"polar",
+"Rose curve r = a sin 3θ: sketch and area of a loop (detailed reasoning)"
+],
+[
+"fm-sam-core-pure",
+10,
+9,
+4,
+21,
+"differential-equations",
+"First-order differential equation with an integrating factor; show y decreases"
+],
+[
+"fm-sam-core-pure",
+11,
+9,
+5,
+22,
+"proof series",
+"Conjecture about a sum with factorials: find the constants, then prove by induction"
+],
+[
+"fm-sam-core-pure",
+12,
+13,
+5,
+23,
+"calculus",
+"Derivative of arctan x; mean value of 1/(1 + x²) and a volume of revolution (detailed reasoning)"
+],
+[
+"fm-sam-core-pure",
+13,
+13,
+6,
+25,
+"matrices vectors-3d",
+"3×3 matrix with a parameter k: determinant, solving equations, and three planes"
+],
+[
+"fm-sam-core-pure",
+14,
+18,
+7,
+26,
+"complex-demoivre",
+"De Moivre’s theorem: prove it, then express powers of cos in multiple angles"
+],
+[
+"fm-sam-core-pure",
+15,
+8,
+7,
+28,
+"calculus hyperbolic",
+"Integrate arsinh 2x to get an exact log answer (detailed reasoning)"
+],
+[
+"fm-sam-core-pure",
+16,
+18,
+8,
+29,
+"differential-equations",
+"Object on a spring: second-order differential equation model of oscillations"
+],
+[
+"fm-sam-mechanics-minor",
+1,
+4,
+2,
+13,
+"momentum-impulse",
+"Particle given an impulse as a vector: new velocity and speed"
+],
+[
+"fm-sam-mechanics-minor",
+2,
+5,
+2,
+13,
+"work-energy-power",
+"Car with a given power: driving force, resistance and acceleration"
+],
+[
+"fm-sam-mechanics-minor",
+3,
+8,
+2,
+14,
+"dimensional-analysis",
+"Dimensions of density and pressure; frequency of an air horn by dimensional analysis"
+],
+[
+"fm-sam-mechanics-minor",
+4,
+9,
+3,
+15,
+"fm-forces centre-of-mass",
+"Non-uniform plank resting on rough ground: equilibrium and friction"
+],
+[
+"fm-sam-mechanics-minor",
+5,
+11,
+4,
+16,
+"work-energy-power",
+"Man on a trapeze: energy model, speed and tension"
+],
+[
+"fm-sam-mechanics-minor",
+6,
+14,
+5,
+17,
+"momentum-impulse work-energy-power",
+"Cat jumping onto a sledge on ice: momentum and energy"
+],
+[
+"fm-sam-mechanics-minor",
+7,
+9,
+6,
+19,
+"centre-of-mass",
+"Cylindrical flower container: centre of mass of a shell with a base, then with water"
+],
+[
+"fm-sam-modelling-with-algorithms",
+1,
+7,
+2,
+17,
+"algorithms",
+"Trace an algorithm using Floor(x) and say what sequence it generates"
+],
+[
+"fm-sam-modelling-with-algorithms",
+2,
+4,
+3,
+17,
+"networks",
+"Part of an activity network: early and late times and the float of an activity"
+],
+[
+"fm-sam-modelling-with-algorithms",
+3,
+6,
+4,
+18,
+"networks",
+"Transport links between six cities: complete a table of shortest times between them"
+],
+[
+"fm-sam-modelling-with-algorithms",
+4,
+8,
+5,
+19,
+"algorithms",
+"A sorting algorithm described in passes: trace it, count comparisons and swaps, its order"
+],
+[
+"fm-sam-modelling-with-algorithms",
+5,
+14,
+6,
+20,
+"networks",
+"Network of ten vertices from a table: the tabular form of Prim’s algorithm"
+],
+[
+"fm-sam-modelling-with-algorithms",
+6,
+9,
+7,
+22,
+"linear-programming",
+"Manufacturing three medicines from limited ingredients: formulate an LP and use simplex"
+],
+[
+"fm-sam-modelling-with-algorithms",
+7,
+12,
+8,
+23,
+"networks linear-programming",
+"Drainage pipes from a field to a river: flows, cuts and maximum flow"
+],
+[
+"fm-sam-extra-pure",
+1,
+10,
+2,
+9,
+"groups",
+"Multiplication modulo 19: a cyclic group of order 9, another generator, and isomorphisms"
+],
+[
+"fm-sam-extra-pure",
+2,
+4,
+2,
+10,
+"groups",
+"Composition table on five elements: is it a group?"
+],
+[
+"fm-sam-extra-pure",
+3,
+12,
+2,
+10,
+"recurrence",
+"Second-order recurrence with a repeated root, then a related sequence and its limit"
+],
+[
+"fm-sam-extra-pure",
+4,
+16,
+3,
+12,
+"multivariable",
+"Surface g(x, y, z) = 0: partial derivatives and a vector lying in every tangent plane"
+],
+[
+"fm-sam-extra-pure",
+5,
+18,
+3,
+14,
+"fm-eigen",
+"3×3 rotation matrix: axis of rotation from an eigenvector and the angle (detailed reasoning)"
 ]
 ]
 });

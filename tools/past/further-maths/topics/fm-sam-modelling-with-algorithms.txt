@@ -1,0 +1,7 @@
+1|algorithms|Trace an algorithm using Floor(x) and say what sequence it generates
+2|networks|Part of an activity network: early and late times and the float of an activity
+3|networks|Transport links between six cities: complete a table of shortest times between them
+4|algorithms|A sorting algorithm described in passes: trace it, count comparisons and swaps, its order
+5|networks|Network of ten vertices from a table: the tabular form of Prim’s algorithm
+6|linear-programming|Manufacturing three medicines from limited ingredients: formulate an LP and use simplex
+7|networks linear-programming|Drainage pipes from a field to a river: flows, cuts and maximum flow

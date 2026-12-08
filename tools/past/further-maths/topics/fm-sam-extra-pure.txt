@@ -1,0 +1,5 @@
+1|groups|Multiplication modulo 19: a cyclic group of order 9, another generator, and isomorphisms
+2|groups|Composition table on five elements: is it a group?
+3|recurrence|Second-order recurrence with a repeated root, then a related sequence and its limit
+4|multivariable|Surface g(x, y, z) = 0: partial derivatives and a vector lying in every tangent plane
+5|fm-eigen|3×3 rotation matrix: axis of rotation from an eigenvector and the angle (detailed reasoning)

@@ -1,0 +1,16 @@
+1|algebra|Write the sum of two fractions as a single fraction
+2|sequences-series|Binomial expansion of a negative power and when it is valid
+3|vectors|Show that three points in 3D are collinear
+4|sequences-series exp-log|Sum of logs that telescopes to −ln 5
+5|coordinate-geometry trigonometry|Circle through (1, 0) and (7, 0): area of the part below the x-axis (detailed reasoning)
+6|differentiation|Points of inflection of a quartic
+7|proof|Disprove a statement about reciprocals with a counter-example
+8|trigonometry|Bent rod rotating about the origin: height of its end in terms of θ, and its greatest value
+9|trigonometry functions|Write cos θ + 2 sin θ as R cos(θ − α), then find a constant from the maximum of a related function
+10|numerical-methods algebra|Quartic: show a root, locate another by sign change, then Newton–Raphson
+11|differentiation exp-log sequences-series|Stationary points of e⁻ˣ sin x: x-values form an arithmetic sequence, y-values a geometric one
+12|trigonometry|Comprehension: perimeter of the smaller hexagon around a circle
+13|trigonometry|Comprehension: perimeter of the larger hexagon
+14|algebra|Comprehension: show two expressions are equivalent
+15|trigonometry|Comprehension: perimeter of a 12-sided polygon around a unit circle using tan 15°
+16|trigonometry|Comprehension: bounds for π from 12-sided polygons

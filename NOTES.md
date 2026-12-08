@@ -90,3 +90,8 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 ### Mark-scheme page check (8 Dec 2026)
 - `tools/past/msaudit.py <subject> <papers.json> <pdf dir> [--fix]` checks that each question's mark-scheme page shows that question number, and with `--fix` moves it to the first page that does.
 - Fixed 39 wrong mark-scheme pages (Maths 23, Further Maths 14, Physics 2); these were mostly questions whose page had fallen back to the previous question's page. CS pages all correct. All now pass.
+
+### OCR sample papers (added 8 Dec 2026)
+- Added OCR's official sample assessment materials (series "Sample paper", sort "2017-00"): Maths H640/01-03 (47 questions) and Further Maths Y420, Y431, Y433, Y435 (35 questions). Each is one PDF with the question paper first and the mark scheme at the back (H640/03 also has the article insert at the front), so `qp` and `ms` are the same URL.
+- Extraction: split each PDF at the mark-scheme start (`msFrom` in the config), ran qx.py on the two halves, then added `msFrom − 1` to the mark-scheme pages. `msaudit.py` honours `msFrom` so it never picks a question-paper page.
+- Every description checked against the paper with ocr_parts.py; mark-scheme pages all pass msaudit. Totals: 100/100/75, 144/60/60/60.

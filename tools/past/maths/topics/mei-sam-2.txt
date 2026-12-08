@@ -1,0 +1,16 @@
+1|algebra coordinate-geometry|Where a line meets the curve y = x² + x (detailed reasoning)
+2|graphs|Two transformations mapping y = x³ onto y = 2x³ − 1
+3|integration trigonometry|Evaluate a definite integral of cos 3x exactly
+4|functions|Inverse of a cubic on a restricted domain: domain and range
+5|binomial|Blue eyes: binomial probability for a sample of 20
+6|normal|Maximum October temperatures: a Normal model
+7|probability|Two events: find a conditional probability
+8|sampling-data|Distances between men’s eyes: mean, standard deviation and outliers
+9|sampling-data hypothesis-testing|Geyser eruption durations and waiting times: scatter diagram and correlation
+10|sampling-data|Choosing a sampling method to survey internet use in a town
+11|proof|Prove by contradiction that irrational plus rational is irrational
+12|differentiation|Implicit differentiation on the curve 2x³ + y³ = 5y
+13|integration|Definite integral giving a + b ln c (by substitution)
+14|integration algebra|Mass in a chemical reaction: partial fractions and a separable differential equation
+15|sampling-data normal hypothesis-testing|Battery lifetimes: summary statistics, a Normal model and a hypothesis test
+16|sampling-data|Large data set (life expectancy): histograms and comparing distributions

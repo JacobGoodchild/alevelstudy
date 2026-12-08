@@ -241,6 +241,36 @@
    "qp": "https://www.ocr.org.uk/Images/535678-question-paper-pure-mathematics-and-comprehension.pdf",
    "ms": "https://www.ocr.org.uk/Images/535687-mark-scheme-pure-mathematics-and-comprehension.pdf",
    "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://www.ocr.org.uk/Images/535680-question-paper-pure-mathematics-and-comprehension-insert.pdf\">Article (insert) ↗</a>"
+  },
+  "mei-sam-1": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Paper 1",
+   "title": "Pure Mathematics and Mechanics (OCR sample paper, mark scheme at the back)",
+   "code": "H640/01",
+   "qp": "https://www.ocr.org.uk/Images/308741-unit-h640-01-pure-mathematics-and-mechanics-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308741-unit-h640-01-pure-mathematics-and-mechanics-sample-assessment-material.pdf",
+   "msFrom": 13
+  },
+  "mei-sam-2": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Paper 2",
+   "title": "Pure Mathematics and Statistics (OCR sample paper, mark scheme at the back)",
+   "code": "H640/02",
+   "qp": "https://www.ocr.org.uk/Images/308742-unit-h640-02-pure-mathematics-and-statistics-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308742-unit-h640-02-pure-mathematics-and-statistics-sample-assessment-material.pdf",
+   "msFrom": 17
+  },
+  "mei-sam-3": {
+   "series": "Sample paper",
+   "sort": "2017-00",
+   "name": "Paper 3",
+   "title": "Pure Mathematics and Comprehension (OCR sample paper: article insert at the front, mark scheme at the back)",
+   "code": "H640/03",
+   "qp": "https://www.ocr.org.uk/Images/308746-unit-h640-03-pure-mathematics-and-comprehension-sample-assessment-material.pdf",
+   "ms": "https://www.ocr.org.uk/Images/308746-unit-h640-03-pure-mathematics-and-comprehension-sample-assessment-material.pdf",
+   "msFrom": 17
   }
  }
 }

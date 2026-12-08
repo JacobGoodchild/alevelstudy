@@ -14,5 +14,5 @@ for pid in sys.argv[4:]:
     for l in open(f'{subj}/topics/{pid}.txt'):
         if not l.strip() or l.startswith('#'): continue
         n=int(l.split('|')[0]); a=starts[n]; b=starts.get(n+1, a+2500)
-        seg=re.sub(r'\s+',' ',full[a:b]); seg=re.sub(r'© OCR.*?(Turn over|$)','',seg)
+        seg=re.sub(r'\s+',' ',full[a:b]); seg=re.sub(r'© OCR.{0,40}?(Turn over|$)',' ',seg)
         print(f'== {pid} {l.strip()[:130]}\n   {seg[:420]}')
