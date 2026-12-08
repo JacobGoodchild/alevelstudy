@@ -65,7 +65,12 @@
         q:`<p>Show that, for small $\\theta$ (in radians), $\\dfrac{1 - \\cos 2\\theta}{\\theta\\tan\\theta} \\approx 2$.</p>`,
         a:`<p>$\\cos 2\\theta \\approx 1 - \\tfrac12(2\\theta)^2 = 1 - 2\\theta^2$, so $1 - \\cos2\\theta \\approx 2\\theta^2$. And $\\theta\\tan\\theta \\approx \\theta^2$.</p>
         <p>So the expression $\\approx \\dfrac{2\\theta^2}{\\theta^2} = 2$ ✓</p>`,
-        tip:'Replace the whole angle: $\\cos 2\\theta \\approx 1 - \\tfrac12(2\\theta)^2$, not $1 - 2\\cdot\\tfrac12\\theta^2$.' }
+        tip:'Replace the whole angle: $\\cos 2\\theta \\approx 1 - \\tfrac12(2\\theta)^2$, not $1 - 2\\cdot\\tfrac12\\theta^2$.' },
+{ title:'Proving an identity with double angles', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Prove that $\\dfrac{\\sin 2x}{1 + \\cos 2x} \\equiv \\tan x$.</p>`,
+        a:`<p>Start from the left-hand side. Use $\\sin 2x = 2\\sin x\\cos x$ and $\\cos 2x = 2\\cos^2 x - 1$, so $1 + \\cos 2x = 2\\cos^2 x$.</p>
+        <p>$\\dfrac{\\sin 2x}{1 + \\cos 2x} = \\dfrac{2\\sin x\\cos x}{2\\cos^2 x} = \\dfrac{\\sin x}{\\cos x} = \\tan x$, as required.</p>`,
+        tip:'Choose the version of $\\cos 2x$ that cancels the 1. Work on one side only, and finish by writing the other side.' }
     ], // end examples
   });
 })();

@@ -60,7 +60,12 @@
         a:`<p>Careful: $16$ is the <b>variance</b>, so $\\sigma = 4$. The interval is $\\mu \\pm \\sigma$.</p>
         <p>$\\text{P}(46 \\lt X \\lt 54) = 0.6827$.</p>
         <p>About two-thirds of values lie within one standard deviation of the mean (about 95% within two).</p>`,
-        tip:'$\\text{N}(\\mu, \\sigma^2)$: the second number is the variance. Square-root it before you standardise.' }
+        tip:'$\\text{N}(\\mu, \\sigma^2)$: the second number is the variance. Square-root it before you standardise.' },
+{ title:'Is a Normal model sensible?', marks:3, source:'In the style of OCR MEI H640',
+        q:`<p>The times, in minutes, that customers wait on a phone line have mean 8 and standard deviation 6. Someone suggests modelling the wait as $\\text{N}(8, 6^2)$. Use this model to find the probability of a negative wait, and comment on whether the model is suitable.</p>`,
+        a:`<p>$\\text{P}(T \\lt 0) = \\text{P}\\left(Z \\lt \\dfrac{0 - 8}{6}\\right) = \\text{P}(Z \\lt -1.333) = 0.0912$.</p>
+        <p>The model says about 9% of waits are negative, which is impossible. So the Normal model is not suitable: the times cannot go below 0 and are probably skewed.</p>`,
+        tip:'A quick test: if the mean is less than about 2 standard deviations above 0, a Normal model gives noticeable impossible negative values.' }
     ], // end examples
   });
 })();

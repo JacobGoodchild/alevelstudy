@@ -59,7 +59,15 @@
         q:`<p>Find the gradient of the curve $x^2 + xy + y^2 = 7$ at the point $(1, 2)$.</p>`,
         a:`<p>Differentiate term by term: $2x + \\left(y + x\\dfrac{dy}{dx}\\right) + 2y\\dfrac{dy}{dx} = 0$.</p>
         <p>At $(1,2)$: $2 + 2 + \\dfrac{dy}{dx}(1 + 4) = 0 \\Rightarrow \\dfrac{dy}{dx} = -\\dfrac45$.</p>`,
-        tip:'$xy$ needs the product rule; every $y$ term picks up a $dy/dx$.' }
+        tip:'$xy$ needs the product rule; every $y$ term picks up a $dy/dx$.' },
+{ title:'Optimisation: the open box', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>Squares of side $x$ cm are cut from each corner of a 12 cm by 12 cm sheet of card, and the sides are folded up to make an open box. (a) Show that the volume is $V = x(12 - 2x)^2$. [1] (b) <b>In this question you must show detailed reasoning.</b> Find the maximum volume, showing it is a maximum. [5]</p>`,
+        a:`<p>(a) The base is $(12 - 2x)$ by $(12 - 2x)$ and the height is $x$, so $V = x(12 - 2x)^2$.</p>
+        <p>(b) Expand: $V = 144x - 48x^2 + 4x^3$, so $\\dfrac{dV}{dx} = 144 - 96x + 12x^2 = 12(x - 2)(x - 6)$.</p>
+        <p>$\\dfrac{dV}{dx} = 0$ gives $x = 2$ or $x = 6$. But $x = 6$ leaves no base ($12 - 2x = 0$), so $x = 2$.</p>
+        <p>$\\dfrac{d^2V}{dx^2} = 24x - 96 = -48 \\lt 0$ at $x = 2$, so it is a maximum.</p>
+        <p>$V = 2 \\times 8^2 = 128\\text{ cm}^3$.</p>`,
+        tip:'Always say why you reject the other root. It must make sense in context: here $0 \\lt x \\lt 6$.' }
     ], // end examples
   });
 })();

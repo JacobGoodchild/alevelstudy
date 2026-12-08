@@ -57,7 +57,13 @@
         q:`<p>It is thought that $y = ax^n$. A graph of $\\ln y$ against $\\ln x$ is a straight line with gradient 1.5 and intercept 0.70 on the $\\ln y$ axis. Find $a$ and $n$.</p>`,
         a:`<p>Take logs: $\\ln y = \\ln a + n\\ln x$ — a straight line with gradient $n$ and intercept $\\ln a$.</p>
         <p>$n = 1.5$; $\\ln a = 0.70 \\Rightarrow a = e^{0.70} = 2.01$. So $y = 2.01x^{1.5}$.</p>`,
-        tip:'$y = ax^n$ → plot $\\ln y$ vs $\\ln x$. $y = ab^x$ → plot $\\ln y$ vs $x$ (gradient $\\ln b$).' }
+        tip:'$y = ax^n$ → plot $\\ln y$ vs $\\ln x$. $y = ab^x$ → plot $\\ln y$ vs $x$ (gradient $\\ln b$).' },
+{ title:'Unknown in two different powers', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Solve $2^x = 5^{x-1}$, giving your answer in the form $\\dfrac{\\ln a}{\\ln b}$, and then to 3 significant figures.</p>`,
+        a:`<p>Take $\\ln$ of both sides: $x\\ln 2 = (x - 1)\\ln 5$.</p>
+        <p>Expand and collect the $x$ terms: $x\\ln 5 - x\\ln 2 = \\ln 5$, so $x(\\ln 5 - \\ln 2) = \\ln 5$.</p>
+        <p>$x = \\dfrac{\\ln 5}{\\ln 2.5} = 1.76$ (3 s.f.).</p>`,
+        tip:'Logs turn powers into multiples. Then it is an ordinary linear equation: get the $x$ terms on one side and factorise.' }
     ], // end examples
   });
 })();
