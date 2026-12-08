@@ -405,14 +405,23 @@
   function renderPast(list){
     const P = PAST.papers;
     const sorted = list.slice().sort((a,b)=> P[b.pid].sort.localeCompare(P[a.pid].sort) || P[a.pid].name.localeCompare(P[b.pid].name) || a.q-b.q);
-    let last = '';
-    return `<div class="past">${sorted.map(x=>{ const p = P[x.pid], id = 'pp:'+x.pid+'/'+x.q, v = Marks.all()[id]||'';
-      const yr = p.series!==last ? `<h3 class="pq-yr">${p.series}</h3>` : ''; last = p.series;
-      return yr + `<div class="pq" data-mark="${v}"><div class="pq-h"><span><b>${p.name}</b> · Question ${x.q}</span><span class="mk">${x.marks} mark${x.marks===1?'':'s'}</span></div>
+    const groups = []; sorted.forEach(x=>{ const g = groups[groups.length-1]; if (g && g.series===P[x.pid].series) g.items.push(x); else groups.push({ series:P[x.pid].series, items:[x] }); });
+    const names = [...new Set(sorted.map(x=>P[x.pid].name))].sort();
+    const card = x => { const p = P[x.pid], id = 'pp:'+x.pid+'/'+x.q, v = Marks.all()[id]||'';
+      return `<div class="pq" data-mark="${v}" data-paper="${p.name}"><div class="pq-h"><span><b>${p.name}</b> · Question ${x.q}</span><span class="mk">${x.marks} mark${x.marks===1?'':'s'}</span></div>
         <p class="pq-what">${x.what}</p>
-        <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${pastLink(p.qp,x.page)}">Question · page ${x.page} ↗</a><a class="btn" target="_blank" rel="noopener" href="${pastLink(p.ms,x.ms)}">Mark scheme${x.ms?' · page '+x.ms:''} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}</div>
-        ${markBar(id)}</div>`; }).join('')}</div>`;
+        <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${pastLink(p.qp,x.page)}">Question · page ${x.page} ↗</a><a class="btn" target="_blank" rel="noopener" href="${pastLink(p.ms,x.ms)}">Mark scheme${x.ms?' · page '+x.ms:''} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}${p.extra||''}</div>
+        ${markBar(id)}</div>`; };
+    const chips = names.length>1 || sorted.length>6 ? `<div class="chips pq-filter" role="group" aria-label="Filter questions"><button type="button" class="chip on" data-f="">All ${sorted.length}</button>${names.map(n=>`<button type="button" class="chip" data-f="${n}">${n}</button>`).join('')}<button type="button" class="chip" data-f="todo">Not done yet</button></div>` : '';
+    return `${chips}<div class="past">${groups.map(g=>`<div class="pq-group"><h3 class="pq-yr">${g.series}</h3>${g.items.map(card).join('')}</div>`).join('')}</div>`;
   }
+  document.addEventListener('click', e=>{
+    const c = e.target.closest('.pq-filter .chip'); if (!c) return;
+    const bar = c.parentNode, f = c.dataset.f, root = bar.nextElementSibling;
+    bar.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on', x===c));
+    root.querySelectorAll('.pq').forEach(el=>{ el.hidden = f==='todo' ? el.dataset.mark==='got' : (f && el.dataset.paper!==f); });
+    root.querySelectorAll('.pq-group').forEach(g=>{ g.hidden = !g.querySelector('.pq:not([hidden])'); });
+  });
   function pastPapers(s){
     const set = PAST.bySubj[s.id];
     document.body.dataset.subject = s.id;
