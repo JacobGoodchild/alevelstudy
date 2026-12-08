@@ -1,5 +1,5 @@
 1|recurrence|Three sequences from recurrence relations: long-term behaviour
 2|fm-eigen|3×3 matrix: characteristic equation, eigenvalues and Cayley–Hamilton (detailed reasoning)
-3|recurrence|First-order recurrence with a quadratic right-hand side
+3|recurrence|First-order recurrence with a quadratic right-hand side; limits of a related sequence
 4|groups|A binary operation with three constants: when does it form a group?
 5|multivariable|Surface with an exponential: partial derivatives and stationary points

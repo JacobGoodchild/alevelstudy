@@ -5,7 +5,7 @@
 5|exp-log graphs functions|Sketch y = 3ˣ, then the inverse function by reflecting in y = x
 6|trigonometry|Write 7 cos x − 24 sin x as R cos(x + α) and find a range of values
 7|integration|Integrate an expression with powers of x
-8|binomial|Games of chess: binomial probabilities for wins over a week
+8|binomial|Games of chess: binomial probabilities for the number of wins in 20 games
 9|sampling-data|Test marks for a science set: box plots, outliers and comparing classes
 10|normal|Calculator screenshot of a Normal distribution: find μ and σ
 11|binomial|Discrete distribution given by a formula: find k and use it

@@ -1474,7 +1474,7 @@
 3,
 10,
 "recurrence",
-"First-order recurrence with a quadratic right-hand side"
+"First-order recurrence with a quadratic right-hand side; limits of a related sequence"
 ],
 [
 "fm-2022-extra-pure",
@@ -1879,7 +1879,7 @@
 4,
 11,
 "matrices",
-"Matrix with a parameter: when the transformation preserves orientation or area"
+"2×2 matrix with a parameter: when there are no invariant lines, and the invariant lines when areas are multiplied by 5 with orientation reversed"
 ],
 [
 "fm-2020-core-pure",

@@ -6,7 +6,7 @@
 6|complex-basics|Solve an equation with z² and the conjugate z*
 7|proof|Induction: Σ r × r! = (n + 1)! − 1
 8|vectors-3d|Two lines that meet: find k, then the angle or plane (detailed reasoning)
-9|matrices|Matrix with a parameter: when the transformation preserves orientation or area
+9|matrices|2×2 matrix with a parameter: when there are no invariant lines, and the invariant lines when areas are multiplied by 5 with orientation reversed
 10|hyperbolic calculus|Volume of revolution using y = cosh(x²/2) (detailed reasoning)
 11|complex-demoivre|Sixth roots of 64 on an Argand diagram and a hexagon of midpoints (detailed reasoning)
 12|complex-demoivre|zⁿ ± 1/zⁿ in trig form, then express a power of sin or cos in multiple angles

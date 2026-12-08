@@ -3295,7 +3295,7 @@
 5,
 8,
 "binomial",
-"Games of chess: binomial probabilities for wins over a week"
+"Games of chess: binomial probabilities for the number of wins in 20 games"
 ],
 [
 "mei-2018-2",
