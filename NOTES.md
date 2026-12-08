@@ -102,3 +102,6 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - No extractor used: question pages, mark-scheme pages and marks (from the summary-of-marks pages 99, 114, 135) entered by hand in `tools/past/physics/extracted/eq-sam-*.jsonl`; msaudit passes all 25 and every question page was checked to start with its number.
 - Written in 2015, so flagged on the page as "check this" against the current spec.
 
+
+### Progress backup (added 8 Dec 2026)
+- Footer has "Save a backup" (downloads `a-level-atlas-progress-<date>.json` = `{atlas:'marks', saved, marks}`) and "Load a backup" (merges; backup wins on clashes; only 'got'/'again' values accepted). Code at the end of `assets/js/app.js`.

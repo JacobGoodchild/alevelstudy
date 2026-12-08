@@ -495,6 +495,30 @@
     topic(s,t,parts[2]);
   }
   window.addEventListener('hashchange', route);
+  // ---------- progress backup (marks live in localStorage, so let them move between devices) ----------
+  (()=>{ const say = t => { const m = document.getElementById('backupMsg'); if (m) m.textContent = t; };
+    const save = document.getElementById('saveMarks'), load = document.getElementById('loadMarks');
+    if (save) save.addEventListener('click', ()=>{
+      const m = Marks.all(), n = Object.keys(m).length;
+      if (!n){ say('Nothing to save yet: mark a question first.'); return; }
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify({atlas:'marks', saved:new Date().toISOString(), marks:m}, null, 1)], {type:'application/json'}));
+      a.download = 'a-level-atlas-progress-'+new Date().toISOString().slice(0,10)+'.json';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+      say('Saved '+n+' marks. Load that file on another device to carry on there.');
+    });
+    if (load) load.addEventListener('change', ()=>{
+      const f = load.files && load.files[0]; if (!f) return;
+      f.text().then(txt=>{
+        const d = JSON.parse(txt), inc = d && d.marks;
+        if (!inc || typeof inc!=='object') throw new Error('bad');
+        const m = Marks.all(); let n = 0;
+        for (const k in inc){ if (inc[k]==='got' || inc[k]==='again'){ m[k] = inc[k]; n++; } }
+        localStorage.setItem('atlas.marks', JSON.stringify(m));
+        say('Loaded '+n+' marks from the backup.'); route();
+      }).catch(()=>say('That file isn’t an A-level Atlas backup.')).finally(()=>{ load.value=''; });
+    });
+  })();
   document.addEventListener('keydown', e=>{
     if (!Atlas._nav || e.altKey || e.ctrlKey || e.metaKey) return;
     if (/input|textarea|select/i.test((e.target.tagName||''))) return;
