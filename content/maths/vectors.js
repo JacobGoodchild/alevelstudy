@@ -53,7 +53,12 @@
         <p>(b) Show that $ABCD$ is not a rhombus. [2]</p>`,
         a:`<p><b>(a)</b> In parallelogram $ABCD$, $\\overrightarrow{AD} = \\overrightarrow{BC} = \\begin{pmatrix}2\\\\-1\\\\-3\\end{pmatrix}$, so $\\mathbf{d} = \\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix} + \\begin{pmatrix}2\\\\-1\\\\-3\\end{pmatrix} = \\begin{pmatrix}3\\\\1\\\\0\\end{pmatrix}$.</p>
         <p><b>(b)</b> $|\\overrightarrow{AB}| = \\left|\\begin{pmatrix}3\\\\-2\\\\2\\end{pmatrix}\\right| = \\sqrt{17}$ and $|\\overrightarrow{BC}| = \\sqrt{4 + 1 + 9} = \\sqrt{14}$. Adjacent sides are different lengths, so it is not a rhombus.</p>`,
-        tip:'Go round the shape in letter order: in $ABCD$, $\\overrightarrow{AD}$ is parallel and equal to $\\overrightarrow{BC}$, not $\\overrightarrow{CB}$.' }
+        tip:'Go round the shape in letter order: in $ABCD$, $\\overrightarrow{AD}$ is parallel and equal to $\\overrightarrow{BC}$, not $\\overrightarrow{CB}$.' },
+{ title:'Showing three points are collinear', marks:3, source:'In the style of OCR MEI H640',
+        q:`<p>$A$, $B$ and $C$ are the points $(1, 2)$, $(3, 5)$ and $(7, 11)$. Show that $A$, $B$ and $C$ lie on a straight line.</p>`,
+        a:`<p>$\\overrightarrow{AB} = \\begin{pmatrix}3-1\\\\5-2\\end{pmatrix} = \\begin{pmatrix}2\\\\3\\end{pmatrix}$ and $\\overrightarrow{AC} = \\begin{pmatrix}6\\\\9\\end{pmatrix} = 3\\begin{pmatrix}2\\\\3\\end{pmatrix} = 3\\overrightarrow{AB}$.</p>
+        <p>So $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$ are parallel. They also share the point $A$, so $A$, $B$ and $C$ lie on one straight line.</p>`,
+        tip:'Parallel is not enough on its own: two parallel vectors could be on different lines. Say that they share a point.' }
     ], // end examples
   });
 })();

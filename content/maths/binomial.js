@@ -68,7 +68,14 @@
         a:`<p><b>(a)</b> Mean $= np = 5$. Variance $= np(1 - p) = 20 \\times 0.25 \\times 0.75 = 3.75$.</p>
         <p><b>(b)</b> "Between 3 and 8, not including either" means $X = 4, 5, 6, 7$.</p>
         <p>$\\text{P}(3 \\lt X \\lt 8) = \\text{P}(X \\le 7) - \\text{P}(X \\le 3) = 0.8982 - 0.2252 = 0.673$.</p>`,
-        tip:'Write out the whole numbers you want (4, 5, 6, 7) before using the cumulative function. Most lost marks here come from being out by one at an end.' }
+        tip:'Write out the whole numbers you want (4, 5, 6, 7) before using the cumulative function. Most lost marks here come from being out by one at an end.' },
+{ title:'How many trials for at least one success?', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>Each ticket in a scratchcard game wins with probability 0.1, independently. Find the least number of tickets someone must buy so that the probability of at least one win is more than 0.95.</p>`,
+        a:`<p>With $n$ tickets, $\\text{P}(\\text{at least one win}) = 1 - \\text{P}(\\text{no wins}) = 1 - 0.9^n$.</p>
+        <p>Need $1 - 0.9^n \\gt 0.95$, so $0.9^n \\lt 0.05$.</p>
+        <p>Take logs: $n\\ln 0.9 \\lt \\ln 0.05$. Dividing by $\\ln 0.9$, which is negative, flips the inequality: $n \\gt \\dfrac{\\ln 0.05}{\\ln 0.9} = 28.4$.</p>
+        <p>So $n = 29$. Check: $1 - 0.9^{28} = 0.948$ (not enough) and $1 - 0.9^{29} = 0.953$.</p>`,
+        tip:'“At least one” almost always means 1 minus “none”. Watch the inequality sign when you divide by a negative log.' }
     ], // end examples
   });
 })();

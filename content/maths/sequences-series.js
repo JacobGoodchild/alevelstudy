@@ -60,7 +60,14 @@
         <p>$1 + \\left(-\\tfrac12\\right)(2x) + \\dfrac{\\left(-\\tfrac12\\right)\\left(-\\tfrac32\\right)}{2!}(2x)^2 + \\dfrac{\\left(-\\tfrac12\\right)\\left(-\\tfrac32\\right)\\left(-\\tfrac52\\right)}{3!}(2x)^3$</p>
         <p>$= 1 - x + \\tfrac32x^2 - \\tfrac52x^3$. Valid for $|2x| \\lt 1$, i.e. $|x| \\lt \\tfrac12$.</p>
         <p><b>(b)</b> $1 - 0.1 + 0.015 - 0.0025 = 0.9125$ (the true value is 0.91287...).</p>`,
-        tip:'Put brackets round $(2x)$ every time: forgetting to raise the 2 to the power is the classic slip.' }
+        tip:'Put brackets round $(2x)$ every time: forgetting to raise the 2 to the power is the classic slip.' },
+{ title:'A periodic sequence', marks:4, source:'In the style of OCR MEI H640',
+        q:`<p>A sequence is defined by $u_1 = 2$ and $u_{n+1} = \\dfrac{1}{1 - u_n}$. (a) Find $u_2$, $u_3$ and $u_4$, and describe the sequence. [2] (b) Find $\\displaystyle\\sum_{n=1}^{100} u_n$. [2]</p>`,
+        a:`<p>(a) $u_2 = \\dfrac{1}{1 - 2} = -1$, $u_3 = \\dfrac{1}{1 - (-1)} = \\tfrac12$, $u_4 = \\dfrac{1}{1 - \\frac12} = 2$.</p>
+        <p>$u_4 = u_1$, so the terms repeat: the sequence is periodic with period 3.</p>
+        <p>(b) Each block of three adds to $2 - 1 + \\tfrac12 = 1.5$. 100 terms make 33 full blocks (99 terms) plus $u_{100}$, which equals $u_1 = 2$.</p>
+        <p>Sum $= 33 \\times 1.5 + 2 = 51.5$.</p>`,
+        tip:'Find which term in the cycle the last one is: here 100 = 3 × 33 + 1, so $u_{100}$ is the first term of a cycle.' }
     ], // end examples
   });
 })();

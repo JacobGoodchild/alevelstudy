@@ -57,7 +57,13 @@
         <p>Vertically: $y = 20\\sin35^\\circ \\, t - 4.9t^2 = 11.47(1.526) - 4.9(1.526)^2 = 17.51 - 11.41 = 6.1\\text{ m}$.</p>
         <p>$6.1 \\gt 3$, so the ball clears the wall (by about 3.1 m).</p>
         <p>Assumption: no air resistance (or: the ball is a particle; the ground is horizontal).</p>`,
-        tip:'Use the horizontal motion to find the time, then the vertical motion to find the height at that time.' }
+        tip:'Use the horizontal motion to find the time, then the vertical motion to find the height at that time.' },
+{ title:'Thrown horizontally from a cliff', marks:6, source:'In the style of OCR MEI H640',
+        q:`<p>A stone is thrown horizontally at $12\\text{ m s}^{-1}$ from the top of a cliff 30 m above the sea. Take $g = 9.8\\text{ m s}^{-2}$ and ignore air resistance. Find (a) the time to reach the sea [2] (b) how far from the foot of the cliff it lands [1] (c) its speed and direction as it hits the water. [3]</p>`,
+        a:`<p>(a) Vertically: $u = 0$, $s = 30$, $a = 9.8$. $30 = \\tfrac12(9.8)t^2 \\Rightarrow t = \\sqrt{\\dfrac{60}{9.8}} = 2.47\\text{ s}$.</p>
+        <p>(b) Horizontally the speed stays at 12: $x = 12 \\times 2.474 = 29.7\\text{ m}$.</p>
+        <p>(c) Vertical velocity $= 9.8 \\times 2.474 = 24.2\\text{ m s}^{-1}$. Speed $= \\sqrt{12^2 + 24.2^2} = 27.1\\text{ m s}^{-1}$, at $\\tan^{-1}\\dfrac{24.2}{12} = 63.7^\\circ$ below the horizontal.</p>`,
+        tip:'“Horizontally” means the vertical part of the starting velocity is zero. Treat the two directions separately; time is the only thing they share.' }
     ], // end examples
   });
 })();
