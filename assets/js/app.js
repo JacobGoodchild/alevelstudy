@@ -92,6 +92,8 @@
       <p class="lede">Every topic on your four specs, each split into short tabs: the big picture, the formulas (and which are in the booklet), graphs drawn from the real equations, the definitions examiners want, and exam-style questions with full worked solutions.</p>
       <div class="practice-cta"><div><b>Quick practice</b><span>A random exam question, a worked solution, and a quick self-mark.</span></div>
         <div class="pbtns">${SUBJECTS.map(s=>`<a class="btn" href="#/practice/${s.id}" style="--c:${s.color}">${s.name}</a>`).join('')}<a class="btn primary" href="#/practice">Mix of everything</a></div></div>
+      <div class="practice-cta past-cta"><div><b>Real past papers</b><span>Real exam questions sorted by topic, each linking to the board’s own question paper and mark scheme.</span></div>
+        <div class="pbtns">${SUBJECTS.map(s=>{ const set = PAST.bySubj[s.id]; return set ? `<a class="btn" href="#/${s.id}/past-papers" style="--c:${s.color}">${s.name} <small>${set.q.length}</small></a>` : ''; }).join('')}</div></div>
       <div class="search"><input id="q" type="search" placeholder="Find a topic — e.g. capacitors, binomial, Dijkstra" autocomplete="off" aria-label="Find a topic"><div id="qres" class="qres"></div></div>
       <div class="subject-tiles">${SUBJECTS.map(s=>{
         const ts = allTopics(s), nq = ts.reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
