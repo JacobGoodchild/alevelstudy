@@ -3169,7 +3169,7 @@
 5,
 10,
 "trigonometry integration",
-"Use double angles to rewrite sin²2x cos²2x, then integrate it"
+"Show 8 sin²x cos²x = 1 − cos 4x using double angles, then integrate sin²x cos²x"
 ],
 [
 "mei-2018-1",
@@ -3366,8 +3366,8 @@
 11,
 10,
 14,
-"sampling-data hypothesis-testing",
-"Revision hours and test marks: scatter diagram, correlation and a test"
+"algebra exp-log",
+"Modelling a student’s test marks: a quadratic model from revision time, then an exponential model and whether it makes sense"
 ],
 [
 "mei-2018-2",
@@ -3438,8 +3438,8 @@
 8,
 7,
 9,
-"integration coordinate-geometry",
-"Line crossing a parabola: find k and an area (detailed reasoning)"
+"algebra coordinate-geometry",
+"A line meets the parabola y = 5x − x² on the x-axis: find k and the other intersection point (detailed reasoning)"
 ],
 [
 "mei-2018-3",

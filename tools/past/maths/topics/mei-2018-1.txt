@@ -5,7 +5,7 @@
 5|models-kinematics vectors|Position vector in t: velocity, and when the particle moves in a given direction
 6|sequences-series|Two people saving with arithmetic series: totals and who saves more
 7|moments|Rod held by horizontal forces: find the missing force and where it acts
-8|trigonometry integration|Use double angles to rewrite sin²2x cos²2x, then integrate it
+8|trigonometry integration|Show 8 sin²x cos²x = 1 − cos 4x using double angles, then integrate sin²x cos²x
 9|projectiles|Pebble thrown horizontally from a window over a fence
 10|integration|Area between y = (k − x) ln x and the x-axis, by parts
 11|forces-newton|Two blocks connected over a pulley, one on a smooth slope

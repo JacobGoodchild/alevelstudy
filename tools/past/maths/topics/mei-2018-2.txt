@@ -13,5 +13,5 @@
 13|normal|Journey times to work modelled by a Normal distribution
 14|sampling-data|Large data set (unemployment rates): sample and interpret
 15|differentiation|Implicit differentiation: gradient where y = 1 (detailed reasoning)
-16|sampling-data hypothesis-testing|Revision hours and test marks: scatter diagram, correlation and a test
+16|algebra exp-log|Modelling a student’s test marks: a quadratic model from revision time, then an exponential model and whether it makes sense
 17|algebra integration|Partial fractions with a repeated factor, then solve a differential equation

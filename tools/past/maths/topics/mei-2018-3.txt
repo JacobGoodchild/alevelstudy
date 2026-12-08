@@ -4,7 +4,7 @@
 4|differentiation graphs|Stationary points of a curve with a 1/(x − 2) term and its asymptotes (detailed reasoning)
 5|exp-log|Users of a social media website: fit an exponential model with logs
 6|sequences-series|Constant term in a binomial expansion
-7|integration coordinate-geometry|Line crossing a parabola: find k and an area (detailed reasoning)
+7|algebra coordinate-geometry|A line meets the parabola y = 5x − x² on the x-axis: find k and the other intersection point (detailed reasoning)
 8|coordinate-geometry differentiation|Parametric curve: gradient at a point (detailed reasoning)
 9|functions exp-log|Inverse of a function with eˣ, and its range
 10|vectors|Isosceles triangle from position vectors with unknowns
