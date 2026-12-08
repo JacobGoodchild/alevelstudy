@@ -61,7 +61,7 @@
     const now = Marks.all()[id] === v ? '' : v;           // clicking the pressed button again clears it
     Marks.set(id, now);
     bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', String(x.dataset.v===now)));
-    const ex = bar.closest('.ex'); if (ex) ex.dataset.mark = now;
+    const ex = bar.closest('.ex, .pq'); if (ex) ex.dataset.mark = now;
     if (Atlas._onMark) Atlas._onMark(id, now);
   });
 
@@ -124,7 +124,7 @@
       <h1>${s.name}</h1>
       <p class="lede">${s.blurb}</p>
       ${(()=>{ const total = allTopics(s).reduce((n,t)=>n+(EXN[s.id+'/'+t.id]||0),0), c = Marks.count(s.id+'/');
-        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><a class="btn" href="#/${s.id}/memorise">${s.id==='cs'?'Rules to memorise':'Formulas to memorise'}</a><a class="btn" href="#/${s.id}/command-words">Command words</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
+        return `<div class="subj-practice"><a class="btn primary" href="#/practice/${s.id}">Practise ${s.name} questions →</a><a class="btn" href="#/${s.id}/memorise">${s.id==='cs'?'Rules to memorise':'Formulas to memorise'}</a><a class="btn" href="#/${s.id}/past-papers">Real past papers</a><a class="btn" href="#/${s.id}/command-words">Command words</a><span>${c.got||c.again ? `You’ve marked <b>${c.got}</b> of ${total} questions “got it”${c.again?` and <b>${c.again}</b> “not yet”`:''}.` : `${total} worked exam questions to work through.`}</span></div>`; })()}
       <div class="legend-row"><span class="badge as">AS</span> AS content <span class="badge">Part AS</span> some AS content ${allTopics(s).every(t=>isReady(s,t))?'':'<span class="badge soon">soon</span> page not written yet'}</div>
       ${s.groups.map(g=>`
         <section class="paper">
@@ -175,18 +175,20 @@
   }
 
   // Which tabs a topic has, in order.
-  function topicTabs(s, d){
+  function topicTabs(s, d, t){
     const tabs = [{ id:'overview', name:'Overview' }];
     if (d.formulas) tabs.push({ id:'formulas', name: d.formulas.tab || (s.id==='cs' ? 'Key rules' : 'Formulas') });
     if (d.graphs && d.graphs.length) tabs.push({ id:'graphs', name: d.graphsTab || (s.id==='cs' ? 'Diagrams & code' : 'Graphs') });
     if (d.defs && d.defs.length) tabs.push({ id:'defs', name:'Definitions' });
     if (d.examples && d.examples.length) tabs.push({ id:'examples', name:'Exam practice', count:d.examples.length });
     if (d.extras && d.extras.length) tabs.push({ id:'more', name:'More' });
+    const pq = t && PAST.byTopic[s.id+'/'+t.id];
+    if (pq && pq.length) tabs.push({ id:'past', name:'Real past papers', count:pq.length });
     return tabs;
   }
 
   function renderTopic(s,t,d,head,tab){
-    const tabs = topicTabs(s, d);
+    const tabs = topicTabs(s, d, t);
     const all = tab==='all';
     let cur = tabs.findIndex(x=>x.id===tab); if (cur<0 && !all) cur = 0;
     const base = '#/'+s.id+'/'+t.id;
@@ -206,6 +208,7 @@
         <div class="def"><div class="dt"><span>${x.term}</span>${x.ref?`<span class="ref">${x.ref}</span>`:''}</div><div class="dd">${x.def}</div>${x.unit?`<div class="unit">Unit: ${x.unit}</div>`:''}</div>`).join('')}</div>`),
       examples: () => sec('Exam practice', d.examplesHint||'Try it first, then open the worked solution', renderExamples(d.examples, s.id+'/'+t.id)),
       more: () => (d.extras||[]).map(x=>sec(x.title, x.hint||'', x.html)).join(''),
+      past: () => sec('Real past paper questions', 'Real questions from '+((PAST.bySubj[s.id]||{}).board||'the board')+'’s past papers · each link opens the board’s own PDF at the right page', renderPast(PAST.byTopic[s.id+'/'+t.id]||[])),
     };
     const bar = `<nav class="tabs" role="tablist">${tabs.map((x,i)=>`<a role="tab" class="tab ${i===cur&&!all?'on':''}" href="${base}/${x.id}">${x.name}${x.count?` <span class="n">${x.count}</span>`:''}</a>`).join('')}<a class="tab all ${all?'on':''}" href="${base}/all" title="Everything on one long page">One page</a></nav>`;
     let body;
@@ -230,7 +233,7 @@
   function tabBlurb(id, s){
     return ({ formulas: s.id==='cs' ? 'The rules and numbers to know' : 'Every formula, and which ones are in the booklet',
       graphs: s.id==='cs' ? 'Worked diagrams, traces and code' : 'Key graphs, drawn from the real equations',
-      defs: 'The wording examiners look for', examples: 'Exam-style questions with full worked solutions', more: 'Comparisons, uses and extra detail' })[id] || '';
+      defs: 'The wording examiners look for', examples: 'Exam-style questions with full worked solutions', more: 'Comparisons, uses and extra detail', past: 'Real exam questions, with the official mark scheme' })[id] || '';
   }
 
   function renderExamples(list, key){
@@ -388,6 +391,49 @@
     });
   }
 
+  // ---------- real past papers ----------
+  // An index only: what each real question is about, with links to the board's own PDFs
+  // (question paper and mark scheme open at the right page). Nothing from the papers is copied here.
+  const PAST = (()=>{ const out = { papers:{}, bySubj:{}, byTopic:{} };
+    (window.ATLAS_PAST||[]).forEach(set=>{
+      out.bySubj[set.subject] = set; Object.assign(out.papers, set.papers);
+      set.q.forEach(r=>{ const [pid,q,marks,page,ms,topics,what] = r;
+        topics.split(' ').forEach(tp=>{ const k = set.subject+'/'+tp; (out.byTopic[k] = out.byTopic[k]||[]).push({pid,q,marks,page,ms,what}); }); });
+    });
+    return out; })();
+  const pastLink = (url, page) => url + (page ? '#page='+page : '');
+  function renderPast(list){
+    const P = PAST.papers;
+    const sorted = list.slice().sort((a,b)=> P[b.pid].sort.localeCompare(P[a.pid].sort) || P[a.pid].name.localeCompare(P[b.pid].name) || a.q-b.q);
+    let last = '';
+    return `<div class="past">${sorted.map(x=>{ const p = P[x.pid], id = 'pp:'+x.pid+'/'+x.q, v = Marks.all()[id]||'';
+      const yr = p.series!==last ? `<h3 class="pq-yr">${p.series}</h3>` : ''; last = p.series;
+      return yr + `<div class="pq" data-mark="${v}"><div class="pq-h"><span><b>${p.name}</b> · Question ${x.q}</span><span class="mk">${x.marks} mark${x.marks===1?'':'s'}</span></div>
+        <p class="pq-what">${x.what}</p>
+        <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${pastLink(p.qp,x.page)}">Question · page ${x.page} ↗</a><a class="btn" target="_blank" rel="noopener" href="${pastLink(p.ms,x.ms)}">Mark scheme${x.ms?' · page '+x.ms:''} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}</div>
+        ${markBar(id)}</div>`; }).join('')}</div>`;
+  }
+  function pastPapers(s){
+    const set = PAST.bySubj[s.id];
+    document.body.dataset.subject = s.id;
+    setCrumbs([{t:s.name, href:'#/'+s.id}, {t:'Real past papers'}]);
+    document.title = 'Real past papers · '+s.name+' · A-level Atlas';
+    if (!set){ app.innerHTML = `<div class="kicker">${s.code}</div><h1>Real past papers</h1><p class="note">The real past paper index for this subject is still being built. Check back soon.</p>`; return; }
+    const P = set.papers, ids = Object.keys(P).sort((a,b)=>P[b].sort.localeCompare(P[a].sort)||P[a].name.localeCompare(P[b].name));
+    const nq = id => set.q.filter(r=>r[0]===id).length;
+    const ts = allTopics(s).map(t=>({t, n:(PAST.byTopic[s.id+'/'+t.id]||[]).length})).filter(x=>x.n);
+    let last='';
+    app.innerHTML = `<div class="kicker">${s.code}</div><h1>Real past papers</h1>
+      <p class="lede">Every question from ${set.board}’s published past papers, sorted by topic. Open a topic to see its questions, or use a whole paper as a timed mock.</p>
+      <p class="note">${set.note}</p>
+      <h2 class="pp-h">By topic</h2>
+      <div class="pp-topics">${ts.map(x=>`<a href="#/${s.id}/${x.t.id}/past"><span>${esc(x.t.title)}</span><b>${x.n}</b></a>`).join('')}</div>
+      <h2 class="pp-h">Whole papers</h2>
+      <div class="pp-papers">${ids.map(id=>{ const p=P[id]; const yr = p.series!==last?`<h3 class="pq-yr">${p.series}</h3>`:''; last=p.series;
+        return yr+`<div class="pp-row"><div><b>${p.name}</b>: ${p.title} <span class="pp-code">${p.code}</span><small>${nq(id)} questions indexed</small></div>
+        <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${p.qp}">Question paper ↗</a><a class="btn" target="_blank" rel="noopener" href="${p.ms}">Mark scheme ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}${p.extra||''}</div></div>`; }).join('')}</div>`;
+  }
+
   // ---------- command words ----------
   function commandWords(s){
     const cw = (window.ATLAS_COMMAND_WORDS||{})[s.id];
@@ -415,6 +461,7 @@
     if (parts.length===1) return subject(s);
     if (parts[1]==='memorise') return memorise(s);
     if (parts[1]==='command-words') return commandWords(s);
+    if (parts[1]==='past-papers') return pastPapers(s);
     const t = allTopics(s).find(x=>x.id===parts[1]);
     if (!t) return subject(s);
     topic(s,t,parts[2]);
