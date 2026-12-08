@@ -79,5 +79,5 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 ### Computer Science (AQA 7517)
 - 12 papers listed (Paper 1 and 2: Nov 2020, Nov 2021, June 2022–2025), with examiners' reports and Paper 1 preliminary material.
 - 5 papers broken down by question (65 questions): 2020-nov-2, 2021-nov-1, 2022-jun-1, 2024-jun-2, 2025-jun-2. Every one sums to 100 marks.
-- AQA's site refuses many automated downloads (HTTP 403), so the other 7 are whole-paper links only. Don't try to get round the block; re-try plain downloads another day.
+- AQA's site refuses many automated downloads (HTTP 403), so the other 7 are whole-paper links only. Don't try to get round the block. A plain retry on 8 Dec 2026 was also refused by the session's safety check, so leave these as whole-paper links unless the user downloads the PDFs themselves.
 - Extractor: `tools/past/aqax.py` (AQA numbers look like `0 2 . 1`; mark-scheme rows look like `02   1   ... AO1`). Mark-scheme page missing for 2020-nov-2 and 2025-jun-2, so those buttons open the mark scheme at page 1.
