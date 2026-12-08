@@ -1,9 +1,9 @@
 1|wave-properties|School railings as a diffraction grating for sound waves
 2|wave-properties|Stationary sound waves between a loudspeaker and a wall
-3|refraction|Light through a water droplet: refraction and dispersion
+3|refraction|Refraction in a water droplet; a ray entering an optical fibre (critical angle and cladding)
 4|photons|Photocell current and light intensity: the photon explanation
 5|nuclear-decay practical-skills|Modelling radioactive decay by throwing coins: decay constant and half-life
 6|particles|Electron capture in aluminium-26: which force, and conservation laws
 7|magnetic-fields|Field inside a long solenoid; forces on moving charges
 8|induction|Magnet falling slowly through a copper tube: eddy currents and Lenz’s law
-12|energy-environment|Option D: Archimedes’ principle, sea-level rise and energy issues
+12|energy-environment|Option D: Archimedes’ principle and floating icebergs; wind turbine power output against wind speed

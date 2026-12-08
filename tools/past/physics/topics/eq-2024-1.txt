@@ -1,7 +1,7 @@
 1|basic-physics practical-skills|Density of a glass marble: measurements, uncertainties and percentage errors
 2|kinematics|Electric scooter journey: acceleration, constant speed and braking
 3|energy-concepts dynamics|Work done dragging a boulder up a rough 25° ramp
-4|circular-motion|Define the radian; car going round a circular track: centripetal force and friction
+4|circular-motion magnetic-fields|Define the radian; a car on a circular track and electrons circling in a magnetic field: finding the radius, and comparing the forces
 5|vibrations|Block on a spring in simple harmonic motion: frequency, energy and graphs
 6|kinetic-theory|Define the mole; show the total kinetic energy of one mole is (3/2)RT
 7|thermal-physics|Gas taken through a cycle on a p–V graph: work done and the first law

@@ -370,8 +370,8 @@
 13,
 8,
 9,
-"circular-motion",
-"Define the radian; car going round a circular track: centripetal force and friction"
+"circular-motion magnetic-fields",
+"Define the radian; a car on a circular track and electrons circling in a magnetic field: finding the radius, and comparing the forces"
 ],
 [
 "eq-2024-1",
@@ -506,7 +506,7 @@
 6,
 8,
 "refraction",
-"Light through a water droplet: refraction and dispersion"
+"Refraction in a water droplet; a ray entering an optical fibre (critical angle and cladding)"
 ],
 [
 "eq-2024-3",
@@ -560,7 +560,7 @@
 34,
 21,
 "energy-environment",
-"Option D: Archimedes’ principle, sea-level rise and energy issues"
+"Option D: Archimedes’ principle and floating icebergs; wind turbine power output against wind speed"
 ],
 [
 "eq-2025-1",
