@@ -102,7 +102,20 @@ ORDER BY Showing.Screen;</code></pre>`,
         <li><b>Serialisation</b>: transactions are run so that the outcome is the same as running them one after another.</li>
         <li><b>Timestamp ordering</b>: each transaction gets a timestamp; a transaction that would overwrite data used by a later one is rejected and restarted.</li>
         <li><b>Commitment ordering</b>: transactions are ordered by their dependencies so that they commit in a safe order.</li></ul>`,
-        tip:'Describe the problem as a sequence of reads and writes, then explain how each method breaks that sequence.' }
+        tip:'Describe the problem as a sequence of reads and writes, then explain how each method breaks that sequence.' },
+{ title:'Changing data with SQL', marks:5, source:'In the style of AQA 7517/2',
+        q:`<p>Using <code>Film(FilmID, Title)</code> and <code>Showing(ShowingID, FilmID, ShowDate, Screen)</code>, write SQL to (a) add the film with ID F12 and title Arrival [1] (b) move showing S301 to screen 4 [2] (c) delete every showing before 1 January 2027. [1] (d) Explain why deleting a film that still has showings may be refused. [1]</p>`,
+        a:`<pre><code>INSERT INTO Film (FilmID, Title)
+VALUES ('F12', 'Arrival');
+
+UPDATE Showing
+SET Screen = 4
+WHERE ShowingID = 'S301';
+
+DELETE FROM Showing
+WHERE ShowDate &lt; '2027-01-01';</code></pre>
+        <p>(d) Referential integrity: showings point at the film through the foreign key FilmID. Deleting the film would leave them pointing at a record that no longer exists.</p>`,
+        tip:'UPDATE and DELETE without a WHERE clause change every row in the table. Always check you have one.' }
     ], // end examples
   });
 })();

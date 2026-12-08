@@ -93,7 +93,17 @@
         <tr><td>S1 (odd)</td><td>0</td><td>S1</td></tr>
         <tr><td>S1 (odd)</td><td>1</td><td>S0</td></tr></table></div>
         <p>S0 is both the start state and the only accepting state. E.g. 1011: S0 → S1 → S1 → S0 → S1, ends in S1, so rejected (three 1s).</p>`,
-        tip:'Give each state a meaning ("even so far", "odd so far"). Then the transitions almost write themselves.' }
+        tip:'Give each state a meaning ("even so far", "odd so far"). Then the transitions almost write themselves.' },
+{ title:'An FSM with output (Mealy machine)', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A Mealy machine starts in state S0. Transitions are written input/output: S0 —0/0→ S0, S0 —1/0→ S1, S1 —0/1→ S0, S1 —1/1→ S1. (a) Give the output for the input 1101. [2] (b) Describe what the machine does. [2]</p>`,
+        a:`<div class="tablewrap"><table class="t"><tr><th>state</th><th>input</th><th>output</th><th>next state</th></tr>
+        <tr><td>S0</td><td>1</td><td>0</td><td>S1</td></tr>
+        <tr><td>S1</td><td>1</td><td>1</td><td>S1</td></tr>
+        <tr><td>S1</td><td>0</td><td>1</td><td>S0</td></tr>
+        <tr><td>S0</td><td>1</td><td>0</td><td>S1</td></tr></table></div>
+        <p>(a) Output 0110.</p>
+        <p>(b) Each output is the <i>previous</i> input bit (the state remembers it; S0 at the start counts as a 0). So the machine delays the input by one bit, which is the same as a logical shift right by one place.</p>`,
+        tip:'A Mealy machine has outputs on its transitions and no accepting states. Trace it in a table so no step is missed.' }
     ], // end examples
   });
 })();

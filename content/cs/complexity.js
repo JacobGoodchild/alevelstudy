@@ -93,7 +93,12 @@
         <p>(b) State the time complexity of each, and explain why binary search needs a sorted list. [2]</p>`,
         a:`<p><b>(a)</b> Linear search: up to 1 000 000 comparisons. Binary search halves the list each time: $2^{20} = 1\\,048\\,576 \\ge 1\\,000\\,000$, so at most 20 comparisons.</p>
         <p><b>(b)</b> Linear $O(n)$; binary $O(\\log n)$. Binary search decides which half to throw away by comparing with the middle item, which only works if items are in order.</p>`,
-        tip:'For binary search, find the smallest power of 2 that is at least $n$: that power is the worst-case number of comparisons.' }
+        tip:'For binary search, find the smallest power of 2 that is at least $n$: that power is the worst-case number of comparisons.' },
+{ title:'Intractable problems and heuristics', marks:4, source:'In the style of AQA 7517/1',
+        q:`<p>A delivery firm wants the shortest route that visits each of its 40 shops once and returns to the depot (a travelling salesman problem). (a) Explain why this problem is described as intractable. [2] (b) Explain how a heuristic approach could still be useful. [2]</p>`,
+        a:`<p>(a) No algorithm is known that solves it in polynomial time. Checking every route takes time that grows faster than any polynomial (factorially), so for 40 shops it would take far too long, even though it is solvable in principle.</p>
+        <p>(b) A heuristic uses a rule of thumb, such as always driving to the nearest unvisited shop. It finds a good route quickly, but it is not guaranteed to be the shortest. For a delivery firm, a good-enough route found in seconds is more use than a perfect one found in centuries.</p>`,
+        tip:'Intractable means solvable but not in reasonable (polynomial) time. Unsolvable, like the Halting problem, is a different idea: do not mix them up.' }
     ], // end examples
   });
 })();

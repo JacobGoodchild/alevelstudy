@@ -76,7 +76,13 @@
         a:`<p><b>(a)</b> 10 bits per character × 100 = 1000 bits. Time $= \\dfrac{1000}{2400} = 0.42\\text{ s}$.</p>
         <p><b>(b)</b> 3 of every 10 bits are extra: 30%.</p>
         <p><b>(c)</b> It tells the receiver a character is about to arrive, so it can start its clock and sample the following bits in time with the sender.</p>`,
-        tip:'Asynchronous = no shared clock. The start bit synchronises the receiver for each character; the stop bit gives a gap before the next one.' }
+        tip:'Asynchronous = no shared clock. The start bit synchronises the receiver for each character; the stop bit gives a gap before the next one.' },
+{ title:'From baud rate to bit rate', marks:3, source:'In the style of AQA 7517/2',
+        q:`<p>A link has a baud rate of 2000 and uses 16 different voltage levels. (a) How many bits does each signal change carry? [1] (b) Calculate the bit rate. [1] (c) How long does a 500 000-byte file take to send, ignoring any overheads? [1]</p>`,
+        a:`<p>(a) $16 = 2^4$, so each signal change carries 4 bits.</p>
+        <p>(b) Bit rate = baud rate × bits per signal = $2000 \\times 4 = 8000$ bits per second.</p>
+        <p>(c) $500\\,000 \\times 8 = 4\\,000\\,000$ bits; $4\\,000\\,000 \\div 8000 = 500$ s.</p>`,
+        tip:'Doubling the number of voltage levels adds only one bit per signal change. Remember to turn bytes into bits.' }
     ], // end examples
   });
 })();
