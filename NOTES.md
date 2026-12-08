@@ -81,3 +81,8 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - 5 papers broken down by question (65 questions): 2020-nov-2, 2021-nov-1, 2022-jun-1, 2024-jun-2, 2025-jun-2. Every one sums to 100 marks.
 - AQA's site refuses many automated downloads (HTTP 403), so the other 7 are whole-paper links only. Don't try to get round the block. A plain retry on 8 Dec 2026 was also refused by the session's safety check, so leave these as whole-paper links unless the user downloads the PDFs themselves.
 - Extractor: `tools/past/aqax.py` (AQA numbers look like `0 2 . 1`; mark-scheme rows look like `02   1   ... AO1`). Mark-scheme page missing for 2020-nov-2 and 2025-jun-2, so those buttons open the mark scheme at page 1.
+
+### Past-paper description check (8 Dec 2026)
+- Physics: all 77 descriptions checked part by part against the papers and rewritten to mention every part (many only described part (a)). Topic tags widened where a later part covers another topic.
+- Spot-checks: 12 Further Maths (1 wrong: 2020 CP Q9, fixed), 12 Maths (1 wording slip, fixed), 2 CS (topic tags widened).
+- To do: the same full part-by-part check for Maths (363) and Further Maths (236). `tools/past/fixdesc.py <topics file>` replaces lines by question number from stdin, keeping any marks override.
