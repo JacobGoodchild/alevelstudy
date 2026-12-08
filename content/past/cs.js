@@ -405,7 +405,7 @@
 12,
 17,
 "oop",
-"Skeleton Program: class diagram relationships, private vs protected attributes, and overriding"
+"Skeleton Program: class diagram relationships, public vs protected attributes, and overriding"
 ],
 [
 "aqa-2022-jun-1",
