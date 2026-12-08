@@ -404,7 +404,7 @@
     });
     return out; })();
   const pastLink = (url, page) => url + (page ? '#page='+page : '');
-  function renderPast(list){
+  function renderPast(list, redo){
     const P = PAST.papers;
     const sorted = list.slice().sort((a,b)=> P[b.pid].sort.localeCompare(P[a.pid].sort) || P[a.pid].name.localeCompare(P[b.pid].name) || a.q-b.q);
     const groups = []; sorted.forEach(x=>{ const g = groups[groups.length-1]; if (g && g.series===P[x.pid].series) g.items.push(x); else groups.push({ series:P[x.pid].series, items:[x] }); });
@@ -414,7 +414,7 @@
         <p class="pq-what">${x.what}</p>
         <div class="pq-links"><a class="btn primary" target="_blank" rel="noopener" href="${pastLink(p.qp,x.page)}">Question · page ${x.page} ↗</a><a class="btn" target="_blank" rel="noopener" href="${p.msLabel?p.ms:pastLink(p.ms,x.ms)}">${p.msLabel||'Mark scheme'}${x.ms&&!p.msLabel?' · page '+x.ms:''} ↗</a>${p.er?`<a class="btn" target="_blank" rel="noopener" href="${p.er}">Examiners’ report ↗</a>`:''}${p.extra||''}</div>
         ${markBar(id)}</div>`; };
-    const chips = names.length>1 || sorted.length>6 ? `<div class="chips pq-filter" role="group" aria-label="Filter questions"><button type="button" class="chip on" data-f="">All ${sorted.length}</button>${names.map(n=>`<button type="button" class="chip" data-f="${n}">${n}</button>`).join('')}<button type="button" class="chip" data-f="todo">Not got yet</button><button type="button" class="chip" data-f="again">To redo</button><button type="button" class="chip pick" data-pick="1">🎲 Pick one for me</button></div>` : '';
+    const chips = names.length>1 || sorted.length>6 ? `<div class="chips pq-filter" role="group" aria-label="Filter questions"><button type="button" class="chip on" data-f="">All ${sorted.length}</button>${names.map(n=>`<button type="button" class="chip" data-f="${n}">${n}</button>`).join('')}${redo?'':`<button type="button" class="chip" data-f="todo">Not got yet</button><button type="button" class="chip" data-f="again">To redo</button>`}<button type="button" class="chip pick" data-pick="1">🎲 Pick one for me</button></div>` : '';
     return `${chips}<div class="past">${groups.map(g=>`<div class="pq-group"><h3 class="pq-yr">${g.series}</h3>${g.items.map(card).join('')}</div>`).join('')}</div>`;
   }
   document.addEventListener('click', e=>{
@@ -446,11 +446,14 @@
     const ts = allTopics(s).map(t=>{ const l = PAST.byTopic[s.id+'/'+t.id]||[]; return {t, n:l.length, g:got(l)}; }).filter(x=>x.n);
     const allQ = set.q.map(r=>({pid:r[0], q:r[1]})), gAll = got(allQ);
     const gp = id => got(allQ.filter(x=>x.pid===id));
+    // Every question marked "Not yet" anywhere in this subject, so they're easy to come back to
+    const redo = set.q.filter(r=>M['pp:'+r[0]+'/'+r[1]]==='again').map(([pid,q,marks,page,ms,,what])=>({pid,q,marks,page,ms,what}));
     let last='';
     app.innerHTML = `<div class="kicker">${s.code}</div><h1>Real past papers</h1>
       <p class="lede">Real questions from ${set.board}’s published past papers, sorted by topic. Open a topic to see its questions, or use a whole paper as a timed mock.</p>
       <p class="pp-prog"><b>${gAll}</b> of ${allQ.length} questions marked “Got it”<span class="pp-bar"><i style="width:${allQ.length?Math.round(100*gAll/allQ.length):0}%"></i></span></p>
       <p class="note">${set.note}</p>
+      ${redo.length?`<h2 class="pp-h">To redo <small class="pp-n">${redo.length}</small></h2><p class="pp-sub">Questions you marked “Not yet”. Have another go, then mark “Got it” when you can do them.</p>${renderPast(redo, true)}`:''}
       <h2 class="pp-h">By topic</h2>
       <div class="pp-topics">${ts.map(x=>`<a href="#/${s.id}/${x.t.id}/past"><span>${esc(x.t.title)}</span><b>${x.g?`<em>${x.g}/</em>`:''}${x.n}</b>${x.g?`<span class="pp-bar"><i style="width:${Math.round(100*x.g/x.n)}%"></i></span>`:''}</a>`).join('')}</div>
       <h2 class="pp-h">Whole papers</h2>

@@ -402,3 +402,6 @@ html[data-theme="dark"] .pbtns .btn:not(.primary){color:var(--ink);border-color:
 .pq-group{display:flex;flex-direction:column;gap:12px}
 .past [hidden]{display:none}
 .past-cta .btn small{margin-left:6px;font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+
+.pp-h .pp-n{font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--ink2);vertical-align:middle;margin-left:4px}
+.pp-sub{margin:-4px 0 12px;color:var(--ink2)}
