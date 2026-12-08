@@ -1,0 +1,9 @@
+1|conduction|Current in a wire, I = nAve: meaning of n and v, number of free electrons in a copper wire, drift velocity; then spot which wire is a different material
+2|resistance practical-skills|Measuring resistivity with different lengths of wire (extended answer), resistivity of platinum; then what changes with a thinner wire
+3|dc-circuits|Emf and internal resistance: what V and Ir mean, finding r from meter readings, current through a 2.0 Ω resistor, and explaining a graph as more cells are added
+4|capacitance practical-skills|Parallel-plate capacitor: capacitance, charge and energy, time to lose half its charge (and half its energy); then an experiment and graph to show exponential discharge
+5|electric-fields dynamics vibrations practical-skills|Two charged balloons hanging from strings: their separation, checking a claimed charge with Coulomb's law and forces, reducing uncertainty, and the oscillations after release
+6|gravitational-fields orbits|The Sun's field strength and potential at the Earth; then checking Kepler's third law with Earth and Jupiter data
+7|solids-under-stress vibrations|A bar with two thicknesses: show its total extension formula, sketch force-extension graphs, find the Young modulus, then the period of a mass bouncing on it
+8|stars|Define a black body; check Alpha Centauri A's luminosity with Stefan's law; then Wien's law for the peak wavelength and a sketch of its spectrum
+9|orbits|Star and planet orbiting their centre of mass: the star's orbit radius, the planet's distance and mass; then Hubble's law from old and new data, the Hubble constant and the age of the universe

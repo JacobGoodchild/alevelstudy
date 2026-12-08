@@ -3,7 +3,7 @@
 (window.ATLAS_PAST=window.ATLAS_PAST||[]).push({
 "subject": "physics",
 "board": "Eduqas",
-"note": "Questions from Eduqas’s published A Level Physics (A420) papers, June 2023 to June 2025: the years Eduqas currently publishes on its website. Links open the official PDFs. For Component 3, only Option D (Energy and the Environment) is listed, since that is your option.",
+"note": "Questions from Eduqas’s published A Level Physics (A420) papers, June 2023 to June 2025 (the years Eduqas currently publishes), plus Eduqas’s official sample papers from 2015. Links open the official PDFs. For Component 3, only Option D (Energy and the Environment) is listed, since that is your option. The sample papers were written before the course was first taught, so a few details may differ slightly from today’s spec: check this against the current spec if anything looks unfamiliar.",
 "papers": {
 "eq-2023-1": {
 "series": "June 2023",
@@ -91,6 +91,33 @@
 "qp": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1.pdf",
 "ms": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1-ms.pdf",
 "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1A.pdf\">Resource booklet ↗</a>"
+},
+"eq-sam-1": {
+"series": "Sample paper",
+"sort": "2015-00",
+"name": "Component 1",
+"title": "Newtonian Physics (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+"code": "A420U10",
+"qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+"ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
+},
+"eq-sam-2": {
+"series": "Sample paper",
+"sort": "2015-00",
+"name": "Component 2",
+"title": "Electricity and the Universe (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+"code": "A420U20",
+"qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+"ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
+},
+"eq-sam-3": {
+"series": "Sample paper",
+"sort": "2015-00",
+"name": "Component 3",
+"title": "Light, Nuclei and Options (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+"code": "A420U30",
+"qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+"ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
 }
 },
 "q": [
@@ -786,6 +813,231 @@
 22,
 "energy-environment",
 "Option D: renewable energy; fusion in the Sun and the solar constant; wind turbine and an underwater turbine claim; hydrogen fuel cells"
+],
+[
+"eq-sam-1",
+1,
+10,
+6,
+84,
+"dynamics practical-skills",
+"Block about to topple on a slope: centre of gravity and measuring the angle; then moments on a hinged rod to find a string tension and hinge force"
+],
+[
+"eq-sam-1",
+2,
+10,
+8,
+85,
+"kinematics dynamics",
+"Ball thrown up from a tightrope: maximum height and total time in the air (suvat); then a force diagram for a ball in flight with air resistance"
+],
+[
+"eq-sam-1",
+3,
+10,
+10,
+87,
+"dynamics energy-concepts thermal-physics",
+"Hockey stick hitting a ball: conservation of momentum, why it isn't exactly conserved, mean force from Newton's 2nd law, kinetic energy lost and temperature rise"
+],
+[
+"eq-sam-1",
+4,
+10,
+12,
+88,
+"energy-concepts",
+"Define work; a skier going down a slope: potential energy lost, kinetic energy gained and the mean resistive force"
+],
+[
+"eq-sam-1",
+5,
+20,
+13,
+90,
+"thermal-physics practical-skills",
+"Heating water with an immersion heater: graph with error bars, max/min gradients, specific heat capacity with uncertainty; then evaluate a second student's results (extended answer)"
+],
+[
+"eq-sam-1",
+6,
+20,
+17,
+93,
+"vibrations orbits",
+"Platform moving in SHM: define SHM, frequency, maximum speed and acceleration, when a box leaves the platform; then measuring speed with the Doppler shift of microwaves"
+],
+[
+"eq-sam-1",
+7,
+20,
+21,
+95,
+"dynamics nuclear-decay nuclear-energy",
+"Comprehension (depleted uranium article): drag on small and large particles, the experts' disagreement, a discussion about uranium, surface activity and isotope ratios"
+],
+[
+"eq-sam-2",
+1,
+10,
+26,
+102,
+"conduction",
+"Current in a wire, I = nAve: meaning of n and v, number of free electrons in a copper wire, drift velocity; then spot which wire is a different material"
+],
+[
+"eq-sam-2",
+2,
+12,
+28,
+103,
+"resistance practical-skills",
+"Measuring resistivity with different lengths of wire (extended answer), resistivity of platinum; then what changes with a thinner wire"
+],
+[
+"eq-sam-2",
+3,
+10,
+30,
+105,
+"dc-circuits",
+"Emf and internal resistance: what V and Ir mean, finding r from meter readings, current through a 2.0 Ω resistor, and explaining a graph as more cells are added"
+],
+[
+"eq-sam-2",
+4,
+15,
+32,
+106,
+"capacitance practical-skills",
+"Parallel-plate capacitor: capacitance, charge and energy, time to lose half its charge (and half its energy); then an experiment and graph to show exponential discharge"
+],
+[
+"eq-sam-2",
+5,
+13,
+34,
+108,
+"electric-fields dynamics vibrations practical-skills",
+"Two charged balloons hanging from strings: their separation, checking a claimed charge with Coulomb's law and forces, reducing uncertainty, and the oscillations after release"
+],
+[
+"eq-sam-2",
+6,
+7,
+36,
+109,
+"gravitational-fields orbits",
+"The Sun's field strength and potential at the Earth; then checking Kepler's third law with Earth and Jupiter data"
+],
+[
+"eq-sam-2",
+7,
+10,
+38,
+110,
+"solids-under-stress vibrations",
+"A bar with two thicknesses: show its total extension formula, sketch force-extension graphs, find the Young modulus, then the period of a mass bouncing on it"
+],
+[
+"eq-sam-2",
+8,
+8,
+40,
+111,
+"stars",
+"Define a black body; check Alpha Centauri A's luminosity with Stefan's law; then Wien's law for the peak wavelength and a sketch of its spectrum"
+],
+[
+"eq-sam-2",
+9,
+15,
+41,
+112,
+"orbits",
+"Star and planet orbiting their centre of mass: the star's orbit radius, the planet's distance and mass; then Hubble's law from old and new data, the Hubble constant and the age of the universe"
+],
+[
+"eq-sam-3",
+1,
+20,
+46,
+117,
+"nature-of-waves wave-properties",
+"Transverse wave along a line of toy cars: wavelength, frequency and speed, phase, transverse vs longitudinal; two-slit microwave interference; derive and use the diffraction grating equation"
+],
+[
+"eq-sam-3",
+2,
+20,
+49,
+119,
+"photons lasers practical-skills",
+"Photoelectric effect with caesium and the effect of extra light; three-level ruby laser and population inversion; finding the Planck constant (with uncertainty) from an LED graph"
+],
+[
+"eq-sam-3",
+3,
+10,
+52,
+121,
+"refraction",
+"Thick optical fibre: refractive index of the cladding from the critical angle, travel time straight and zigzag, and how the refractive index difference limits the data rate"
+],
+[
+"eq-sam-3",
+4,
+14,
+53,
+122,
+"magnetic-fields practical-skills",
+"Using a Hall probe to check B = μ₀I/2πa with a log graph, and the effect of a badly calibrated probe; then the field direction between two current-carrying wires"
+],
+[
+"eq-sam-3",
+5,
+6,
+56,
+123,
+"induction",
+"State Faraday's law; show the maximum current induced in a copper heating ring in a changing magnetic field"
+],
+[
+"eq-sam-3",
+6,
+10,
+57,
+124,
+"nuclear-decay particles",
+"Beta source to measure paper thickness: a discussion about public fears, completing the strontium-90 decay equation, decay constant, activity after 10 years, and why beta energies vary"
+],
+[
+"eq-sam-3",
+7,
+10,
+59,
+125,
+"nuclear-energy",
+"Helium nuclei fusing into carbon in stars: energy released and why it matters for life; then the mass of a nickel-62 nucleus from its binding energy per nucleon"
+],
+[
+"eq-sam-3",
+8,
+10,
+61,
+126,
+"particles",
+"Down quarks vs electrons, the charge of the delta-minus particle, why its decay is strong; then neutron decay using conservation laws and which force causes it"
+],
+[
+"eq-sam-3",
+12,
+20,
+72,
+132,
+"energy-environment nuclear-energy",
+"Option D: Archimedes' principle and melting ice and sea level; the Earth's energy balance; a proposed lithium-7 and proton reactor: benefits, energy cost and the lithium in the oceans"
 ]
 ]
 });

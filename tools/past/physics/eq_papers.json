@@ -1,7 +1,7 @@
 {
  "subject": "physics",
  "board": "Eduqas",
- "note": "Questions from Eduqas’s published A Level Physics (A420) papers, June 2023 to June 2025: the years Eduqas currently publishes on its website. Links open the official PDFs. For Component 3, only Option D (Energy and the Environment) is listed, since that is your option.",
+ "note": "Questions from Eduqas’s published A Level Physics (A420) papers, June 2023 to June 2025 (the years Eduqas currently publishes), plus Eduqas’s official sample papers from 2015. Links open the official PDFs. For Component 3, only Option D (Energy and the Environment) is listed, since that is your option. The sample papers were written before the course was first taught, so a few details may differ slightly from today’s spec: check this against the current spec if anything looks unfamiliar.",
  "papers": {
   "eq-2023-1": {
    "series": "June 2023",
@@ -89,6 +89,33 @@
    "qp": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1.pdf",
    "ms": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1-ms.pdf",
    "extra": "<a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1A.pdf\">Resource booklet ↗</a>"
+  },
+  "eq-sam-1": {
+   "series": "Sample paper",
+   "sort": "2015-00",
+   "name": "Component 1",
+   "title": "Newtonian Physics (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+   "code": "A420U10",
+   "qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+   "ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
+  },
+  "eq-sam-2": {
+   "series": "Sample paper",
+   "sort": "2015-00",
+   "name": "Component 2",
+   "title": "Electricity and the Universe (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+   "code": "A420U20",
+   "qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+   "ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
+  },
+  "eq-sam-3": {
+   "series": "Sample paper",
+   "sort": "2015-00",
+   "name": "Component 3",
+   "title": "Light, Nuclei and Options (Eduqas sample paper from 2015, mark scheme later in the same PDF)",
+   "code": "A420U30",
+   "qp": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf",
+   "ms": "https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf"
   }
  }
 }

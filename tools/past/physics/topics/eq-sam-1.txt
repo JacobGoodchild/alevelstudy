@@ -1,0 +1,7 @@
+1|dynamics practical-skills|Block about to topple on a slope: centre of gravity and measuring the angle; then moments on a hinged rod to find a string tension and hinge force
+2|kinematics dynamics|Ball thrown up from a tightrope: maximum height and total time in the air (suvat); then a force diagram for a ball in flight with air resistance
+3|dynamics energy-concepts thermal-physics|Hockey stick hitting a ball: conservation of momentum, why it isn't exactly conserved, mean force from Newton's 2nd law, kinetic energy lost and temperature rise
+4|energy-concepts|Define work; a skier going down a slope: potential energy lost, kinetic energy gained and the mean resistive force
+5|thermal-physics practical-skills|Heating water with an immersion heater: graph with error bars, max/min gradients, specific heat capacity with uncertainty; then evaluate a second student's results (extended answer)
+6|vibrations orbits|Platform moving in SHM: define SHM, frequency, maximum speed and acceleration, when a box leaves the platform; then measuring speed with the Doppler shift of microwaves
+7|dynamics nuclear-decay nuclear-energy|Comprehension (depleted uranium article): drag on small and large particles, the experts' disagreement, a discussion about uranium, surface activity and isotope ratios

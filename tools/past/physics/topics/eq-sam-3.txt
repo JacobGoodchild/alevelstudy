@@ -1,0 +1,9 @@
+1|nature-of-waves wave-properties|Transverse wave along a line of toy cars: wavelength, frequency and speed, phase, transverse vs longitudinal; two-slit microwave interference; derive and use the diffraction grating equation
+2|photons lasers practical-skills|Photoelectric effect with caesium and the effect of extra light; three-level ruby laser and population inversion; finding the Planck constant (with uncertainty) from an LED graph
+3|refraction|Thick optical fibre: refractive index of the cladding from the critical angle, travel time straight and zigzag, and how the refractive index difference limits the data rate
+4|magnetic-fields practical-skills|Using a Hall probe to check B = μ₀I/2πa with a log graph, and the effect of a badly calibrated probe; then the field direction between two current-carrying wires
+5|induction|State Faraday's law; show the maximum current induced in a copper heating ring in a changing magnetic field
+6|nuclear-decay particles|Beta source to measure paper thickness: a discussion about public fears, completing the strontium-90 decay equation, decay constant, activity after 10 years, and why beta energies vary
+7|nuclear-energy|Helium nuclei fusing into carbon in stars: energy released and why it matters for life; then the mass of a nickel-62 nucleus from its binding energy per nucleon
+8|particles|Down quarks vs electrons, the charge of the delta-minus particle, why its decay is strong; then neutron decay using conservation laws and which force causes it
+12|energy-environment nuclear-energy|Option D: Archimedes' principle and melting ice and sea level; the Earth's energy balance; a proposed lithium-7 and proton reactor: benefits, energy cost and the lithium in the oceans

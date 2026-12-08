@@ -95,3 +95,10 @@ Maths in text: `$...$` (KaTeX auto-render). In JS strings remember to double the
 - Added OCR's official sample assessment materials (series "Sample paper", sort "2017-00"): Maths H640/01-03 (47 questions) and Further Maths Y420, Y431, Y433, Y435 (35 questions). Each is one PDF with the question paper first and the mark scheme at the back (H640/03 also has the article insert at the front), so `qp` and `ms` are the same URL.
 - Extraction: split each PDF at the mark-scheme start (`msFrom` in the config), ran qx.py on the two halves, then added `msFrom − 1` to the mark-scheme pages. `msaudit.py` honours `msFrom` so it never picks a question-paper page.
 - Every description checked against the paper with ocr_parts.py; mark-scheme pages all pass msaudit. Totals: 100/100/75, 144/60/60/60.
+
+### Eduqas Physics sample papers (added 8 Dec 2026)
+- Source: Eduqas A level Physics specimen assessment materials (2015), one PDF with all three components then their mark schemes: https://www.eduqas.co.uk/media/qykj2boq/eduqas-a-physics-sams-from-2015-e.pdf
+- Papers `eq-sam-1/2/3`, 25 questions (Component 3: Section A plus Option D Q12 only). Physics total now 102.
+- No extractor used: question pages, mark-scheme pages and marks (from the summary-of-marks pages 99, 114, 135) entered by hand in `tools/past/physics/extracted/eq-sam-*.jsonl`; msaudit passes all 25 and every question page was checked to start with its number.
+- Written in 2015, so flagged on the page as "check this" against the current spec.
+
