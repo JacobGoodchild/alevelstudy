@@ -1,0 +1,8 @@
+1|kinematics|Projectile animation: a pumpkin fired at 40° — range, height and checking the simulation
+2|dynamics energy-concepts|Sledging down an 18° slope: forces, friction and energy
+3|kinematics practical-skills|Measuring g with an electromagnet, falling sphere and timer: method, graph and uncertainties
+4|circular-motion|Washing machine drum: angular velocity and centripetal force
+5|vibrations|Floating test tube bobbing in water: simple harmonic motion
+6|kinetic-theory|Argon gas: mean kinetic energy and rms speed of the molecules
+7|thermal-physics|Hot aluminium and brass blocks in contact: specific heat capacity and final temperature
+8|energy-concepts kinetic-theory nuclear-energy|Comprehension (laser fusion article): energy, temperature of a plasma, Newton’s third law and efficiency|20

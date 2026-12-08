@@ -1,0 +1,8 @@
+1|dynamics practical-skills|Finding the weight of a metre ruler using moments: method and uncertainty
+2|resistance energy-concepts|Nichrome heating coil: resistance and power
+3|kinematics dynamics|Skydiver’s velocity–time graph: acceleration, distance and forces
+4|thermal-physics|First law of thermodynamics: correct a student’s definitions and apply it
+5|energy-concepts|Define power; pumping water up a garden water feature
+6|vibrations|Simple pendulum: show it moves with SHM, then energy and damping
+7|kinetic-theory|Why a gas exerts pressure, using momentum; kinetic theory calculations
+8|orbits gravitational-fields|Comprehension (supermassive black holes article): orbits, dark matter and the Doppler effect|20

@@ -1,0 +1,8 @@
+1|conduction|Copper as a conductor: derive I = nAve and drift velocity
+2|resistance practical-skills|Filament lamp I–V investigation: circuit, results and why resistance changes
+3|resistance dc-circuits|Units of resistance, then a circuit investigation with components
+4|capacitance|Charging a capacitor through a resistor: charge, current and time constant
+5|solids-under-stress practical-skills|Force–extension of a rubber band: method and hysteresis
+6|electric-fields|Correcting a student’s definition of electric potential, then a field calculation
+7|orbits|Exoplanet found from the Doppler shift of its star’s spectrum: orbital speed and mass
+8|stars|Data about a star: luminosity from intensity and distance, temperature and size

@@ -1,0 +1,8 @@
+1|resistance|Ohm’s law; I–V characteristic of a filament lamp
+2|dc-circuits|Circuit with a switch: series and parallel resistors, ammeter readings
+3|resistance practical-skills|Measuring the resistivity of nichrome wire: method and analysis
+4|capacitance practical-skills|Discharging a capacitor: current–time graph and the time constant
+5|electric-fields gravitational-fields|Comparing gravitational and electric fields; field and potential calculations
+6|solids-under-stress|Metal cylinder pulled to fracture: necking, ductile behaviour and stress–strain
+7|orbits|Elliptical orbits and Kepler’s laws; orbital calculations
+8|orbits stars|A rocky exoplanet orbiting a red dwarf: gravity, temperature and habitability

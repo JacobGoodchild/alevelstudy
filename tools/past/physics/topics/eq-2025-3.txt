@@ -1,0 +1,9 @@
+1|nature-of-waves|Transverse and longitudinal waves, polarisation and wave calculations
+2|wave-properties|White light through a diffraction grating: why the first order is a spectrum
+3|refraction|Light in an optical fibre with cladding: angles and total internal reflection
+4|photons|Photoelectric effect results: work function and the Planck constant
+5|nuclear-decay|Activity and the becquerel; an experiment to measure a half-life
+6|induction|Faraday’s and Lenz’s laws; induced emf in a rotating coil
+7|lasers|How a 3-level laser works (6-mark extended answer)
+8|particles|Δ⁻ decay: identify the particle using quarks and conservation laws
+12|energy-environment|Option D: renewable energy, fusion in the Sun and solar power

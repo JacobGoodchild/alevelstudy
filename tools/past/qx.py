@@ -8,15 +8,14 @@ P=pages(qp); M=pages(ms) if ms!='-' else []
 qs=[]; cur=None; started=False
 for i,pg in enumerate(P,1):
     for line in pg.split('\n'):
-        if re.search(r'Section A|^\s*1\s{2,}\S',line) and not started:
-            if re.match(r'^\s{0,2}1\s+\S',line) or 'Section A' in line: started=True
+        if not started and (re.match(r'^\s{0,3}1\.?\s+\S',line) or re.search(r'Section A\b',line,re.I)): started=True
         if not started: continue
-        if re.search(r'END OF QUESTION PAPER',line): started=False; break
-        m=re.match(r'^ {0,2}(\d{1,2})(\s+.*|)$',line)
+        if re.search(r'END OF (QUESTION )?PAPER',line): started=False; break
+        m=re.match(r'^ {0,3}(\d{1,2})\.?(\s+.*|)$',line)
         if m and int(m.group(1))==(len(qs)+1):
             cur={'q':int(m.group(1)),'marks':0,'page':i,'text':''}; qs.append(cur)
         if cur:
-            for mk in re.findall(r'\[(\d{1,2})\]',line): cur['marks']+=int(mk)
+            for mk in re.findall(r'\[(\d{1,2})(?: ?QER)?\]',line): cur['marks']+=int(mk)
             if len(cur['text'])<400: cur['text']+=' '+re.sub(r'\[\d+\]|\s+',' ',line).strip()
 # mark scheme pages: rows like "  9       (a)   ...  M1" ; take first page where q starts a row
 def rowpage(qn,start):

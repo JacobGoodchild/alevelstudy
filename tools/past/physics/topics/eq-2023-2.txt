@@ -1,0 +1,8 @@
+1|dc-circuits|Define potential difference; a control circuit for a water feature
+2|conduction resistance|How resistance arises; a copper wire: drift velocity and resistance
+3|capacitance practical-skills|Capacitor discharging through 6.8 kΩ: find the capacitance from data
+4|solids-under-stress|Pre-stressed concrete beam: stress, strain and material behaviour
+5|gravitational-fields|Gravitational potential between the Earth and the Moon
+6|electric-fields|Four point charges around a circle: resultant field and potential at the centre
+7|stars|Absorption spectrum of a star: Doppler shift and the star’s speed
+8|orbits|Critical density of the universe: derive it from energy conservation, and the Hubble constant
